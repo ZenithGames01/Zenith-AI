@@ -54,6 +54,23 @@ The server rebuilds history from the selected saved branch. Omit `parentId` to c
 
 `POST /api/conversations/:id/share` creates a snapshot of the selected branch, with an optional `messageId` to choose its final message. The public `GET /api/shared/:token` returns the read-only snapshot. Future changes stay private, and deleting the original conversation removes its shared snapshots.
 
+## Admin API and demo workspace
+
+Sign in as an administrator to use `/api/admin`. `GET /api/admin/models` includes disabled entries. `POST /api/admin/models` creates a disabled model by default. `PATCH /api/admin/models/:id` updates selected fields, including nested generation parameters. `DELETE /api/admin/models/:id` removes a database model or hides a model from the source config. Existing conversation replies retain their saved model labels.
+
+To create a mock model, send `id`, `name`, `provider: "mock"`, and `systemPrompt`. For a remote model, also supply `providerConfig.baseUrl` and `providerConfig.upstreamModel`. A remote origin must be in the source config or in `PROVIDER_ALLOWED_ORIGINS`. Configure credentials in the server config and environment. Admin responses show whether credentials are configured without returning their values or environment variable names.
+
+`POST /api/admin/models/:id/test` sends a test prompt without saving a conversation or adding usage. It accepts an optional `message` and returns `healthy`, `probeOk`, and `latencyMs`. A model can answer the test even if its optional health endpoint is unavailable. `GET /api/admin/stats` returns totals and usage by model. Token counts are estimates.
+
+For local development, create and run a separate demo workspace:
+
+```sh
+npm --prefix backend run seed
+DATABASE_PATH=./data/demo.sqlite npm --prefix backend run dev
+```
+
+The seed command creates `demo@example.test` with a generated password shown only on the first run, plus three sample conversations. Set `ZENITH_DEMO_EMAIL` or `ZENITH_DEMO_PASSWORD` before the first run to choose them. Rerunning the command leaves the account password and existing sample conversations intact. Set `DATABASE_PATH` on the seed command and the server command to choose a different demo database.
+
 ## Phase 1 checks
 
 Node.js 24 LTS can load the TypeScript config directly. Docker Compose 2.24 or newer is needed for the optional `.env` file. Phase 1 provides the registry definition and Compose configuration. The service builds become runnable when the application and Dockerfiles are added.
@@ -153,6 +170,7 @@ Zenith-AI/
 │   │       ├── sse.ts
 │   │       └── title.ts
 │   └── tests/
+│       ├── admin.test.ts
 │       ├── chat.test.ts
 │       ├── foundation.test.ts
 │       ├── modelRegistry.test.ts

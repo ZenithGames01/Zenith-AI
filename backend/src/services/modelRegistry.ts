@@ -2,6 +2,7 @@ import { unwatchFile, watchFile } from "node:fs";
 import { z } from "zod";
 import type { ZenithModel } from "../../../config/models.config.js";
 import type { ZenithDatabase } from "../db/client.js";
+import { HttpError } from "../middleware/errorHandler.js";
 import { modelId, zenithModelSchema } from "./modelSchema.js";
 
 const tierRank: Record<ZenithModel["accessTier"], number> = { free: 0, plus: 1, pro: 2, admin: 3 };
@@ -34,18 +35,27 @@ function asRecord(value: unknown): Record<string, unknown> | undefined {
     : undefined;
 }
 
-function mergeDefinition(base: ZenithModel | undefined, patch: Record<string, unknown>) {
-  if (!base) return patch;
-  const providerPatch = asRecord(patch.providerConfig);
-  const merged: Record<string, unknown> = { ...base, ...patch };
-  if (providerPatch) {
-    merged.providerConfig = { ...base.providerConfig, ...providerPatch };
+const nestedSettings = ["providerConfig", "defaultParams", "capabilities"] as const;
+const optionalSettings = ["badge", "tagline", "icon"] as const;
+
+function mergeDefinition(base: object, patch: Record<string, unknown>) {
+  const values = base as Record<string, unknown>;
+  const merged = { ...values, ...patch };
+  for (const field of nestedSettings) {
+    const changes = asRecord(patch[field]);
+    if (changes) merged[field] = { ...asRecord(values[field]), ...changes };
   }
-  const defaults = asRecord(patch.defaultParams);
-  if (defaults) merged.defaultParams = { ...base.defaultParams, ...defaults };
-  const capabilities = asRecord(patch.capabilities);
-  if (capabilities) merged.capabilities = { ...base.capabilities, ...capabilities };
   return merged;
+}
+
+function effectiveDefinition(base: ZenithModel | undefined, patch: Record<string, unknown>, id: string) {
+  const result = { ...mergeDefinition(base ?? {}, patch), id } as Record<string, unknown>;
+  for (const field of optionalSettings) {
+    if (result[field] === null) delete result[field];
+  }
+  const upstream = asRecord(result.providerConfig);
+  if (upstream?.customHttp === null) delete upstream.customHttp;
+  return result;
 }
 
 function equalHeaders(first: Record<string, string>, second: Record<string, string>): boolean {
@@ -61,14 +71,14 @@ function verifyOverrideProvider(model: ZenithModel, trusted: TrustedProviders): 
     item.provider !== "mock" && new URL(item.providerConfig.baseUrl).origin === origin,
   );
   if (!trusted.origins.has(origin) && !configured.length) {
-    throw new Error(`Model override ${model.id} needs a provider origin approved in the config or environment.`);
+    throw new HttpError(400, "PROVIDER_ORIGIN_NOT_ALLOWED", `Model override ${model.id} needs a provider origin approved in the config or environment.`);
   }
   // A database override can reuse credentials only for the provider and origin chosen in source config.
   if ((apiKeyEnv || Object.keys(headers).length) && !configured.some((item) =>
     item.provider === model.provider && item.providerConfig.apiKeyEnv === apiKeyEnv
     && equalHeaders(headers, item.providerConfig.headers ?? {}),
   )) {
-    throw new Error(`Model override ${model.id} needs its provider credentials configured on the server.`);
+    throw new HttpError(400, "PROVIDER_CREDENTIAL_BINDING", `Model override ${model.id} needs its provider credentials configured on the server.`);
   }
 }
 
@@ -88,6 +98,13 @@ export async function createModelRegistry(db: ZenithDatabase, options: RegistryO
   const source = options.source ?? configUrl;
   const origins = options.providerOrigins ?? new Set<string>();
   const overrides = db.prepare<[], OverrideRow>("SELECT model_id, definition, deleted FROM model_overrides");
+  const overrideById = db.prepare<[string], OverrideRow>("SELECT model_id, definition, deleted FROM model_overrides WHERE model_id = ?");
+  const writeOverride = db.prepare<[string, string, number]>(`
+    INSERT INTO model_overrides (model_id, definition, deleted) VALUES (?, ?, ?)
+    ON CONFLICT(model_id) DO UPDATE SET definition = excluded.definition, deleted = excluded.deleted,
+      updated_at = strftime('%Y-%m-%dT%H:%M:%fZ', 'now')
+  `);
+  const removeOverride = db.prepare<[string]>("DELETE FROM model_overrides WHERE model_id = ?");
   let closed = false;
   let queue: Promise<unknown> = Promise.resolve();
 
@@ -111,23 +128,31 @@ export async function createModelRegistry(db: ZenithDatabase, options: RegistryO
     return definitions;
   }
 
+  function readOverride(row: OverrideRow) {
+    const patch = asRecord(JSON.parse(row.definition));
+    if (!patch || (Object.hasOwn(patch, "id") && patch.id !== row.model_id)) {
+      throw new Error(`Model override ${row.model_id} does not match its stored ID.`);
+    }
+    return patch;
+  }
+
+  function validateOverride(id: string, patch: Record<string, unknown>, definitions: ReadonlyMap<string, ZenithModel>) {
+    const result = zenithModelSchema.safeParse(effectiveDefinition(definitions.get(id), patch, id));
+    if (!result.success) {
+      const message = validationError(`Check model override ${id}.`, result.error).message;
+      const details = result.error.issues.map((issue) => ({ field: issue.path.join("."), message: issue.message }));
+      throw new HttpError(400, "INVALID_MODEL", message, details);
+    }
+    verifyOverrideProvider(result.data, { origins, definitions });
+    return result.data;
+  }
+
   function effectiveModels(definitions: ReadonlyMap<string, ZenithModel>) {
     const models = new Map(definitions);
-    const trusted = { origins, definitions };
     for (const row of overrides.all()) {
       if (!modelId.safeParse(row.model_id).success) throw new Error("A model override has an invalid ID.");
-      if (row.deleted) {
-        models.delete(row.model_id);
-        continue;
-      }
-      const patch = asRecord(JSON.parse(row.definition));
-      if (!patch || (Object.hasOwn(patch, "id") && patch.id !== row.model_id)) {
-        throw new Error(`Model override ${row.model_id} does not match its stored ID.`);
-      }
-      const result = zenithModelSchema.safeParse({ ...mergeDefinition(definitions.get(row.model_id), patch), id: row.model_id });
-      if (!result.success) throw validationError(`Check model override ${row.model_id}.`, result.error);
-      verifyOverrideProvider(result.data, trusted);
-      models.set(result.data.id, result.data);
+      if (row.deleted) models.delete(row.model_id);
+      else models.set(row.model_id, validateOverride(row.model_id, readOverride(row), definitions));
     }
     return models;
   }
@@ -164,6 +189,32 @@ export async function createModelRegistry(db: ZenithDatabase, options: RegistryO
     const model = effectiveModels(definitions).get(id);
     return model && structuredClone(model);
   }
+  function missingModel() {
+    return new HttpError(404, "MODEL_NOT_FOUND", "We couldn't find that model.");
+  }
+  const create = db.transaction((id: string, patch: Record<string, unknown>) => {
+    if (definitions.has(id) || overrideById.get(id)) {
+      throw new HttpError(409, "MODEL_ID_IN_USE", "A model already uses this ID. Choose a different ID.");
+    }
+    const model = validateOverride(id, patch, definitions);
+    writeOverride.run(id, JSON.stringify(patch), 0);
+    return model;
+  });
+  const patch = db.transaction((id: string, changes: Record<string, unknown>) => {
+    const row = overrideById.get(id);
+    if (row?.deleted || (!row && !definitions.has(id))) throw missingModel();
+    const overrides = mergeDefinition(row ? readOverride(row) : {}, changes);
+    const model = validateOverride(id, overrides, definitions);
+    writeOverride.run(id, JSON.stringify(overrides), 0);
+    return model;
+  });
+  const remove = db.transaction((id: string) => {
+    const row = overrideById.get(id);
+    if (row?.deleted || (!row && !definitions.has(id))) throw missingModel();
+    if (definitions.has(id)) writeOverride.run(id, "{}", 1);
+    else removeOverride.run(id);
+  });
+
   function allows(model: ZenithModel, tier: ZenithModel["accessTier"]) {
     return model.enabled && tierRank[tier] >= tierRank[model.accessTier];
   }
@@ -171,6 +222,9 @@ export async function createModelRegistry(db: ZenithDatabase, options: RegistryO
   return {
     listAll,
     get,
+    create: create.immediate,
+    patch: patch.immediate,
+    remove: remove.immediate,
     listForTier: (tier: ZenithModel["accessTier"]) => listAll().filter((model) => allows(model, tier)).map(publicModel),
     getForTier(id: string, tier: ZenithModel["accessTier"]) {
       const model = get(id);

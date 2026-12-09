@@ -89,9 +89,12 @@ export abstract class BaseProvider {
     return chunks.join("");
   }
 
-  async healthCheck(): Promise<boolean> {
+  async healthCheck(signal?: AbortSignal): Promise<boolean> {
+    const deadline = AbortSignal.timeout(Math.min(this.options.timeoutMs ?? 5000, 5000));
     try {
-      return await this.probe(AbortSignal.timeout(Math.min(this.options.timeoutMs ?? 5000, 5000)));
+      const combined = signal ? AbortSignal.any([signal, deadline]) : deadline;
+      combined.throwIfAborted();
+      return await this.probe(combined);
     } catch {
       return false;
     }

@@ -69,7 +69,15 @@ export const paramsSchema = z.strictObject({
   presencePenalty: z.number().min(-2).max(2).optional(),
 });
 
-export const zenithModelSchema = z.strictObject({
+const providerConfigSchema = z.strictObject({
+  baseUrl: z.string().trim().max(2048),
+  apiKeyEnv: z.string().regex(/^[A-Z][A-Z0-9_]{0,127}$/).optional(),
+  upstreamModel: requiredText(256),
+  headers: z.record(headerName, headerValue).optional(),
+  customHttp: customHttp.optional(),
+});
+
+const modelDefinition = z.strictObject({
   id: modelId,
   name: requiredText(100),
   version: requiredText(32),
@@ -77,13 +85,7 @@ export const zenithModelSchema = z.strictObject({
   description: requiredText(500),
   tagline: requiredText(100).optional(),
   provider,
-  providerConfig: z.strictObject({
-    baseUrl: z.string().trim().max(2048),
-    apiKeyEnv: z.string().regex(/^[A-Z][A-Z0-9_]{0,127}$/).optional(),
-    upstreamModel: requiredText(256),
-    headers: z.record(headerName, headerValue).optional(),
-    customHttp: customHttp.optional(),
-  }),
+  providerConfig: providerConfigSchema,
   systemPrompt: requiredText(20_000),
   defaultParams: paramsSchema,
   capabilities: z.strictObject({
@@ -95,7 +97,44 @@ export const zenithModelSchema = z.strictObject({
   enabled: z.boolean(),
   sortOrder: z.number().int().min(0).max(100_000),
   icon: z.string().regex(/^[a-z0-9-]{1,40}$/).optional(),
-}).superRefine((model, ctx) => {
+});
+
+const editableProviderConfig = providerConfigSchema.omit({ apiKeyEnv: true, headers: true }).partial();
+const emptyCapabilities = { streaming: true, vision: false, fileUpload: false, codeExecution: false, webSearch: false, reasoning: false };
+
+export const createModelSchema = modelDefinition.extend({
+  version: modelDefinition.shape.version.default("1.0"),
+  description: modelDefinition.shape.description.optional(),
+  providerConfig: editableProviderConfig.default({}),
+  defaultParams: paramsSchema.partial().default({}),
+  capabilities: modelDefinition.shape.capabilities.partial().default({}),
+  contextWindow: modelDefinition.shape.contextWindow.default(4096),
+  accessTier: accessTier.default("free"),
+  enabled: z.boolean().default(false),
+  sortOrder: modelDefinition.shape.sortOrder.default(100),
+}).transform((model) => ({
+  ...model,
+  description: model.description ?? `${model.name} model for Zenith Chat.`,
+  providerConfig: {
+    ...model.providerConfig,
+    baseUrl: model.providerConfig.baseUrl ?? "",
+    upstreamModel: model.providerConfig.upstreamModel ?? (model.provider === "mock" ? model.id : ""),
+  },
+  defaultParams: { temperature: 0.7, topP: 0.95, maxTokens: 512, ...model.defaultParams },
+  capabilities: { ...emptyCapabilities, ...model.capabilities },
+}));
+
+export const patchModelSchema = modelDefinition.omit({ id: true }).partial().extend({
+  providerConfig: editableProviderConfig.extend({ customHttp: customHttp.nullable().optional() }).optional(),
+  defaultParams: paramsSchema.partial().optional(),
+  capabilities: modelDefinition.shape.capabilities.partial().optional(),
+  badge: modelDefinition.shape.badge.nullable(),
+  tagline: modelDefinition.shape.tagline.nullable(),
+  icon: modelDefinition.shape.icon.nullable(),
+}).refine((patch) => Object.values(patch).some((value) =>
+  value === null || typeof value !== "object" || Object.keys(value).length > 0), "Choose at least one model setting to update.");
+
+export const zenithModelSchema = modelDefinition.superRefine((model, ctx) => {
   if (model.provider !== "mock") {
     const url = URL.parse(model.providerConfig.baseUrl);
     if (!url || !["https:", "http:"].includes(url.protocol) || url.username || url.password || url.hash || url.search) {

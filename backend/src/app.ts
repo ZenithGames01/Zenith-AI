@@ -6,6 +6,7 @@ import type { ZenithDatabase } from "./db/client.js";
 import { createAuth } from "./middleware/auth.js";
 import { errorHandler, HttpError, notFound } from "./middleware/errorHandler.js";
 import { createRateLimiters } from "./middleware/rateLimit.js";
+import { adminRouter } from "./routes/admin.js";
 import { authRouter } from "./routes/auth.js";
 import { chatRouter } from "./routes/chat.js";
 import { conversationsRouter, sharedRouter } from "./routes/conversations.js";
@@ -33,7 +34,8 @@ export function createApp(config: AppConfig, db: ZenithDatabase, signingSecret: 
   const auth = createAuth(db, signingSecret);
   const limits = createRateLimiters();
   const conversations = createConversations(db);
-  const chat = createChatService(conversations, registry, createModeration(config.moderationBlocklist));
+  const moderate = createModeration(config.moderationBlocklist);
+  const chat = createChatService(conversations, registry, moderate);
   const databaseHealth = db.prepare("SELECT 1");
 
   app.disable("x-powered-by");
@@ -57,6 +59,7 @@ export function createApp(config: AppConfig, db: ZenithDatabase, signingSecret: 
   });
   api.use(limits.perIp, auth.readSession, limits.perUser, express.json({ limit: "256kb" }));
   api.use("/auth", authRouter(db, config, auth, limits.auth));
+  api.use("/admin", adminRouter(db, registry, moderate, limits.modelTest));
   api.use("/models", modelsRouter(registry));
   api.use("/conversations", conversationsRouter(conversations, chat));
   api.use("/shared", sharedRouter(conversations));

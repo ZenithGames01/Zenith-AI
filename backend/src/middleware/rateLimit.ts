@@ -11,6 +11,8 @@ export function createRateLimiters() {
     },
   };
 
+  const userKey = (req: Request) => req.session?.user.id ?? ipKeyGenerator(req.ip ?? "");
+
   return {
     perIp: rateLimit({ ...options, windowMs: 60_000, limit: 180, identifier: "api-ip" }),
     perUser: rateLimit({
@@ -19,8 +21,9 @@ export function createRateLimiters() {
       limit: 120,
       identifier: "api-user",
       skip: (req: Request) => !req.session,
-      keyGenerator: (req: Request) => req.session?.user.id ?? ipKeyGenerator(req.ip ?? ""),
+      keyGenerator: userKey,
     }),
+    modelTest: rateLimit({ ...options, windowMs: 60_000, limit: 10, identifier: "model-test", keyGenerator: userKey }),
     auth: rateLimit({ ...options, windowMs: 15 * 60_000, limit: 20, identifier: "auth-ip" }),
   };
 }
