@@ -14,7 +14,16 @@ export function openDatabase(path: string): ZenithDatabase {
   try {
     db.pragma("foreign_keys = ON");
     db.pragma("journal_mode = WAL");
-    db.transaction(() => db.exec(schema)).immediate();
+    db.transaction(() => {
+      db.exec(schema);
+      const info = db.pragma("table_info(messages)") as { name: string }[];
+      const columns = new Set(info.map(({ name }) => name));
+      // Preserve model labels for new replies when upgrading an existing workspace.
+      if (!columns.has("model_name")) db.exec("ALTER TABLE messages ADD COLUMN model_name TEXT");
+      if (!columns.has("model_badge")) {
+        db.exec("ALTER TABLE messages ADD COLUMN model_badge TEXT CHECK (model_badge IN ('Beta', 'New', 'Pro', 'Experimental'))");
+      }
+    }).immediate();
     return db;
   } catch (error) {
     db.close();

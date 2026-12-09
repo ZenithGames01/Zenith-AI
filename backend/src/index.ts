@@ -17,7 +17,7 @@ async function start() {
       providerOrigins: config.providerOrigins,
       watch: process.env.NODE_ENV !== "production" && import.meta.url.endsWith(".ts"),
     });
-    const app = createApp(config, db, getSigningSecret(config));
+    const app = createApp(config, db, getSigningSecret(config), registry);
     const server = app.listen(config.port, config.host, () => {
       console.log(`Zenith Chat backend listening on ${config.host}:${config.port}`);
     });

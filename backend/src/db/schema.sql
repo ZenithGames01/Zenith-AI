@@ -33,6 +33,8 @@ CREATE TABLE IF NOT EXISTS messages (
   conversation_id TEXT NOT NULL REFERENCES conversations(id) ON DELETE CASCADE,
   parent_id TEXT,
   model_id TEXT,
+  model_name TEXT,
+  model_badge TEXT CHECK (model_badge IN ('Beta', 'New', 'Pro', 'Experimental')),
   role TEXT NOT NULL CHECK (role IN ('user', 'assistant', 'system')),
   content TEXT NOT NULL,
   tokens INTEGER CHECK (tokens >= 0),
@@ -80,4 +82,9 @@ CREATE TABLE IF NOT EXISTS settings (
   user_id TEXT NOT NULL PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
   preferences TEXT NOT NULL DEFAULT '{}' CHECK (json_valid(preferences) AND json_type(preferences) = 'object'),
   updated_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ', 'now'))
+);
+
+CREATE TABLE IF NOT EXISTS shared_snapshots (
+  link_id TEXT PRIMARY KEY NOT NULL REFERENCES shared_links(id) ON DELETE CASCADE,
+  snapshot TEXT NOT NULL CHECK (json_valid(snapshot) AND json_type(snapshot) = 'object')
 );

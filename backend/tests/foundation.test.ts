@@ -5,6 +5,7 @@ import { createApp } from "../src/app.js";
 import { parseConfig } from "../src/config.js";
 import { openDatabase, type ZenithDatabase } from "../src/db/client.js";
 import { getSigningSecret, type User } from "../src/middleware/auth.js";
+import { createModelRegistry } from "../src/services/modelRegistry.js";
 
 let db: ZenithDatabase;
 let server: Server;
@@ -19,7 +20,7 @@ beforeAll(async () => {
     ADMIN_REGISTRATION_TOKEN: adminToken,
   }, process.cwd());
   db = openDatabase(config.databasePath);
-  server = createApp(config, db, getSigningSecret(config)).listen(0, "127.0.0.1");
+  server = createApp(config, db, getSigningSecret(config), await createModelRegistry(db)).listen(0, "127.0.0.1");
   await once(server, "listening");
   const address = server.address();
   if (!address || typeof address === "string") throw new Error("Expected an HTTP address.");
@@ -116,7 +117,7 @@ test("limits repeated authentication requests with a JSON error", async () => {
   // Use a separate app so its authentication counter starts empty.
   const config = parseConfig({ DATABASE_PATH: ":memory:" }, process.cwd());
   const database = openDatabase(config.databasePath);
-  const app = createApp(config, database, getSigningSecret(config));
+  const app = createApp(config, database, getSigningSecret(config), await createModelRegistry(database));
   const rateServer = app.listen(0, "127.0.0.1");
   try {
     await once(rateServer, "listening");

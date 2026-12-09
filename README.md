@@ -12,7 +12,7 @@ We welcome contributors of all experience levels. See [CONTRIBUTING.md](CONTRIBU
 
 - **Frontend** — React 18, Vite, and TypeScript render the chat, authentication, settings, sharing, and admin screens. Zustand holds client state. The browser calls `/api` on the same origin and reads chat events from the response stream.
 - **Backend** — Express validates inputs with Zod, enforces authentication and tier access, and sends `start`, `token`, `done`, and `error` events over SSE. Chat cancellation reaches the provider through an abort signal. The chat service saves completed replies and maintains parent message IDs for branches.
-- **Model registry** — [`config/models.config.ts`](config/models.config.ts) holds model definitions. The backend validates them at startup, reloads valid changes in development, and merges validated SQLite overrides. The model endpoints and frontend selector will use the resulting tier-filtered metadata.
+- **Model registry** — [`config/models.config.ts`](config/models.config.ts) holds model definitions. The backend validates them at startup, reloads valid changes in development, and merges validated SQLite overrides. The model endpoints serve the resulting tier-filtered metadata for the frontend selector.
 - **Provider adapters** — A factory dispatches to Mock, OpenAI-compatible, Ollama, Hugging Face, or custom HTTP. Provider URLs, credentials, and system prompts stay on the backend. Each adapter implements the same streaming, completion, and health interface.
 - **Persistence** — SQLite stores users, conversations, branches, shares, settings, overrides, and usage. Compose persists the database and generated JWT secret in a named volume and exposes only the frontend proxy.
 
@@ -30,9 +30,29 @@ curl http://127.0.0.1:3001/api/health
 npm --prefix backend test
 ```
 
-The backend supports registration, login, session lookup, and logout. It validates model definitions at startup. The chat and model endpoints and web UI arrive in later phases. To run the compiled backend, use `npm --prefix backend run build` followed by `npm --prefix backend start`.
+The backend supports account sessions, model discovery, conversation management, and streaming chat with the keyless mock. The web UI arrives in later phases. To run the compiled backend, use `npm --prefix backend run build` followed by `npm --prefix backend start`.
 
 Registration accepts `name`, `email`, and `password` as JSON. Login accepts `email` and `password`. Both set an HttpOnly session cookie. The first registered account becomes an administrator, so register it before making a fresh deployment reachable to others. To enroll a second administrator at a specific address, set `ADMIN_EMAIL` and `ADMIN_REGISTRATION_TOKEN` together. Send that token in the `X-Admin-Registration-Token` header when registering the reserved address. Keep it on the server and with the operator setting up the account.
+
+## Try the chat API
+
+Use the session cookie from registration or login. Create a conversation, then send a message. The mock streams without network access or credentials.
+
+```sh
+curl -sS -c /tmp/zenith-cookies -H 'Content-Type: application/json' \
+  -d '{"name":"Demo","email":"demo@example.test","password":"choose-a-demo-password"}' \
+  http://127.0.0.1:3001/api/auth/register
+curl -sS -b /tmp/zenith-cookies -X POST http://127.0.0.1:3001/api/conversations
+curl -N -b /tmp/zenith-cookies -H 'Content-Type: application/json' \
+  -d '{"conversationId":"CONVERSATION_ID","modelId":"zenith-mini-0.5-beta","messages":[{"role":"user","content":"Explain how rainbows form"}]}' \
+  http://127.0.0.1:3001/api/chat/stream
+```
+
+Replace `CONVERSATION_ID` with the `conversation.id` returned by the second request. The stream emits `start` with the saved user message and generation ID, `token` with text, and `done` with the stored reply. If a provider fails after the stream starts, it sends an `error` event. Errors before streaming use the normal JSON error format.
+
+The server rebuilds history from the selected saved branch. Omit `parentId` to continue the latest branch, pass a saved assistant message ID to continue from that reply, or pass `null` to start a sibling at the root. `POST /api/chat/regenerate` takes a conversation ID and an optional message ID and creates a sibling reply. `POST /api/chat/stop` takes the conversation ID and an optional generation ID. A stopped stream leaves the user message available for retry and saves no partial assistant reply. Usage records cover completed chat replies and report estimated tokens.
+
+`POST /api/conversations/:id/share` creates a snapshot of the selected branch, with an optional `messageId` to choose its final message. The public `GET /api/shared/:token` returns the read-only snapshot. Future changes stay private, and deleting the original conversation removes its shared snapshots.
 
 ## Phase 1 checks
 
@@ -57,7 +77,7 @@ For the full application, copy `.env.example` to `.env` to customize settings. T
 1. Open `config/models.config.ts` and copy the `Zenith Mini 1.0` entry.
 2. Change its `id`, `name`, and `sortOrder`. Pick the provider and set `baseUrl` and `upstreamModel` to values your backend can reach. For an offline demo, choose `mock` and use an empty `baseUrl`.
 3. If the upstream requires a key, set `apiKeyEnv` to the name of a backend environment variable. Put the credential in `.env`.
-4. Choose an `accessTier`, set `enabled: true`, and save. Development reloads the registry automatically. Production loads changes at startup. The model endpoints will show enabled entries to eligible users.
+4. Choose an `accessTier`, set `enabled: true`, and save. Development reloads the registry automatically. Production loads changes at startup. The model endpoints show enabled entries to eligible users.
 
 For a real endpoint in Docker, use a hostname reachable from the backend container. `127.0.0.1` points to that container itself.
 
@@ -68,7 +88,7 @@ For a real endpoint in Docker, use a hostname reachable from the backend contain
 - Custom HTTP posts to the full configured URL. It expects JSON with a `text` field by default. Set `providerConfig.customHttp.format` to `sse` or `ndjson` for a streaming endpoint. You can use paths such as `$.reply[0].text` for `textPath` or `$.input.messages` for `requestPaths.messages`. Use `null` to omit a request field. `donePath`, `errorPath`, and `healthPath` are optional.
 - Store upstream authentication settings in the server config. SQLite overrides can use origins in the source config or `PROVIDER_ALLOWED_ORIGINS`. They can reuse source credentials only with the configured origin and adapter.
 
-`MODERATION_BLOCKLIST` accepts comma-separated words or phrases. The moderation hook matches complete terms after normalizing case, spacing, and Unicode. The chat routes will call this hook before sending user messages upstream.
+`MODERATION_BLOCKLIST` accepts comma-separated words or phrases. The moderation hook matches complete terms after normalizing case, spacing, and Unicode. The chat routes call this hook before sending user messages upstream.
 
 ## Planned file tree
 
@@ -115,6 +135,7 @@ Zenith-AI/
 │   │   │   └── openaiCompatible.ts
 │   │   ├── services/
 │   │   │   ├── chatService.ts
+│   │   │   ├── conversationService.ts
 │   │   │   ├── modelRegistry.ts
 │   │   │   ├── modelSchema.ts
 │   │   │   ├── moderation.ts
@@ -129,8 +150,10 @@ Zenith-AI/
 │   │   │   ├── schema.sql
 │   │   │   └── seed.ts
 │   │   └── utils/
-│   │       └── sse.ts
+│   │       ├── sse.ts
+│   │       └── title.ts
 │   └── tests/
+│       ├── chat.test.ts
 │       ├── foundation.test.ts
 │       ├── modelRegistry.test.ts
 │       └── providers.test.ts
