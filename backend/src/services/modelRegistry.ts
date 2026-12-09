@@ -1,0 +1,185 @@
+import { unwatchFile, watchFile } from "node:fs";
+import { z } from "zod";
+import type { ZenithModel } from "../../../config/models.config.js";
+import type { ZenithDatabase } from "../db/client.js";
+import { modelId, zenithModelSchema } from "./modelSchema.js";
+
+const tierRank: Record<ZenithModel["accessTier"], number> = { free: 0, plus: 1, pro: 2, admin: 3 };
+const configExtension = import.meta.url.endsWith(".ts") ? "ts" : "js";
+const configUrl = new URL(`../../../config/models.config.${configExtension}`, import.meta.url);
+const definitionList = z.array(zenithModelSchema).max(200);
+let configRevision = 0;
+
+type OverrideRow = { model_id: string; definition: string; deleted: 0 | 1 };
+type RegistryOptions = {
+  source?: URL;
+  watch?: boolean;
+  providerOrigins?: ReadonlySet<string>;
+  onReloadError?: (message: string) => void;
+};
+
+type TrustedProviders = {
+  origins: ReadonlySet<string>;
+  definitions: ReadonlyMap<string, ZenithModel>;
+};
+
+function validationError(label: string, error: z.ZodError): Error {
+  const issues = error.issues.map((issue) => `${issue.path.join(".") || "models"}: ${issue.message}`);
+  return new Error(`${label}\n${issues.join("\n")}`);
+}
+
+function asRecord(value: unknown): Record<string, unknown> | undefined {
+  return value !== null && typeof value === "object" && !Array.isArray(value)
+    ? value as Record<string, unknown>
+    : undefined;
+}
+
+function mergeDefinition(base: ZenithModel | undefined, patch: Record<string, unknown>) {
+  if (!base) return patch;
+  const providerPatch = asRecord(patch.providerConfig);
+  const merged: Record<string, unknown> = { ...base, ...patch };
+  if (providerPatch) {
+    merged.providerConfig = { ...base.providerConfig, ...providerPatch };
+  }
+  const defaults = asRecord(patch.defaultParams);
+  if (defaults) merged.defaultParams = { ...base.defaultParams, ...defaults };
+  const capabilities = asRecord(patch.capabilities);
+  if (capabilities) merged.capabilities = { ...base.capabilities, ...capabilities };
+  return merged;
+}
+
+function equalHeaders(first: Record<string, string>, second: Record<string, string>): boolean {
+  return Object.keys(first).length === Object.keys(second).length
+    && Object.entries(first).every(([key, value]) => Object.hasOwn(second, key) && second[key] === value);
+}
+
+function verifyOverrideProvider(model: ZenithModel, trusted: TrustedProviders): void {
+  if (model.provider === "mock") return;
+  const { baseUrl, apiKeyEnv, headers = {} } = model.providerConfig;
+  const origin = new URL(baseUrl).origin;
+  const configured = [...trusted.definitions.values()].filter((item) =>
+    item.provider !== "mock" && new URL(item.providerConfig.baseUrl).origin === origin,
+  );
+  if (!trusted.origins.has(origin) && !configured.length) {
+    throw new Error(`Model override ${model.id} needs a provider origin approved in the config or environment.`);
+  }
+  // A database override can reuse credentials only for the provider and origin chosen in source config.
+  if ((apiKeyEnv || Object.keys(headers).length) && !configured.some((item) =>
+    item.provider === model.provider && item.providerConfig.apiKeyEnv === apiKeyEnv
+    && equalHeaders(headers, item.providerConfig.headers ?? {}),
+  )) {
+    throw new Error(`Model override ${model.id} needs its provider credentials configured on the server.`);
+  }
+}
+
+export function publicModel(model: ZenithModel) {
+  return {
+    id: model.id, name: model.name, version: model.version, badge: model.badge,
+    description: model.description, tagline: model.tagline, icon: model.icon,
+    capabilities: { ...model.capabilities }, defaultParams: { ...model.defaultParams },
+    contextWindow: model.contextWindow, accessTier: model.accessTier,
+  };
+}
+
+export type PublicModel = ReturnType<typeof publicModel>;
+export type ModelRegistry = Awaited<ReturnType<typeof createModelRegistry>>;
+
+export async function createModelRegistry(db: ZenithDatabase, options: RegistryOptions = {}) {
+  const source = options.source ?? configUrl;
+  const origins = options.providerOrigins ?? new Set<string>();
+  const overrides = db.prepare<[], OverrideRow>("SELECT model_id, definition, deleted FROM model_overrides");
+  let closed = false;
+  let queue: Promise<unknown> = Promise.resolve();
+
+  async function loadDefinitions(): Promise<ReadonlyMap<string, ZenithModel>> {
+    const url = new URL(source);
+    url.searchParams.set("revision", String(configRevision++));
+    let file: { models?: unknown };
+    try {
+      file = await import(url.href);
+    } catch (error) {
+      const detail = error instanceof Error ? error.message.split("\n")[0] : "Unknown error";
+      throw new Error(`Unable to load the model config. ${detail}`);
+    }
+    const result = definitionList.safeParse(file.models);
+    if (!result.success) throw validationError("Check models.config.ts.", result.error);
+    const definitions = new Map<string, ZenithModel>();
+    for (const model of result.data) {
+      if (definitions.has(model.id)) throw new Error(`Duplicate model ID in models.config.ts: ${model.id}`);
+      definitions.set(model.id, model);
+    }
+    return definitions;
+  }
+
+  function effectiveModels(definitions: ReadonlyMap<string, ZenithModel>) {
+    const models = new Map(definitions);
+    const trusted = { origins, definitions };
+    for (const row of overrides.all()) {
+      if (!modelId.safeParse(row.model_id).success) throw new Error("A model override has an invalid ID.");
+      if (row.deleted) {
+        models.delete(row.model_id);
+        continue;
+      }
+      const patch = asRecord(JSON.parse(row.definition));
+      if (!patch || (Object.hasOwn(patch, "id") && patch.id !== row.model_id)) {
+        throw new Error(`Model override ${row.model_id} does not match its stored ID.`);
+      }
+      const result = zenithModelSchema.safeParse({ ...mergeDefinition(definitions.get(row.model_id), patch), id: row.model_id });
+      if (!result.success) throw validationError(`Check model override ${row.model_id}.`, result.error);
+      verifyOverrideProvider(result.data, trusted);
+      models.set(result.data.id, result.data);
+    }
+    return models;
+  }
+
+  let definitions = await loadDefinitions();
+  effectiveModels(definitions);
+
+  function reload() {
+    const result = queue.then(async () => {
+      if (closed) return;
+      const updated = await loadDefinitions();
+      if (closed) return;
+      effectiveModels(updated);
+      definitions = updated;
+    });
+    queue = result.catch(() => {});
+    return result;
+  }
+
+  const onChange = () => {
+    void reload().catch((error: unknown) => {
+      const message = error instanceof Error ? error.message : "Unable to reload the model config.";
+      (options.onReloadError ?? console.error)(`Keeping the previous model config. ${message}`);
+    });
+  };
+  if (options.watch) watchFile(source, { interval: 250, persistent: false }, onChange);
+
+  function listAll() {
+    return [...effectiveModels(definitions).values()]
+      .sort((first, second) => first.sortOrder - second.sortOrder || first.id.localeCompare(second.id))
+      .map((model) => structuredClone(model));
+  }
+  function get(id: string) {
+    const model = effectiveModels(definitions).get(id);
+    return model && structuredClone(model);
+  }
+  function allows(model: ZenithModel, tier: ZenithModel["accessTier"]) {
+    return model.enabled && tierRank[tier] >= tierRank[model.accessTier];
+  }
+
+  return {
+    listAll,
+    get,
+    listForTier: (tier: ZenithModel["accessTier"]) => listAll().filter((model) => allows(model, tier)).map(publicModel),
+    getForTier(id: string, tier: ZenithModel["accessTier"]) {
+      const model = get(id);
+      return model && allows(model, tier) ? model : undefined;
+    },
+    reload,
+    close() {
+      closed = true;
+      if (options.watch) unwatchFile(source, onChange);
+    },
+  };
+}

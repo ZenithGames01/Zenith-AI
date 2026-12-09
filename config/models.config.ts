@@ -1,3 +1,15 @@
+export interface CustomHttpMapping {
+  format?: "json" | "sse" | "ndjson";
+  requestPaths?: Partial<Record<
+    "model" | "messages" | "stream" | "temperature" | "topP" | "maxTokens" | "frequencyPenalty" | "presencePenalty",
+    string | null
+  >>;
+  textPath?: string;
+  donePath?: string;
+  errorPath?: string;
+  healthPath?: string;
+}
+
 export interface ZenithModel {
   id: string;
   name: string;
@@ -11,6 +23,7 @@ export interface ZenithModel {
     apiKeyEnv?: string;
     upstreamModel: string;
     headers?: Record<string, string>;
+    customHttp?: CustomHttpMapping;
   };
   systemPrompt: string;
   defaultParams: {

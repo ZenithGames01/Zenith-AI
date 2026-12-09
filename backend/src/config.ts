@@ -4,6 +4,9 @@ import { z } from "zod";
 
 const optionalValue = z.string().trim().transform((value) => value || undefined).optional();
 const originSchema = z.url({ protocol: /^https?$/ }).transform((origin) => new URL(origin).origin);
+const originsSchema = z.string().default("").transform((value) =>
+  value.split(",").map((origin) => origin.trim()).filter(Boolean),
+).pipe(z.array(originSchema));
 const envSchema = z.object({
   HOST: optionalValue.transform((value) => value ?? "127.0.0.1"),
   PORT: z.coerce.number().int().min(1).max(65535).default(3001),
@@ -11,9 +14,9 @@ const envSchema = z.object({
   JWT_SECRET: optionalValue.pipe(z.string().min(32).optional()),
   JWT_SECRET_FILE: optionalValue,
   TRUST_PROXY_HOPS: z.coerce.number().int().min(0).max(5).default(0),
-  CORS_ORIGINS: z.string().default("").transform((value) =>
-    value.split(",").map((origin) => origin.trim()).filter(Boolean),
-  ).pipe(z.array(originSchema)),
+  CORS_ORIGINS: originsSchema,
+  PROVIDER_ALLOWED_ORIGINS: originsSchema,
+  MODERATION_BLOCKLIST: z.string().max(8192).default(""),
   ADMIN_EMAIL: optionalValue.pipe(z.email().optional()).transform((value) => value?.toLowerCase()),
   ADMIN_REGISTRATION_TOKEN: optionalValue.pipe(z.string().min(32).optional()),
 }).refine((env) => !env.ADMIN_EMAIL || env.ADMIN_REGISTRATION_TOKEN, {
@@ -42,6 +45,8 @@ export function parseConfig(env: NodeJS.ProcessEnv, projectRoot: string) {
       : `${databasePath}.jwt-secret`,
     trustProxyHops: values.TRUST_PROXY_HOPS,
     corsOrigins: new Set(values.CORS_ORIGINS),
+    providerOrigins: new Set(values.PROVIDER_ALLOWED_ORIGINS),
+    moderationBlocklist: values.MODERATION_BLOCKLIST,
     adminEmail: values.ADMIN_EMAIL,
     adminRegistrationToken: values.ADMIN_REGISTRATION_TOKEN,
   };

@@ -12,7 +12,7 @@ We welcome contributors of all experience levels. See [CONTRIBUTING.md](CONTRIBU
 
 - **Frontend** — React 18, Vite, and TypeScript render the chat, authentication, settings, sharing, and admin screens. Zustand holds client state. The browser calls `/api` on the same origin and reads chat events from the response stream.
 - **Backend** — Express validates inputs with Zod, enforces authentication and tier access, and sends `start`, `token`, `done`, and `error` events over SSE. Chat cancellation reaches the provider through an abort signal. The chat service saves completed replies and maintains parent message IDs for branches.
-- **Model registry** — [`config/models.config.ts`](config/models.config.ts) holds model definitions. The backend will validate them at startup, reload them in development, merge validated SQLite overrides, and return safe, tier-filtered metadata through `/api/models`. The frontend selector reads that metadata.
+- **Model registry** — [`config/models.config.ts`](config/models.config.ts) holds model definitions. The backend validates them at startup, reloads valid changes in development, and merges validated SQLite overrides. The model endpoints and frontend selector will use the resulting tier-filtered metadata.
 - **Provider adapters** — A factory dispatches to Mock, OpenAI-compatible, Ollama, Hugging Face, or custom HTTP. Provider URLs, credentials, and system prompts stay on the backend. Each adapter implements the same streaming, completion, and health interface.
 - **Persistence** — SQLite stores users, conversations, branches, shares, settings, overrides, and usage. Compose persists the database and generated JWT secret in a named volume and exposes only the frontend proxy.
 
@@ -30,7 +30,7 @@ curl http://127.0.0.1:3001/api/health
 npm --prefix backend test
 ```
 
-This phase supports registration, login, session lookup, and logout. The web UI and model endpoints arrive in later phases. To run the compiled backend, use `npm --prefix backend run build` followed by `npm --prefix backend start`.
+The backend supports registration, login, session lookup, and logout. It validates model definitions at startup. The chat and model endpoints and web UI arrive in later phases. To run the compiled backend, use `npm --prefix backend run build` followed by `npm --prefix backend start`.
 
 Registration accepts `name`, `email`, and `password` as JSON. Login accepts `email` and `password`. Both set an HttpOnly session cookie. The first registered account becomes an administrator, so register it before making a fresh deployment reachable to others. To enroll a second administrator at a specific address, set `ADMIN_EMAIL` and `ADMIN_REGISTRATION_TOKEN` together. Send that token in the `X-Admin-Registration-Token` header when registering the reserved address. Keep it on the server and with the operator setting up the account.
 
@@ -57,9 +57,18 @@ For the full application, copy `.env.example` to `.env` to customize settings. T
 1. Open `config/models.config.ts` and copy the `Zenith Mini 1.0` entry.
 2. Change its `id`, `name`, and `sortOrder`. Pick the provider and set `baseUrl` and `upstreamModel` to values your backend can reach. For an offline demo, choose `mock` and use an empty `baseUrl`.
 3. If the upstream requires a key, set `apiKeyEnv` to the name of a backend environment variable. Put the credential in `.env`.
-4. Choose an `accessTier`, set `enabled: true`, and save. Once the registry service is available, the model will appear for eligible users after the development reload or a production restart.
+4. Choose an `accessTier`, set `enabled: true`, and save. Development reloads the registry automatically. Production loads changes at startup. The model endpoints will show enabled entries to eligible users.
 
 For a real endpoint in Docker, use a hostname reachable from the backend container. `127.0.0.1` points to that container itself.
+
+## Provider configuration
+
+- OpenAI-compatible servers accept an API base such as `https://host.example/v1`. A host without a path uses `/v1`. Ollama uses its server base URL and the tag returned by `ollama list`.
+- Hugging Face uses the chat completions API on the inference router or a chat-enabled dedicated Inference Endpoint. Set the API base, upstream model ID, and the name of the key environment variable.
+- Custom HTTP posts to the full configured URL. It expects JSON with a `text` field by default. Set `providerConfig.customHttp.format` to `sse` or `ndjson` for a streaming endpoint. You can use paths such as `$.reply[0].text` for `textPath` or `$.input.messages` for `requestPaths.messages`. Use `null` to omit a request field. `donePath`, `errorPath`, and `healthPath` are optional.
+- Store upstream authentication settings in the server config. SQLite overrides can use origins in the source config or `PROVIDER_ALLOWED_ORIGINS`. They can reuse source credentials only with the configured origin and adapter.
+
+`MODERATION_BLOCKLIST` accepts comma-separated words or phrases. The moderation hook matches complete terms after normalizing case, spacing, and Unicode. The chat routes will call this hook before sending user messages upstream.
 
 ## Planned file tree
 
@@ -75,12 +84,14 @@ Zenith-AI/
 ├── requirements.txt
 ├── test_pipeline.py
 ├── config/
-│   └── models.config.ts
+│   ├── models.config.ts
+│   └── package.json
 ├── backend/
 │   ├── Dockerfile
 │   ├── eslint.config.js
 │   ├── package.json
 │   ├── package-lock.json
+│   ├── tsconfig.build.json
 │   ├── tsconfig.json
 │   ├── src/
 │   │   ├── app.ts
@@ -95,6 +106,8 @@ Zenith-AI/
 │   │   ├── providers/
 │   │   │   ├── base.ts
 │   │   │   ├── customHttp.ts
+│   │   │   ├── fieldPaths.ts
+│   │   │   ├── http.ts
 │   │   │   ├── huggingface.ts
 │   │   │   ├── index.ts
 │   │   │   ├── mock.ts
@@ -103,6 +116,7 @@ Zenith-AI/
 │   │   ├── services/
 │   │   │   ├── chatService.ts
 │   │   │   ├── modelRegistry.ts
+│   │   │   ├── modelSchema.ts
 │   │   │   ├── moderation.ts
 │   │   │   └── titleService.ts
 │   │   ├── middleware/

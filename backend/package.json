@@ -7,11 +7,11 @@
     "node": "^24.0.0"
   },
   "scripts": {
-    "dev": "tsx watch src/index.ts",
-    "build": "tsc && node --input-type=module -e \"import { copyFileSync } from 'node:fs'; copyFileSync('src/db/schema.sql', 'dist/backend/src/db/schema.sql');\"",
+    "dev": "tsx watch --exclude '../config/models.config.ts' src/index.ts",
+    "build": "tsc --project tsconfig.build.json && node --input-type=module -e \"import { copyFileSync } from 'node:fs'; copyFileSync('src/db/schema.sql', 'dist/backend/src/db/schema.sql');\"",
     "start": "node dist/backend/src/index.js",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run --dir tests"
   },
   "dependencies": {
     "bcrypt": "6.0.0",

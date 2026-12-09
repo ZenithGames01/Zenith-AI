@@ -2,18 +2,27 @@ import { createApp } from "./app.js";
 import { loadConfig } from "./config.js";
 import { openDatabase } from "./db/client.js";
 import { getSigningSecret } from "./middleware/auth.js";
+import { createModelRegistry, type ModelRegistry } from "./services/modelRegistry.js";
 
-function start() {
+async function start() {
   const config = loadConfig();
-  const secret = getSigningSecret(config);
   const db = openDatabase(config.databasePath);
+  let registry: ModelRegistry | undefined;
+  const close = () => {
+    registry?.close();
+    if (db.open) db.close();
+  };
   try {
-    const app = createApp(config, db, secret);
+    registry = await createModelRegistry(db, {
+      providerOrigins: config.providerOrigins,
+      watch: process.env.NODE_ENV !== "production" && import.meta.url.endsWith(".ts"),
+    });
+    const app = createApp(config, db, getSigningSecret(config));
     const server = app.listen(config.port, config.host, () => {
       console.log(`Zenith Chat backend listening on ${config.host}:${config.port}`);
     });
     server.once("error", (error: NodeJS.ErrnoException) => {
-      db.close();
+      close();
       console.error(`Could not start the backend (${error.code ?? error.name}).`);
       process.exitCode = 1;
     });
@@ -24,20 +33,20 @@ function start() {
       const timeout = setTimeout(() => server.closeAllConnections(), 5000).unref();
       server.close((error) => {
         clearTimeout(timeout);
-        if (db.open) db.close();
+        close();
         if (error) process.exitCode = 1;
       });
     }
     process.once("SIGINT", stop);
     process.once("SIGTERM", stop);
   } catch (error) {
-    db.close();
+    close();
     throw error;
   }
 }
 
 try {
-  start();
+  await start();
 } catch (error) {
   console.error(error instanceof Error ? error.message : "Could not start the backend.");
   process.exitCode = 1;
