@@ -30,7 +30,7 @@ curl http://127.0.0.1:3001/api/health
 npm --prefix backend test
 ```
 
-The backend supports account sessions, model discovery, conversation management, and streaming chat with the keyless mock. The web foundation currently displays the live model catalog. The chat and account screens arrive in later phases. To run the compiled backend, use `npm --prefix backend run build` followed by `npm --prefix backend start`.
+The backend supports account sessions, model discovery, conversation management, and streaming chat with the keyless mock. The web interface includes the model catalog and streaming chat workspace. Dedicated account and settings pages arrive in the next phase. To run the compiled backend, use `npm --prefix backend run build` followed by `npm --prefix backend start`.
 
 Registration accepts `name`, `email`, and `password` as JSON. Login accepts `email` and `password`. Both set an HttpOnly session cookie. The first registered account becomes an administrator, so register it before making a fresh deployment reachable to others. To enroll a second administrator at a specific address, set `ADMIN_EMAIL` and `ADMIN_REGISTRATION_TOKEN` together. Send that token in the `X-Admin-Registration-Token` header when registering the reserved address. Keep it on the server and with the operator setting up the account.
 
@@ -80,7 +80,7 @@ npm --prefix frontend ci
 npm --prefix frontend run dev
 ```
 
-Open `http://127.0.0.1:3000`. Vite forwards `/api` to the backend listening on `127.0.0.1:3001`. Set `ZENITH_API_TARGET` before starting Vite if the backend uses a different address. For a Codex Cloud preview, set `ZENITH_PREVIEW_HOST` to the hostname of your configured HTTP preview so Vite accepts that host and listens on `0.0.0.0`.
+Open `http://127.0.0.1:3000` and choose **Open chat**. Sign in with an existing account created through the API or the local demo seed command. Vite forwards `/api` to the backend listening on `127.0.0.1:3001`. Set `ZENITH_API_TARGET` before starting Vite if the backend uses a different address. For a Codex Cloud preview, set `ZENITH_PREVIEW_HOST` to the hostname of your configured HTTP preview so Vite accepts that host and listens on `0.0.0.0`.
 
 Run `npm --prefix frontend run build`, `npm --prefix frontend run lint`, and `npm --prefix frontend test` to check frontend changes.
 
@@ -200,6 +200,7 @@ Zenith-AI/
     ├── tsconfig.json
     ├── vite.config.ts
     ├── tests/
+    │   ├── branches.test.ts
     │   └── sse.test.ts
     └── src/
         ├── App.tsx
@@ -212,6 +213,7 @@ Zenith-AI/
         │   ├── ErrorBanner.tsx
         │   ├── Logo.tsx
         │   ├── MessageBubble.tsx
+        │   ├── MessageMarkdown.tsx
         │   ├── ModelSelector.tsx
         │   ├── SettingsModal.tsx
         │   ├── Sidebar.tsx
@@ -230,6 +232,7 @@ Zenith-AI/
         │   └── settingsStore.ts
         ├── hooks/
         │   ├── useAutoScroll.ts
+        │   ├── useDisclosure.ts
         │   ├── useStream.ts
         │   └── useVoiceInput.ts
         ├── lib/
@@ -239,5 +242,6 @@ Zenith-AI/
         │   ├── sse.ts
         │   └── utils.ts
         └── styles/
+            ├── chat.css
             └── globals.css
 ```

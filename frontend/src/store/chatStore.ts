@@ -10,12 +10,14 @@ import type {
   Conversation,
   ConversationDetail,
   Message,
+  Model,
 } from "../lib/contracts";
 import { ApiError, readError } from "../lib/errors";
 
 type Generation = {
   conversationId: string;
   generationId: string | null;
+  model?: Model;
   text: string;
   stopping: boolean;
 };
@@ -31,6 +33,7 @@ type ChatState = {
   generation: Generation | null;
   error: string | null;
   canRetry: boolean;
+  retryConversationId: string | null;
   list: (filter?: ConversationFilter) => Promise<void>;
   open: (id: string | null) => Promise<void>;
   create: (title?: string) => Promise<Conversation>;
@@ -57,6 +60,7 @@ const initial = {
   generation: null,
   error: null,
   canRetry: false,
+  retryConversationId: null,
 };
 
 export const useChatStore = create<ChatState>((set, get) => {
@@ -121,6 +125,7 @@ export const useChatStore = create<ChatState>((set, get) => {
       },
       error: null,
       canRetry: false,
+      retryConversationId: conversationId,
     });
     try {
       if (!get().details[conversationId]) {
@@ -176,6 +181,7 @@ export const useChatStore = create<ChatState>((set, get) => {
           generation: state.generation && {
             ...state.generation,
             generationId: update.data.generationId,
+            model: update.data.model,
           },
           ...(detail
             ? {
@@ -200,6 +206,7 @@ export const useChatStore = create<ChatState>((set, get) => {
       lastRequest = undefined;
       return {
         canRetry: false,
+        retryConversationId: null,
         conversations: conversationIndex(state.conversations, conversation),
         ...(saved
           ? { details: { ...state.details, [id]: { ...saved, conversation } } }

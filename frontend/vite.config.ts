@@ -12,6 +12,20 @@ const allowedHosts = previewHost ? [previewHost] : [];
 
 export default defineConfig({
   plugins: [react()],
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          if (id.includes("/node_modules/katex/")) return "math";
+          if (
+            id.includes("/node_modules/highlight.js/") ||
+            id.includes("/node_modules/lowlight/")
+          )
+            return "syntax";
+        },
+      },
+    },
+  },
   server: { ...address, allowedHosts, proxy: { "/api": { target: upstream } } },
   preview: {
     ...address,

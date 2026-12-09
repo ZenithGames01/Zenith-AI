@@ -1,14 +1,8 @@
-import {
-  ArrowDown,
-  ChevronDown,
-  Component,
-  Monitor,
-  Moon,
-  Sun,
-  Waves,
-} from "lucide-react";
+import { ArrowDown, Component, Waves } from "lucide-react";
 import { useEffect, useLayoutEffect } from "react";
-import { Link, Navigate, Route, Routes } from "react-router-dom";
+import { Link, Route, Routes } from "react-router-dom";
+import { ChatWindow } from "./components/ChatWindow";
+import { ThemeToggle } from "./components/ThemeToggle";
 import { Logo } from "./components/Logo";
 import { useAuthStore } from "./store/authStore";
 import { useChatStore } from "./store/chatStore";
@@ -44,9 +38,6 @@ function WorkspaceState() {
 }
 
 function Header() {
-  const theme = useSettingsStore((state) => state.theme);
-  const setTheme = useSettingsStore((state) => state.setTheme);
-  const ThemeIcon = theme === "light" ? Sun : theme === "dark" ? Moon : Monitor;
   return (
     <header className="site-header">
       <Link to="/" className="site-brand" aria-label="Zenith Chat home">
@@ -57,23 +48,7 @@ function Header() {
           Zenith<span className="brand-ai"> AI</span>
         </span>
       </Link>
-      <label className="theme-control">
-        <ThemeIcon size={16} aria-hidden="true" />
-        <select
-          aria-label="Appearance"
-          value={theme}
-          onChange={(event) => {
-            const value = event.currentTarget.value;
-            if (value === "system" || value === "light" || value === "dark")
-              setTheme(value);
-          }}
-        >
-          <option value="system">System</option>
-          <option value="light">Light</option>
-          <option value="dark">Dark</option>
-        </select>
-        <ChevronDown size={13} aria-hidden="true" className="theme-chevron" />
-      </label>
+      <ThemeToggle />
     </header>
   );
 }
@@ -163,9 +138,14 @@ function WorkspaceHome() {
             A workspace for asking questions, exploring ideas, and working
             through what’s next.
           </p>
-          <a className="hero-link" href="#models">
-            Explore models <ArrowDown size={17} aria-hidden="true" />
-          </a>
+          <div className="hero-actions">
+            <Link to="/chat" className="hero-link">
+              Open chat
+            </Link>
+            <a className="hero-secondary" href="#models">
+              Explore models <ArrowDown size={17} aria-hidden="true" />
+            </a>
+          </div>
         </div>
         <div className="hero-mark" aria-hidden="true">
           <div className="hero-orbit hero-orbit-outer" />
@@ -194,14 +174,27 @@ export default function App() {
       <a className="skip-link" href="#main-content">
         Skip to content
       </a>
-      <div className="site-frame">
-        <Header />
-        <Routes>
-          <Route path="/" element={<WorkspaceHome />} />
-          <Route path="/chat" element={<Navigate to="/" replace />} />
-          <Route path="*" element={<NotFound />} />
-        </Routes>
-      </div>
+      <Routes>
+        <Route
+          path="/"
+          element={
+            <div className="site-frame">
+              <Header />
+              <WorkspaceHome />
+            </div>
+          }
+        />
+        <Route path="/chat/:conversationId?" element={<ChatWindow />} />
+        <Route
+          path="*"
+          element={
+            <div className="site-frame">
+              <Header />
+              <NotFound />
+            </div>
+          }
+        />
+      </Routes>
     </>
   );
 }
