@@ -6,6 +6,8 @@ Place to work, build, and code new Zenith AI models. Feel free to use any of the
 
 **Reach higher.** Zenith Chat is Zenith AI's web chat app. The launch model, **Mini 0.5 Beta**, is configured for the built-in mock provider. Once the backend and UI are in place, this mode will demonstrate streaming without an API key, model downloads, or a GPU. The mock produces scripted demo replies.
 
+We welcome contributors of all experience levels. See [CONTRIBUTING.md](CONTRIBUTING.md) for our guidelines and the checks to run.
+
 ## Architecture
 
 - **Frontend** — React 18, Vite, and TypeScript render the chat, authentication, settings, sharing, and admin screens. Zustand holds client state. The browser calls `/api` on the same origin and reads chat events from the response stream.
@@ -13,6 +15,24 @@ Place to work, build, and code new Zenith AI models. Feel free to use any of the
 - **Model registry** — [`config/models.config.ts`](config/models.config.ts) holds model definitions. The backend will validate them at startup, reload them in development, merge validated SQLite overrides, and return safe, tier-filtered metadata through `/api/models`. The frontend selector reads that metadata.
 - **Provider adapters** — A factory dispatches to Mock, OpenAI-compatible, Ollama, Hugging Face, or custom HTTP. Provider URLs, credentials, and system prompts stay on the backend. Each adapter implements the same streaming, completion, and health interface.
 - **Persistence** — SQLite stores users, conversations, branches, shares, settings, overrides, and usage. Compose persists the database and generated JWT secret in a named volume and exposes only the frontend proxy.
+
+## Run the backend
+
+Node.js 24 is the supported version. Install dependencies, start the development server, and check its health from the repository root.
+
+```sh
+npm --prefix backend ci
+npm --prefix backend run dev
+```
+
+```sh
+curl http://127.0.0.1:3001/api/health
+npm --prefix backend test
+```
+
+This phase supports registration, login, session lookup, and logout. The web UI and model endpoints arrive in later phases. To run the compiled backend, use `npm --prefix backend run build` followed by `npm --prefix backend start`.
+
+Registration accepts `name`, `email`, and `password` as JSON. Login accepts `email` and `password`. Both set an HttpOnly session cookie. The first registered account becomes an administrator, so register it before making a fresh deployment reachable to others. To enroll a second administrator at a specific address, set `ADMIN_EMAIL` and `ADMIN_REGISTRATION_TOKEN` together. Send that token in the `X-Admin-Registration-Token` header when registering the reserved address. Keep it on the server and with the operator setting up the account.
 
 ## Phase 1 checks
 
@@ -30,7 +50,7 @@ python -m pip install -r requirements.txt
 python test_pipeline.py
 ```
 
-For the full application, copy `.env.example` to `.env` to customize settings. The default mock provider uses no API keys. The first account becomes an admin, so register it before exposing a fresh deployment to others.
+For the full application, copy `.env.example` to `.env` to customize settings. The default mock provider uses no API keys.
 
 ## How to add a new model in under one minute
 
@@ -49,6 +69,7 @@ Zenith-AI/
 ├── .env.example
 ├── .gitignore
 ├── AGENTS.md
+├── CONTRIBUTING.md
 ├── README.md
 ├── docker-compose.yml
 ├── requirements.txt
@@ -62,6 +83,8 @@ Zenith-AI/
 │   ├── package-lock.json
 │   ├── tsconfig.json
 │   ├── src/
+│   │   ├── app.ts
+│   │   ├── config.ts
 │   │   ├── index.ts
 │   │   ├── routes/
 │   │   │   ├── admin.ts
@@ -94,6 +117,7 @@ Zenith-AI/
 │   │   └── utils/
 │   │       └── sse.ts
 │   └── tests/
+│       ├── foundation.test.ts
 │       ├── modelRegistry.test.ts
 │       └── providers.test.ts
 └── frontend/

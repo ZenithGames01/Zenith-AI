@@ -18,3 +18,8 @@
 
 - Keep `requirements.txt` updated when adding Python packages.
 - Before finishing a task, run a quick smoke test with dummy data to verify shapes and forward passes. Use `pytest` or `python test_pipeline.py`.
+
+## Community & Language
+
+- Use welcoming, respectful language. Keep source code, comments, examples, and user-facing copy free of profanity.
+- Follow [the contributing guide](CONTRIBUTING.md) in pull requests and discussions.
