@@ -2,6 +2,7 @@ import { ArrowDown, Component, Waves } from "lucide-react";
 import { useEffect, useLayoutEffect } from "react";
 import { Link, Route, Routes } from "react-router-dom";
 import { Chat } from "./pages/Chat";
+import { Admin } from "./pages/Admin";
 import { Login } from "./pages/Login";
 import { Register } from "./pages/Register";
 import { SharedChat } from "./pages/SharedChat";
@@ -189,6 +190,7 @@ export default function App() {
           }
         />
         <Route path="/chat/:conversationId?" element={<Chat />} />
+        <Route path="/admin" element={<Admin />} />
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
         <Route path="/shared/:token" element={<SharedChat />} />

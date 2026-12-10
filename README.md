@@ -54,7 +54,9 @@ The server rebuilds history from the selected saved branch. Omit `parentId` to c
 
 `POST /api/conversations/:id/share` creates a snapshot of the selected branch, with an optional `messageId` to choose its final message. The public `GET /api/shared/:token` returns the read-only snapshot. Future changes stay private, and deleting the original conversation removes its shared snapshots.
 
-## Admin API and demo workspace
+## Admin dashboard and demo workspace
+
+Sign in as an administrator and choose **Admin** in the chat sidebar, or visit `/admin`. Use the dashboard to add, edit, test, enable, disable, or delete models and review activity. The available models update in the chat selector as you change them.
 
 Sign in as an administrator to use `/api/admin`. `GET /api/admin/models` includes disabled entries. `POST /api/admin/models` creates a disabled model by default. `PATCH /api/admin/models/:id` updates selected fields, including nested generation parameters. `DELETE /api/admin/models/:id` removes a database model or hides a model from the source config. Existing conversation replies retain their saved model labels.
 
@@ -94,9 +96,21 @@ Use **Share conversation** to create a read-only snapshot of the branch you are 
 
 The microphone button appears in secure contexts with browser speech recognition support. It adds transcribed text to the draft for review before sending. Microphone permission and speech recognition are handled by the browser.
 
-## Phase 1 checks
+## Run with Docker Compose
 
-Node.js 24 LTS can load the TypeScript config directly. Docker Compose 2.24 or newer is needed for the optional `.env` file. Phase 1 provides the registry definition and Compose configuration. The service builds become runnable when the application and Dockerfiles are added.
+Docker Compose builds the backend and the static frontend, then serves both from one address.
+
+```sh
+docker compose up --build -d
+```
+
+Open `http://127.0.0.1:3000`. Register the first account to set up the administrator. Mini 0.5 Beta works with the mock provider without API keys. SQLite data and the session signing secret persist in the named `zenith-data` volume. `docker compose down` stops the stack and keeps its data.
+
+The default port binds to loopback. To change the port, set `ZENITH_PORT`. When running behind a trusted TLS terminator, set `ZENITH_HTTPS_HOST` to its public hostname and ensure the terminator forwards that host and serves HTTPS. A Docker build behind a custom trust proxy can provide its CA as the optional BuildKit secret `proxy_ca` for both services.
+
+## Model and CPU checks
+
+Node.js 24 LTS can load the TypeScript config directly. Docker Compose 2.24 or newer supports the optional `.env` file.
 
 ```sh
 node --input-type=module -e 'import { models } from "./config/models.config.ts"; console.log(models.filter(model => model.enabled).map(model => model.id));'
@@ -219,6 +233,8 @@ Zenith-AI/
         ├── main.tsx
         ├── components/
         │   ├── AccountForm.tsx
+        │   ├── AdminModelForm.tsx
+        │   ├── AdminModelTest.tsx
         │   ├── ChatWindow.tsx
         │   ├── CodeBlock.tsx
         │   ├── Composer.tsx
@@ -251,6 +267,7 @@ Zenith-AI/
         │   ├── useStream.ts
         │   └── useVoiceInput.ts
         ├── lib/
+        │   ├── adminContracts.ts
         │   ├── api.ts
         │   ├── contracts.ts
         │   ├── errors.ts
@@ -258,6 +275,7 @@ Zenith-AI/
         │   └── utils.ts
         └── styles/
             ├── account.css
+            ├── admin.css
             ├── chat.css
             └── globals.css
 ```

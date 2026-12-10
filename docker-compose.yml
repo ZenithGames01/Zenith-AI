@@ -27,11 +27,19 @@ services:
     build:
       context: .
       dockerfile: frontend/Dockerfile
+    environment:
+      ZENITH_HTTPS_HOST: '${ZENITH_HTTPS_HOST:-localhost.invalid}'
     depends_on:
       backend:
         condition: service_healthy
     ports:
-      - '${ZENITH_BIND_HOST:-127.0.0.1}:${ZENITH_PORT:-3000}:80'
+      - '${ZENITH_BIND_HOST:-127.0.0.1}:${ZENITH_PORT:-3000}:8080'
+    healthcheck:
+      test: ['CMD', 'wget', '-Y', 'off', '-q', '-O', '/dev/null', 'http://127.0.0.1:8080/api/health']
+      interval: 10s
+      timeout: 3s
+      start_period: 10s
+      retries: 5
 
 volumes:
   zenith-data:

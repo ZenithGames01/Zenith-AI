@@ -1,5 +1,12 @@
 import { z } from "zod";
 import {
+  adminModel,
+  adminStats,
+  modelTest,
+  type AdminModelInput,
+  type AdminModelPatch,
+} from "./adminContracts";
+import {
   conversation,
   detail,
   message,
@@ -92,6 +99,39 @@ async function* chatStream(path: string, body: unknown, signal: AbortSignal) {
 }
 
 export const api = {
+  admin: {
+    list: async (signal?: AbortSignal) =>
+      (
+        await json("/admin/models", z.object({ models: z.array(adminModel) }), {
+          signal,
+        })
+      ).models,
+    stats: (signal?: AbortSignal) =>
+      json("/admin/stats", adminStats, { signal }),
+    create: async (body: AdminModelInput) =>
+      (
+        await json("/admin/models", z.object({ model: adminModel }), {
+          method: "POST",
+          body,
+        })
+      ).model,
+    update: async (id: string, body: AdminModelPatch) =>
+      (
+        await json(
+          `/admin/models/${segment(id)}`,
+          z.object({ model: adminModel }),
+          { method: "PATCH", body },
+        )
+      ).model,
+    remove: (id: string) =>
+      empty(`/admin/models/${segment(id)}`, { method: "DELETE" }),
+    test: (id: string, message?: string, signal?: AbortSignal) =>
+      json(`/admin/models/${segment(id)}/test`, modelTest, {
+        method: "POST",
+        body: { message },
+        signal,
+      }),
+  },
   settings: {
     get: (signal?: AbortSignal) =>
       json("/settings", z.object({ customInstructions: z.string() }), {

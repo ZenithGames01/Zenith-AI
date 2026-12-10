@@ -12,7 +12,8 @@ function chatDestination(state: unknown) {
     state && typeof state === "object" && "from" in state
       ? state.from
       : undefined;
-  return typeof from === "string" && /^\/chat(?:\/[0-9a-f-]{36})?$/i.test(from)
+  return typeof from === "string" &&
+    (from === "/admin" || /^\/chat(?:\/[0-9a-f-]{36})?$/i.test(from))
     ? from
     : "/chat";
 }

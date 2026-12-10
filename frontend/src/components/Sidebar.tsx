@@ -319,6 +319,11 @@ export function Sidebar({
             {Array.from(user.name)[0]?.toUpperCase()}
           </span>
           <strong title={user.name}>{user.name}</strong>
+          {user.role === "admin" && (
+            <Link to="/admin" onClick={onOpen}>
+              Admin
+            </Link>
+          )}
           <button
             type="button"
             onClick={() =>
