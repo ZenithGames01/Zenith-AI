@@ -195,3 +195,31 @@ test("filters models, applies moderation, and keeps conversations private", asyn
   const active = await (await api("/conversations?q=review")).json();
   expect(active.conversations).toEqual([]);
 });
+
+test("keeps instructions, account export, and bulk deletion scoped to the current user", async () => {
+  expect((await api("/settings/export", "GET", undefined, "")).status).toBe(401);
+  const blocked = await api("/settings", "PATCH", { customInstructions: "A sample blocked phrase" });
+  expect(blocked.status).toBe(200);
+  const id = await makeConversation();
+  expect((await stream(id, "Who are you?")).status).toBe(422);
+  expect((await (await api("/settings", "GET", undefined, visitor)).json()).customInstructions).toBe("");
+  const instructions = "Keep replies short.";
+  expect(await (await api("/settings", "PATCH", { customInstructions: instructions })).json()).toEqual({ customInstructions: instructions });
+  const reply = await complete(await stream(id, "Who are you?"));
+  const link = await (await api(`/conversations/${id}/share`, "POST", { messageId: reply.assistantMessage.id })).json();
+  const guest = await (await api("/conversations", "POST", { title: "Visitor private chat" }, visitor)).json();
+  const data = await api("/settings/export");
+  expect(data.headers.get("content-disposition")).toMatch(/attachment/);
+  const backup = await data.json();
+  expect(backup.account.email).toBe("owner@example.test");
+  expect(backup.account).not.toHaveProperty("passwordHash");
+  expect(backup.settings).toEqual({ customInstructions: instructions });
+  expect(backup.conversations).toContainEqual(expect.objectContaining({ conversation: expect.objectContaining({ id }) }));
+  expect(JSON.stringify(backup)).not.toContain(link.token);
+  expect(JSON.stringify(backup)).not.toContain(guest.conversation.id);
+  expect((await api("/conversations", "DELETE", undefined, "")).status).toBe(401);
+  expect((await api("/conversations", "DELETE")).status).toBe(200);
+  expect((await api(`/shared/${link.token}`, "GET", undefined, "")).status).toBe(404);
+  expect((await api(`/conversations/${guest.conversation.id}`, "GET", undefined, visitor)).status).toBe(200);
+  expect(await (await api("/settings")).json()).toEqual({ customInstructions: instructions });
+});

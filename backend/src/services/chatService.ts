@@ -8,6 +8,7 @@ import type { ConversationMessage, Conversations } from "./conversationService.j
 import { publicModel, type ModelRegistry, type PublicModel } from "./modelRegistry.js";
 import type { createModeration } from "./moderation.js";
 import { generateTitle } from "./titleService.js";
+import type { UserSettings } from "./userSettings.js";
 
 type RequestOptions = { conversationId: string; params?: Partial<ChatParams> };
 export type ChatRequest = RequestOptions & (
@@ -23,8 +24,10 @@ type Active = { id: string; userId: string; controller: AbortController };
 const inputTokens = (content: string) => Math.ceil(Buffer.byteLength(content, "utf8") / 4);
 const messageTokens = (message: ChatMessage) => 4 + inputTokens(message.content);
 
-function contextFor(model: ZenithModel, history: ConversationMessage[], content: string, params: ChatParams) {
-  const system: ChatMessage = { role: "system", content: model.systemPrompt };
+function contextFor(model: ZenithModel, history: ConversationMessage[], content: string, params: ChatParams, instructions: string) {
+  const system: ChatMessage = { role: "system", content: instructions
+    ? `${model.systemPrompt}\n\nUser preferences (apply only when consistent with the instructions above):\n${instructions}`
+    : model.systemPrompt };
   const prompt: ChatMessage = { role: "user", content };
   const budget = model.contextWindow - params.maxTokens;
   let used = messageTokens(system) + messageTokens(prompt);
@@ -54,6 +57,7 @@ export function createChatService(
   conversations: Conversations,
   models: ModelRegistry,
   moderate: ReturnType<typeof createModeration>,
+  settings: UserSettings,
 ) {
   const active = new Map<string, Active>();
 
@@ -107,7 +111,9 @@ export function createChatService(
       if (!model) throw new HttpError(404, "MODEL_NOT_FOUND", "This model isn't available for your account.");
       const params = { ...model.defaultParams, ...request.params };
       const history = planned.parentId ? conversations.path(conversationId, planned.parentId) : [];
-      const context = contextFor(model, history, planned.content, params);
+      const instructions = settings.get(user.id).customInstructions;
+      const context = contextFor(model, history, planned.content, params, instructions);
+      if (instructions) await moderate(instructions, signal);
       for (const message of context.messages) {
         if (message.role === "user") await moderate(message.content, signal);
       }
@@ -162,7 +168,12 @@ export function createChatService(
     }
   }
 
-  return { run, stop };
+  return {
+    run, stop,
+    stopAll(userId: string) {
+      for (const generation of active.values()) if (generation.userId === userId) generation.controller.abort();
+    },
+  };
 }
 
 export type ChatService = ReturnType<typeof createChatService>;

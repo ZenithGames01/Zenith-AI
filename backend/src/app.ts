@@ -11,10 +11,12 @@ import { authRouter } from "./routes/auth.js";
 import { chatRouter } from "./routes/chat.js";
 import { conversationsRouter, sharedRouter } from "./routes/conversations.js";
 import { modelsRouter } from "./routes/models.js";
+import { settingsRouter } from "./routes/settings.js";
 import { createChatService } from "./services/chatService.js";
 import { createConversations } from "./services/conversationService.js";
 import type { ModelRegistry } from "./services/modelRegistry.js";
 import { createModeration } from "./services/moderation.js";
+import { createUserSettings } from "./services/userSettings.js";
 
 function allowsOrigin(req: Request, config: AppConfig): boolean {
   const origin = req.get("Origin");
@@ -35,7 +37,8 @@ export function createApp(config: AppConfig, db: ZenithDatabase, signingSecret: 
   const limits = createRateLimiters();
   const conversations = createConversations(db);
   const moderate = createModeration(config.moderationBlocklist);
-  const chat = createChatService(conversations, registry, moderate);
+  const settings = createUserSettings(db);
+  const chat = createChatService(conversations, registry, moderate, settings);
   const databaseHealth = db.prepare("SELECT 1");
 
   app.disable("x-powered-by");
@@ -63,6 +66,7 @@ export function createApp(config: AppConfig, db: ZenithDatabase, signingSecret: 
   api.use("/models", modelsRouter(registry));
   api.use("/conversations", conversationsRouter(conversations, chat));
   api.use("/shared", sharedRouter(conversations));
+  api.use("/settings", settingsRouter(db, settings, conversations));
   api.use("/chat", chatRouter(chat));
 
   app.use("/api", api);

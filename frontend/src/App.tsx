@@ -1,7 +1,11 @@
 import { ArrowDown, Component, Waves } from "lucide-react";
 import { useEffect, useLayoutEffect } from "react";
 import { Link, Route, Routes } from "react-router-dom";
-import { ChatWindow } from "./components/ChatWindow";
+import { Chat } from "./pages/Chat";
+import { Login } from "./pages/Login";
+import { Register } from "./pages/Register";
+import { SharedChat } from "./pages/SharedChat";
+import "./styles/account.css";
 import { ThemeToggle } from "./components/ThemeToggle";
 import { Logo } from "./components/Logo";
 import { useAuthStore } from "./store/authStore";
@@ -184,7 +188,10 @@ export default function App() {
             </div>
           }
         />
-        <Route path="/chat/:conversationId?" element={<ChatWindow />} />
+        <Route path="/chat/:conversationId?" element={<Chat />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/register" element={<Register />} />
+        <Route path="/shared/:token" element={<SharedChat />} />
         <Route
           path="*"
           element={

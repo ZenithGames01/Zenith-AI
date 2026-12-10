@@ -33,6 +33,11 @@ export function conversationsRouter(conversations: Conversations, chat: ChatServ
     const body = parseBody(create, req.body);
     res.status(201).json({ conversation: conversations.create(currentUser(req).id, body?.title) });
   });
+  router.delete("/", (req, res) => {
+    const userId = currentUser(req).id;
+    chat.stopAll(userId);
+    res.json({ deleted: conversations.removeAll(userId) });
+  });
   router.get("/:id", (req, res) => {
     res.json(conversations.detail(currentUser(req).id, pathId(req.params.id)));
   });

@@ -92,6 +92,29 @@ async function* chatStream(path: string, body: unknown, signal: AbortSignal) {
 }
 
 export const api = {
+  settings: {
+    get: (signal?: AbortSignal) =>
+      json("/settings", z.object({ customInstructions: z.string() }), {
+        signal,
+      }),
+    save: (customInstructions: string) =>
+      json("/settings", z.object({ customInstructions: z.string() }), {
+        method: "PATCH",
+        body: { customInstructions },
+      }),
+    export: () =>
+      json(
+        "/settings/export",
+        z.object({
+          exportedAt: z.string(),
+          account: user,
+          settings: z.object({ customInstructions: z.string() }),
+          conversations: z.array(detail),
+          usage: z.array(z.unknown()),
+          shares: z.array(z.unknown()),
+        }),
+      ),
+  },
   auth: {
     me: async (signal?: AbortSignal) =>
       (await json("/auth/me", authResponse, { signal })).user,
@@ -108,6 +131,10 @@ export const api = {
         .models,
   },
   conversations: {
+    removeAll: () =>
+      json("/conversations", z.object({ deleted: z.number() }), {
+        method: "DELETE",
+      }),
     async list(filter: ConversationFilter = {}, signal?: AbortSignal) {
       const query = new URLSearchParams();
       if (filter.archived !== undefined)

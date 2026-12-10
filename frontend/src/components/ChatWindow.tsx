@@ -1,106 +1,24 @@
-import { ArrowDown, ArrowLeft, PanelLeftOpen, Plus } from "lucide-react";
-import {
-  useCallback,
-  useEffect,
-  useMemo,
-  useRef,
-  useState,
-  type FormEvent,
-} from "react";
-import { Link, useNavigate, useParams } from "react-router-dom";
+import { ArrowDown, PanelLeftOpen, Plus, Settings, Share2 } from "lucide-react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useNavigate, useParams } from "react-router-dom";
 import { useAutoScroll } from "../hooks/useAutoScroll";
 import { readError } from "../lib/errors";
 import { activeBranch, branchLeaf } from "../lib/utils";
-import { useAuthStore } from "../store/authStore";
 import { useChatStore } from "../store/chatStore";
 import { useModelStore } from "../store/modelStore";
 import { useSettingsStore } from "../store/settingsStore";
 import { Composer } from "./Composer";
 import { EmptyState } from "./EmptyState";
-import { Logo } from "./Logo";
+import { ErrorBanner } from "./ErrorBanner";
 import { MessageBubble, StreamingReply } from "./MessageBubble";
 import { ModelSelector } from "./ModelSelector";
 import { Sidebar } from "./Sidebar";
+import { ShareDialog } from "./ShareDialog";
+import { SettingsModal } from "./SettingsModal";
 import { ThemeToggle } from "./ThemeToggle";
 import "../styles/chat.css";
 
-function SignInGate() {
-  const { status, error, login, check } = useAuthStore();
-  const busy = status === "checking" || status === "idle";
-
-  function submit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    const data = new FormData(event.currentTarget);
-    void login({
-      email: String(data.get("email")),
-      password: String(data.get("password")),
-    }).catch(() => {});
-  }
-
-  return (
-    <div className="chat-gate">
-      <header>
-        <Link to="/" className="site-brand" aria-label="Zenith Chat home">
-          <span className="brand-icon">
-            <Logo size={25} />
-          </span>
-          Zenith AI
-        </Link>
-        <ThemeToggle />
-      </header>
-      <main id="main-content" tabIndex={-1} className="chat-gate-main">
-        <form className="chat-gate-card" onSubmit={submit}>
-          <span className="chat-welcome-mark">
-            <Logo size={39} />
-          </span>
-          <h1>Sign in to chat</h1>
-          <p>Use your Zenith AI account to open your conversations.</p>
-          {error && (
-            <div className="chat-alert" role="alert">
-              {error}
-            </div>
-          )}
-          <label>
-            Email
-            <input name="email" type="email" autoComplete="username" required />
-          </label>
-          <label>
-            Password
-            <input
-              name="password"
-              type="password"
-              autoComplete="current-password"
-              required
-            />
-          </label>
-          <button type="submit" className="chat-primary" disabled={busy}>
-            {busy ? "Checking session…" : "Sign in"}
-          </button>
-          {status === "unavailable" && (
-            <button
-              type="button"
-              className="small-button"
-              onClick={() => void check()}
-            >
-              Check connection
-            </button>
-          )}
-          <Link to="/" className="gate-back">
-            <ArrowLeft size={16} aria-hidden="true" />
-            Back to Zenith Chat
-          </Link>
-        </form>
-      </main>
-    </div>
-  );
-}
-
 export function ChatWindow() {
-  const user = useAuthStore((state) => state.user);
-  return user ? <ChatWorkspace key={user.id} /> : <SignInGate />;
-}
-
-function ChatWorkspace() {
   const { conversationId } = useParams();
   const navigate = useNavigate();
   const detail = useChatStore((state) =>
@@ -132,6 +50,8 @@ function ChatWorkspace() {
   } = useChatStore.getState();
   const [desktopOpen, setDesktopOpen] = useState(true);
   const [drawerOpen, setDrawerOpen] = useState(false);
+  const [settingsOpen, setSettingsOpen] = useState(false);
+  const [share, setShare] = useState<{ id: string; messageId: string }>();
   const [drafts, setDrafts] = useState<Record<string, string>>({});
   const [notice, setNotice] = useState("");
   const [creating, setCreating] = useState(false);
@@ -180,11 +100,43 @@ function ChatWorkspace() {
   function dismiss() {
     drawer.current?.close();
   }
-  function newChat() {
-    dismiss();
+  const newChat = useCallback(() => {
+    drawer.current?.close();
     setDrafts((values) => ({ ...values, new: "" }));
     setNotice("");
     navigate("/chat");
+  }, [navigate, setDrafts, setNotice]);
+  useEffect(() => {
+    const shortcuts = (event: KeyboardEvent) => {
+      if (
+        !event.altKey ||
+        event.ctrlKey ||
+        event.metaKey ||
+        event.shiftKey ||
+        event.isComposing ||
+        document.querySelector("dialog[open]")
+      )
+        return;
+      if (event.code === "KeyN") {
+        event.preventDefault();
+        newChat();
+      }
+      if (event.code === "KeyM") {
+        event.preventDefault();
+        field.current?.focus();
+      }
+    };
+    window.addEventListener("keydown", shortcuts);
+    return () => window.removeEventListener("keydown", shortcuts);
+  }, [newChat]);
+  function appendDraft(text: string) {
+    setDrafts((values) => ({
+      ...values,
+      [draftKey]: [values[draftKey]?.trimEnd(), text]
+        .filter(Boolean)
+        .join(" ")
+        .slice(0, 30_000),
+    }));
   }
   function setDraft(text: string) {
     setDrafts((values) => ({ ...values, [draftKey]: text }));
@@ -279,7 +231,36 @@ function ChatWorkspace() {
             )}
             <ModelSelector />
           </div>
-          <ThemeToggle />
+          <div className="chat-top-end">
+            {conversationId && detail?.activeMessageId && (
+              <button
+                type="button"
+                className="chat-icon-button"
+                aria-label="Share conversation"
+                title="Share conversation"
+                disabled={Boolean(streaming)}
+                onClick={() => {
+                  if (detail.activeMessageId)
+                    setShare({
+                      id: conversationId,
+                      messageId: detail.activeMessageId,
+                    });
+                }}
+              >
+                <Share2 size={19} />
+              </button>
+            )}
+            <button
+              type="button"
+              className="chat-icon-button"
+              aria-label="Settings"
+              title="Settings"
+              onClick={() => setSettingsOpen(true)}
+            >
+              <Settings size={19} />
+            </button>
+            <ThemeToggle />
+          </div>
         </header>
         <div className="chat-scroll-wrap">
           <div
@@ -377,25 +358,20 @@ function ChatWorkspace() {
         </div>
         <div className="chat-bottom">
           {(currentError || canRetry) && (detail || !conversationId) && (
-            <div
-              className="chat-alert"
-              role={currentError ? "alert" : "status"}
+            <ErrorBanner
+              quiet={!currentError}
+              disabled={busy}
+              retry={
+                canRetry
+                  ? () => {
+                      jump();
+                      void retry();
+                    }
+                  : undefined
+              }
             >
-              <span>{currentError ?? "Reply stopped."}</span>
-              {canRetry && (
-                <button
-                  type="button"
-                  className="small-button"
-                  disabled={busy}
-                  onClick={() => {
-                    jump();
-                    void retry();
-                  }}
-                >
-                  Try again
-                </button>
-              )}
-            </div>
+              {currentError ?? "Reply stopped."}
+            </ErrorBanner>
           )}
           {generation && !streaming && (
             <div className="chat-alert">
@@ -413,6 +389,7 @@ function ChatWorkspace() {
             key={`${draftKey}/${model?.id ?? "none"}`}
             draft={draft}
             setDraft={setDraft}
+            appendDraft={appendDraft}
             registerField={registerField}
             model={model}
             busy={busy || Boolean(conversationId && !detail)}
@@ -423,6 +400,18 @@ function ChatWorkspace() {
           />
         </div>
       </main>
+      {settingsOpen && (
+        <SettingsModal
+          close={() => setSettingsOpen(false)}
+          deleted={() => {
+            useChatStore.getState().reset();
+            setDrafts({});
+            newChat();
+            void list({ archived: "all" });
+          }}
+        />
+      )}
+      {share && <ShareDialog {...share} close={() => setShare(undefined)} />}
     </div>
   );
 }

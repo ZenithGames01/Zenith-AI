@@ -65,6 +65,7 @@ export function createConversations(db: ZenithDatabase) {
     WHERE id = ? AND user_id = ? RETURNING ${conversationFields}
   `);
   const remove = db.prepare<[string, string]>("DELETE FROM conversations WHERE id = ? AND user_id = ?");
+  const removeAll = db.prepare<[string]>("DELETE FROM conversations WHERE user_id = ?");
   const messages = db.prepare<[string], ConversationMessage>(`SELECT ${messageFields} FROM messages WHERE conversation_id = ? ORDER BY rowid`);
   const latest = db.prepare<[string], ConversationMessage>(`SELECT ${messageFields} FROM messages WHERE conversation_id = ? ORDER BY rowid DESC LIMIT 1`);
   const firstUser = db.prepare<[string], { content: string }>(`SELECT content FROM messages WHERE conversation_id = ? AND role = 'user' ORDER BY rowid LIMIT 1`);
@@ -183,6 +184,7 @@ export function createConversations(db: ZenithDatabase) {
     remove(userId: string, id: string) {
       if (!remove.run(id, userId).changes) throw missingConversation();
     },
+    removeAll: (userId: string) => removeAll.run(userId).changes,
     latest: (id: string) => latest.get(id),
     path: (id: string, messageId: string) => branch.all(id, messageId, id, 256),
     saveUser: saveUser.immediate,

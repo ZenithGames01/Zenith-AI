@@ -30,7 +30,7 @@ curl http://127.0.0.1:3001/api/health
 npm --prefix backend test
 ```
 
-The backend supports account sessions, model discovery, conversation management, and streaming chat with the keyless mock. The web interface includes the model catalog and streaming chat workspace. Dedicated account and settings pages arrive in the next phase. To run the compiled backend, use `npm --prefix backend run build` followed by `npm --prefix backend start`.
+The backend supports account sessions, model discovery, conversation management, and streaming chat with the keyless mock. The web interface includes the model catalog and streaming chat workspace. The web app also supports account registration, sign-in, settings, and shared snapshots. To run the compiled backend, use `npm --prefix backend run build` followed by `npm --prefix backend start`.
 
 Registration accepts `name`, `email`, and `password` as JSON. Login accepts `email` and `password`. Both set an HttpOnly session cookie. The first registered account becomes an administrator, so register it before making a fresh deployment reachable to others. To enroll a second administrator at a specific address, set `ADMIN_EMAIL` and `ADMIN_REGISTRATION_TOKEN` together. Send that token in the `X-Admin-Registration-Token` header when registering the reserved address. Keep it on the server and with the operator setting up the account.
 
@@ -80,9 +80,19 @@ npm --prefix frontend ci
 npm --prefix frontend run dev
 ```
 
-Open `http://127.0.0.1:3000` and choose **Open chat**. Sign in with an existing account created through the API or the local demo seed command. Vite forwards `/api` to the backend listening on `127.0.0.1:3001`. Set `ZENITH_API_TARGET` before starting Vite if the backend uses a different address. For a Codex Cloud preview, set `ZENITH_PREVIEW_HOST` to the hostname of your configured HTTP preview so Vite accepts that host and listens on `0.0.0.0`.
+Open `http://127.0.0.1:3000` and choose **Open chat**. Sign in, create an account, or use the local demo seed command. Vite forwards `/api` to the backend listening on `127.0.0.1:3001`. Set `ZENITH_API_TARGET` before starting Vite if the backend uses a different address. For a Codex Cloud preview, set `ZENITH_PREVIEW_HOST` to the hostname of your configured HTTP preview so Vite accepts that host and listens on `0.0.0.0`.
 
 Run `npm --prefix frontend run build`, `npm --prefix frontend run lint`, and `npm --prefix frontend test` to check frontend changes.
+
+## Settings and sharing
+
+Open **Settings** from the chat header to change appearance, adjust generation parameters per model, or save custom instructions. Appearance and model parameters stay in the browser. Custom instructions belong to the signed-in account and are included in later chat requests to the selected model.
+
+**Export all data** downloads the account profile, instructions, conversations, usage records, shared snapshots, and browser preferences as JSON. Credentials, sessions, and share tokens stay out of the export. **Delete all conversations** removes that account’s conversations and revokes their share links after confirmation.
+
+Use **Share conversation** to create a read-only snapshot of the branch you are viewing. The `/shared/:token` page can open without a Zenith Chat account. The link follows the access restrictions of the site where Zenith Chat is running.
+
+The microphone button appears in secure contexts with browser speech recognition support. It adds transcribed text to the draft for review before sending. Microphone permission and speech recognition are handled by the browser.
 
 ## Phase 1 checks
 
@@ -152,7 +162,8 @@ Zenith-AI/
 │   │   │   ├── auth.ts
 │   │   │   ├── chat.ts
 │   │   │   ├── conversations.ts
-│   │   │   └── models.ts
+│   │   │   ├── models.ts
+│   │   │   └── settings.ts
 │   │   ├── providers/
 │   │   │   ├── base.ts
 │   │   │   ├── customHttp.ts
@@ -169,7 +180,8 @@ Zenith-AI/
 │   │   │   ├── modelRegistry.ts
 │   │   │   ├── modelSchema.ts
 │   │   │   ├── moderation.ts
-│   │   │   └── titleService.ts
+│   │   │   ├── titleService.ts
+│   │   │   └── userSettings.ts
 │   │   ├── middleware/
 │   │   │   ├── auth.ts
 │   │   │   ├── errorHandler.ts
@@ -206,9 +218,11 @@ Zenith-AI/
         ├── App.tsx
         ├── main.tsx
         ├── components/
+        │   ├── AccountForm.tsx
         │   ├── ChatWindow.tsx
         │   ├── CodeBlock.tsx
         │   ├── Composer.tsx
+        │   ├── Dialog.tsx
         │   ├── EmptyState.tsx
         │   ├── ErrorBanner.tsx
         │   ├── Logo.tsx
@@ -216,6 +230,7 @@ Zenith-AI/
         │   ├── MessageMarkdown.tsx
         │   ├── ModelSelector.tsx
         │   ├── SettingsModal.tsx
+        │   ├── ShareDialog.tsx
         │   ├── Sidebar.tsx
         │   ├── ThemeToggle.tsx
         │   └── TypingIndicator.tsx
@@ -242,6 +257,7 @@ Zenith-AI/
         │   ├── sse.ts
         │   └── utils.ts
         └── styles/
+            ├── account.css
             ├── chat.css
             └── globals.css
 ```

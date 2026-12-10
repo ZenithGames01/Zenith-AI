@@ -1,5 +1,6 @@
-import { ArrowUp, Paperclip, Square, X } from "lucide-react";
+import { ArrowUp, Mic, MicOff, Paperclip, Square, X } from "lucide-react";
 import { useCallback, useLayoutEffect, useRef, useState } from "react";
+import { useVoiceInput } from "../hooks/useVoiceInput";
 import type { Model } from "../lib/contracts";
 
 const limit = 30_000;
@@ -8,6 +9,7 @@ const fileLimit = 24_000;
 type Props = {
   draft: string;
   setDraft: (text: string) => void;
+  appendDraft: (text: string) => void;
   registerField: (node: HTMLTextAreaElement | null) => void;
   model?: Model;
   busy: boolean;
@@ -20,6 +22,7 @@ type Props = {
 export function Composer({
   draft,
   setDraft,
+  appendDraft,
   registerField,
   model,
   busy,
@@ -43,6 +46,7 @@ export function Composer({
   );
   const picker = useRef<HTMLInputElement>(null);
   const reading = useRef(0);
+  const voice = useVoiceInput();
   const file = model?.capabilities.fileUpload ? attachment : undefined;
   const message = file
     ? `${draft.trim()}\n\nAttachment: ${file.name}\n${file.text}`.trim()
@@ -139,6 +143,35 @@ export function Composer({
           }}
         />
         <div className="composer-tools">
+          {voice.supported && (
+            <button
+              type="button"
+              className="chat-icon-button"
+              aria-label={
+                voice.listening ? "Stop voice input" : "Start voice input"
+              }
+              aria-pressed={voice.listening}
+              title={
+                voice.listening
+                  ? "Stop voice input"
+                  : "Dictate with your browser"
+              }
+              disabled={busy && !voice.listening}
+              onClick={() => voice.toggle(appendDraft)}
+            >
+              {voice.listening ? <MicOff size={19} /> : <Mic size={19} />}
+            </button>
+          )}
+          {voice.listening && (
+            <span className="voice-status" role="status">
+              Listening…
+            </span>
+          )}
+          {voice.error && (
+            <span className="composer-notice" role="alert">
+              {voice.error}
+            </span>
+          )}
           {model?.capabilities.fileUpload && (
             <>
               <input
