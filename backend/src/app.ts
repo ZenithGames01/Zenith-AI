@@ -60,7 +60,7 @@ export function createApp(config: AppConfig, db: ZenithDatabase, signingSecret: 
     databaseHealth.get();
     res.json({ status: "ok" });
   });
-  api.use(limits.perIp, auth.readSession, limits.perUser, express.json({ limit: "256kb" }));
+  api.use(auth.readSession, limits.perIp, limits.perUser, express.json({ limit: "256kb" }));
   api.use("/auth", authRouter(db, config, auth, limits.auth));
   api.use("/admin", adminRouter(db, registry, moderate, limits.modelTest));
   api.use("/models", modelsRouter(registry));

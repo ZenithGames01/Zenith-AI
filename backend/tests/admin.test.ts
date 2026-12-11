@@ -128,3 +128,41 @@ test("seeding leaves an existing password and sample data intact, with usage vis
     inputTokens: expect.any(Number), outputTokens: expect.any(Number), lastUsedAt: expect.any(String),
   });
 });
+
+test("allows admin chat after API rate limits are exhausted and records model usage", async () => {
+  const conversation = await (await api("/conversations", "POST", {})).json();
+  const conversationId: string = conversation.conversation.id;
+  const prompt = {
+    conversationId,
+    modelId: "zenith-mini-0.5-beta",
+    messages: [{ role: "user", content: "Who are you?" }],
+  };
+
+  async function exhaustRequests(cookie: string, limit: number) {
+    for (let count = 0; count <= limit; count++) {
+      const response = await api("/models", "GET", undefined, cookie);
+      if (response.status === 429) return response.json();
+      expect(response.status).toBe(200);
+      await response.arrayBuffer();
+    }
+    throw new Error("Expected the API to rate limit repeated requests.");
+  }
+
+  expect(await exhaustRequests(member, 120)).toMatchObject({ error: { code: "RATE_LIMITED" } });
+  expect((await api("/chat/stream", "POST", prompt, member)).status).toBe(429);
+  expect(await exhaustRequests("", 180)).toMatchObject({ error: { code: "RATE_LIMITED" } });
+  expect((await api("/models")).status).toBe(429);
+  expect((await api("/chat/stream", "POST", prompt, "")).status).toBe(429);
+
+  const reply = await api("/chat/stream", "POST", prompt);
+  expect(reply.status).toBe(200);
+  expect(reply.headers.get("content-type")).toMatch(/^text\/event-stream/);
+  expect(await reply.text()).toContain("event: done");
+  const retry = await api("/chat/regenerate", "POST", { conversationId });
+  expect(retry.status).toBe(200);
+  expect(await retry.text()).toContain("event: done");
+  const stop = await api("/chat/stop", "POST", { conversationId });
+  expect(stop.status).toBe(200);
+  expect(await stop.json()).toEqual({ stopped: false });
+  expect(db.prepare("SELECT id FROM usage_logs WHERE conversation_id = ?").all(conversationId)).toHaveLength(2);
+});
