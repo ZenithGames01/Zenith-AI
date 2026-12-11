@@ -15,6 +15,7 @@ async function start() {
   try {
     registry = await createModelRegistry(db, {
       providerOrigins: config.providerOrigins,
+      releasePhase: config.modelReleasePhase,
       watch: process.env.NODE_ENV !== "production" && import.meta.url.endsWith(".ts"),
     });
     const app = createApp(config, db, getSigningSecret(config), registry);

@@ -1,6 +1,7 @@
 import { unwatchFile, watchFile } from "node:fs";
 import { z } from "zod";
 import type { ZenithModel } from "../../../config/models.config.js";
+import { modelReleasePhases, type ModelReleasePhase } from "../config.js";
 import type { ZenithDatabase } from "../db/client.js";
 import { HttpError } from "../middleware/errorHandler.js";
 import { modelId, zenithModelSchema } from "./modelSchema.js";
@@ -16,6 +17,7 @@ type RegistryOptions = {
   source?: URL;
   watch?: boolean;
   providerOrigins?: ReadonlySet<string>;
+  releasePhase?: ModelReleasePhase;
   onReloadError?: (message: string) => void;
 };
 
@@ -97,6 +99,7 @@ export type ModelRegistry = Awaited<ReturnType<typeof createModelRegistry>>;
 export async function createModelRegistry(db: ZenithDatabase, options: RegistryOptions = {}) {
   const source = options.source ?? configUrl;
   const origins = options.providerOrigins ?? new Set<string>();
+  const releaseIndex = modelReleasePhases.indexOf(options.releasePhase ?? "beta");
   const overrides = db.prepare<[], OverrideRow>("SELECT model_id, definition, deleted FROM model_overrides");
   const overrideById = db.prepare<[string], OverrideRow>("SELECT model_id, definition, deleted FROM model_overrides WHERE model_id = ?");
   const writeOverride = db.prepare<[string, string, number]>(`
@@ -215,8 +218,23 @@ export async function createModelRegistry(db: ZenithDatabase, options: RegistryO
     else removeOverride.run(id);
   });
 
+  function versionReleased(version: string) {
+    if (/^0\.5(?: beta)?$/i.test(version)) return true;
+    const match = /^1\.([0-9]+)(?: beta)?$/i.exec(version);
+    return match !== null && Number(match[1]) + 1 <= releaseIndex;
+  }
+
+  function released(model: ZenithModel) {
+    const sourceVersion = definitions.get(model.id)?.version ?? model.version;
+    return versionReleased(sourceVersion) && versionReleased(model.version);
+  }
+
+  function canView(model: ZenithModel, tier: ZenithModel["accessTier"]) {
+    return tierRank[tier] >= tierRank[model.accessTier];
+  }
+
   function allows(model: ZenithModel, tier: ZenithModel["accessTier"]) {
-    return model.enabled && tierRank[tier] >= tierRank[model.accessTier];
+    return model.enabled && canView(model, tier) && (model.accessTier === "admin" || released(model));
   }
 
   return {
@@ -226,6 +244,9 @@ export async function createModelRegistry(db: ZenithDatabase, options: RegistryO
     patch: patch.immediate,
     remove: remove.immediate,
     listForTier: (tier: ZenithModel["accessTier"]) => listAll().filter((model) => allows(model, tier)).map(publicModel),
+    catalogForTier: (tier: ZenithModel["accessTier"]) => listAll()
+      .filter((model) => model.accessTier !== "admin" && canView(model, tier) && released(model))
+      .map((model) => ({ ...publicModel(model), available: model.enabled })),
     getForTier(id: string, tier: ZenithModel["accessTier"]) {
       const model = get(id);
       return model && allows(model, tier) ? model : undefined;

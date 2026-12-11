@@ -66,6 +66,10 @@ To build and start the compiled backend, run `npm --prefix backend run build` an
 
 To enroll another admin at a specific address, configure both `ADMIN_EMAIL` and `ADMIN_REGISTRATION_TOKEN` on the backend. Register the reserved address through `POST /api/auth/register` with the `X-Admin-Registration-Token` header. Keep the token with the operator who sets up the account.
 
+### Model releases
+
+The public catalog starts with the 0.5 lineup, including betas. On launch day, set `MODEL_RELEASE_PHASE=release` in the backend environment and restart the backend. For each numbered update, use `update-1` through `update-6`. For example, `update-2` exposes 1.2 and earlier releases. The catalog labels released models without active providers as unavailable. Verify the providers and enable each model separately before it can serve chat requests. Admins can test providers through the admin dashboard ahead of release.
+
 For a separate local demo database with three sample conversations, run:
 
 ```sh
@@ -80,7 +84,8 @@ The seed command creates `demo@example.test` and displays a generated password o
 | API | Purpose |
 | --- | --- |
 | `/api/auth/register`, `/api/auth/login`, `/api/auth/me`, `/api/auth/logout` | Account creation and cookie sessions |
-| `GET /api/models`, `GET /api/models/:id` | Enabled models available to the caller’s tier |
+| `GET /api/models` | Runnable models and the released catalog for the caller’s tier |
+| `GET /api/models/:id` | Details for a runnable model available to the caller |
 | `/api/conversations`, `/api/conversations/:id` | Conversation list and management |
 | `POST /api/chat/stream`, `POST /api/chat/regenerate`, `POST /api/chat/stop` | Streaming, regeneration, and cancellation |
 | `POST /api/conversations/:id/share`, `GET /api/shared/:token` | Create or read a branch snapshot |

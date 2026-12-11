@@ -9,7 +9,7 @@ import { getSigningSecret } from "../src/middleware/auth.js";
 import { createModelRegistry, type ModelRegistry } from "../src/services/modelRegistry.js";
 
 const seedPassword = "sample-test-passphrase";
-const createInput = { id: "community-demo", name: "Community Demo", provider: "mock", systemPrompt: "Welcome the user." };
+const createInput = { id: "community-demo", name: "Community Demo", version: "0.5", provider: "mock", systemPrompt: "Welcome the user." };
 let db: ZenithDatabase;
 let registry: ModelRegistry;
 let server: Server;

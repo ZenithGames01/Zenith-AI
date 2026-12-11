@@ -6,7 +6,8 @@ import { modelId } from "../services/modelSchema.js";
 export function modelsRouter(registry: ModelRegistry) {
   const router = Router();
   router.get("/", (req, res) => {
-    res.json({ models: registry.listForTier(req.session?.user.tier ?? "free") });
+    const tier = req.session?.user.tier ?? "free";
+    res.json({ models: registry.listForTier(tier), catalog: registry.catalogForTier(tier) });
   });
   router.get("/:id", (req, res) => {
     const id = modelId.safeParse(req.params.id);

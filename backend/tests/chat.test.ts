@@ -101,6 +101,26 @@ async function complete(response: Response) {
   return { userMessage, assistantMessage, title: done.data.conversation?.title, tokens: deltas.length };
 }
 
+test("lists only the beta lineup and blocks direct requests for unreleased models", async () => {
+  const futureId = "zenith-exotic-1-0";
+  registry.patch(futureId, { enabled: true });
+  const response = await api("/models", "GET", undefined, "");
+  expect(response.status).toBe(200);
+  const { models, catalog } = await response.json();
+  expect(models.map(({ id }: { id: string }) => id)).toEqual([modelId]);
+  expect(catalog.map(({ name }: { name: string }) => name)).toEqual([
+    "Mini 0.5 Beta", "Core 0.5", "Pro 0.5", "Code 0.5",
+    "Pixma 0.5 Beta", "Vectra 0.5 Beta", "Helios 0.5 Beta",
+  ]);
+  expect((await api(`/models/${futureId}`, "GET", undefined, visitor)).status).toBe(404);
+  const conversationId = await makeConversation();
+  const blocked = await api("/chat/stream", "POST", {
+    conversationId, modelId: futureId, messages: [{ role: "user", content: "Hello" }],
+  });
+  expect(blocked.status).toBe(404);
+  expect(await blocked.json()).toMatchObject({ error: { code: "MODEL_NOT_FOUND" } });
+});
+
 test("streams and saves chat, creates a sibling on regenerate, and snapshots one branch", async () => {
   const id = await makeConversation();
   const first = await complete(await stream(id, "Explain how rainbows form"));

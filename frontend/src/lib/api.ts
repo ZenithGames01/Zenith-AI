@@ -7,6 +7,7 @@ import {
   type AdminModelPatch,
 } from "./adminContracts";
 import {
+  catalogModel,
   conversation,
   detail,
   message,
@@ -166,9 +167,12 @@ export const api = {
     logout: () => empty("/auth/logout", { method: "POST" }),
   },
   models: {
-    list: async (signal?: AbortSignal) =>
-      (await json("/models", z.object({ models: z.array(model) }), { signal }))
-        .models,
+    list: (signal?: AbortSignal) =>
+      json(
+        "/models",
+        z.object({ models: z.array(model), catalog: z.array(catalogModel) }),
+        { signal },
+      ),
   },
   conversations: {
     removeAll: () =>

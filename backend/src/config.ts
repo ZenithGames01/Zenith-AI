@@ -7,6 +7,9 @@ const originSchema = z.url({ protocol: /^https?$/ }).transform((origin) => new U
 const originsSchema = z.string().default("").transform((value) =>
   value.split(",").map((origin) => origin.trim()).filter(Boolean),
 ).pipe(z.array(originSchema));
+export const modelReleasePhases = ["beta", "release", "update-1", "update-2", "update-3", "update-4", "update-5", "update-6"] as const;
+export type ModelReleasePhase = typeof modelReleasePhases[number];
+
 const envSchema = z.object({
   HOST: optionalValue.transform((value) => value ?? "127.0.0.1"),
   PORT: z.coerce.number().int().min(1).max(65535).default(3001),
@@ -16,6 +19,7 @@ const envSchema = z.object({
   TRUST_PROXY_HOPS: z.coerce.number().int().min(0).max(5).default(0),
   CORS_ORIGINS: originsSchema,
   PROVIDER_ALLOWED_ORIGINS: originsSchema,
+  MODEL_RELEASE_PHASE: z.enum(modelReleasePhases).default("beta"),
   MODERATION_BLOCKLIST: z.string().max(8192).default(""),
   ADMIN_EMAIL: optionalValue.pipe(z.email().optional()).transform((value) => value?.toLowerCase()),
   ADMIN_REGISTRATION_TOKEN: optionalValue.pipe(z.string().min(32).optional()),
@@ -46,6 +50,7 @@ export function parseConfig(env: NodeJS.ProcessEnv, projectRoot: string) {
     trustProxyHops: values.TRUST_PROXY_HOPS,
     corsOrigins: new Set(values.CORS_ORIGINS),
     providerOrigins: new Set(values.PROVIDER_ALLOWED_ORIGINS),
+    modelReleasePhase: values.MODEL_RELEASE_PHASE,
     moderationBlocklist: values.MODERATION_BLOCKLIST,
     adminEmail: values.ADMIN_EMAIL,
     adminRegistrationToken: values.ADMIN_REGISTRATION_TOKEN,

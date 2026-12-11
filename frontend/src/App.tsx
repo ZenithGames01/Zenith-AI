@@ -59,7 +59,7 @@ function Header() {
 }
 
 function ModelCatalog() {
-  const models = useModelStore((state) => state.models);
+  const models = useModelStore((state) => state.catalog);
   const status = useModelStore((state) => state.status);
   const error = useModelStore((state) => state.error);
   const load = useModelStore((state) => state.load);
@@ -70,7 +70,7 @@ function ModelCatalog() {
       aria-labelledby="model-heading"
     >
       <div className="model-heading-row">
-        <h2 id="model-heading">Available models</h2>
+        <h2 id="model-heading">Model catalog</h2>
         {status === "ready" && models.length > 1 && (
           <span className="model-count">{models.length} models</span>
         )}
@@ -114,15 +114,21 @@ function ModelCatalog() {
                 <p>{model.description}</p>
               </div>
               <div className="model-specs">
-                {model.capabilities.streaming && (
-                  <span>
-                    <Waves size={16} aria-hidden="true" /> Streaming
-                  </span>
+                {model.available ? (
+                  <>
+                    {model.capabilities.streaming && (
+                      <span>
+                        <Waves size={16} aria-hidden="true" /> Streaming
+                      </span>
+                    )}
+                    <span>
+                      {new Intl.NumberFormat().format(model.contextWindow)}{" "}
+                      token context
+                    </span>
+                  </>
+                ) : (
+                  <span>Unavailable</span>
                 )}
-                <span>
-                  {new Intl.NumberFormat().format(model.contextWindow)} token
-                  context
-                </span>
               </div>
             </li>
           ))}

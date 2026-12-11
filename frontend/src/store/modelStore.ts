@@ -1,10 +1,11 @@
 import { create } from "zustand";
 import { api } from "../lib/api";
-import type { Model } from "../lib/contracts";
+import type { CatalogModel, Model } from "../lib/contracts";
 import { readError } from "../lib/errors";
 
 type ModelState = {
   models: Model[];
+  catalog: CatalogModel[];
   selectedModelId: string | null;
   status: "idle" | "loading" | "ready" | "error";
   error: string | null;
@@ -16,6 +17,7 @@ export const useModelStore = create<ModelState>((set, get) => {
   let controller: AbortController | undefined;
   return {
     models: [],
+    catalog: [],
     selectedModelId: null,
     status: "idle",
     error: null,
@@ -27,17 +29,17 @@ export const useModelStore = create<ModelState>((set, get) => {
       set({
         status: "loading",
         error: null,
-        ...(clear ? { models: [], selectedModelId: null } : {}),
+        ...(clear ? { models: [], catalog: [], selectedModelId: null } : {}),
       });
       try {
-        const models = await api.models.list(request.signal);
+        const { models, catalog } = await api.models.list(request.signal);
         if (request.signal.aborted) return;
         const preferred = get().selectedModelId ?? selected;
         const selectedModelId =
           models.find(({ id }) => id === preferred)?.id ??
           models[0]?.id ??
           null;
-        set({ models, selectedModelId, status: "ready" });
+        set({ models, catalog, selectedModelId, status: "ready" });
       } catch (error) {
         if (!request.signal.aborted)
           set({ status: "error", error: readError(error) });

@@ -42,6 +42,8 @@ export const model = z.object({
   }),
 });
 export type Model = z.infer<typeof model>;
+export const catalogModel = model.extend({ available: z.boolean() });
+export type CatalogModel = z.infer<typeof catalogModel>;
 
 export const conversation = z.object({
   id: z.string(),
