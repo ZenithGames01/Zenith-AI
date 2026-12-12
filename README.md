@@ -258,3 +258,48 @@ ZENITH_MINI_BASE_URL=http://127.0.0.1:8095/v1 npm --prefix backend run dev
 ```
 
 With an empty `ZENITH_MINI_BASE_URL`, the app uses scripted Mini replies. For a separately hosted OpenAI-compatible endpoint, set the URL and upstream model ID. Set an API key in the backend environment if the endpoint requires one.
+
+### Continue Mini training in short sessions
+
+The [broader curriculum](ml/mini-curriculum.json) adds school subjects, beginner coding, quick answers, event summaries from supplied notes, and examples of asking for missing information. Training interleaves these subjects with the original examples. The curriculum includes a separate evaluation split for each subject.
+
+```sh
+python ml/train.py --curriculum ml/mini-curriculum.json \
+  --start-from ml/checkpoints/mini-0.5-beta --output data/mini-round-1 \
+  --epochs 1 --learning-rate 0.00012 --minutes 15
+```
+
+A timed session saves the adapter and a training state file. If the step count is below the total, resume with the same base, curriculum, learning rate, precision, and number of epochs. Use a new output directory.
+
+```sh
+python ml/train.py --curriculum ml/mini-curriculum.json \
+  --resume data/mini-round-1 --output data/mini-round-1-resumed \
+  --epochs 1 --learning-rate 0.00012 --minutes 15
+```
+
+On a CPU with hardware bfloat16 support, add `--bf16` to every command in the training run. The budget includes loading the model. The trainer stops between steps to leave time for saving.
+
+Compare the finished adapter with the original on the held-out examples. Pass the output directory of the last session.
+
+```sh
+python ml/eval.py data/mini-round-1 --curriculum ml/mini-curriculum.json \
+  --reference-adapter ml/checkpoints/mini-0.5-beta --generate
+```
+
+The [follow-up curriculum](ml/mini-followup.json) practices worked math, preserving key facts in summaries, and following requested answer formats. Start this second pass from the first completed adapter. Repeat `--curriculum` so the broader examples stay in the mix.
+
+```sh
+python ml/train.py --curriculum ml/mini-curriculum.json --curriculum ml/mini-followup.json \
+  --start-from data/mini-round-1 --output data/mini-round-2 \
+  --epochs 1 --learning-rate 0.0001 --minutes 15
+```
+
+The [answer-completion curriculum](ml/mini-completion.json) practices finishing clear requests, answering fill-in questions, and asking one focused question when an essential detail is missing. Start from the second completed adapter for this pass.
+
+```sh
+python ml/train.py --curriculum ml/mini-curriculum.json --curriculum ml/mini-followup.json \
+  --curriculum ml/mini-completion.json --start-from data/mini-round-2 \
+  --output data/mini-round-3 --epochs 1 --learning-rate 0.00006 --minutes 15
+```
+
+The [curriculum checkpoint](ml/checkpoints/mini-0.5-beta-curriculum) includes the final adapter and the results of these checks.

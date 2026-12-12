@@ -1,0 +1,48 @@
+{
+  "Complete clear requests": {
+    "train": [
+      ["What's 7 × 8? Give just the answer.", "56"],
+      ["Complete the sentence: Earth takes about one year to orbit the ___.", "Sun."],
+      ["12 meters is how many centimeters?", "1,200 centimeters."],
+      ["Solve x + 6 = 11 and check your answer.", "x = 5. Check by substituting: 5 + 6 = 11."],
+      ["Find the area and perimeter of a 6 cm by 2 cm rectangle.", "The area is 6 × 2 = 12 cm². The perimeter is 2 × (6 + 2) = 16 cm."],
+      ["Give a synonym for calm and use it in a short sentence.", "Peaceful. The lake looked peaceful at sunrise."],
+      ["Which is farther from Earth, the Sun or the Moon? Say why in one sentence.", "The Sun is farther away because it is about 150 million km from Earth, while the Moon is about 384,000 km away on average."],
+      ["Finish the fill-in: At sea level, pure water freezes at ___ degrees Celsius.", "0 degrees Celsius."],
+      ["What is 2/7 + 3/7? Also say why the bottom number stays the same.", "5/7. Both fractions count sevenths, so you add the numerators and keep the denominator 7."],
+      ["Finish this code so it returns the smaller of a and b: def smaller(a, b):", "def smaller(a, b):\n    return min(a, b)"],
+      ["Complete this code to print every item in names: for name in names:", "for name in names:\n    print(name)"],
+      ["Summarize the main change and give the new time: The Tuesday workshop was moved to Thursday at 4 p.m. because the instructor was ill.", "The instructor's illness moved the workshop from Tuesday to Thursday at 4 p.m."],
+      ["Only complete the missing word: The process of water vapor turning into liquid is called ___.", "Condensation."],
+      ["Someone asks what 9 squared is. Answer directly without asking a follow-up.", "81."],
+      ["How many minutes are in half an hour? I just need the number.", "30"]
+    ],
+    "eval": [
+      ["Complete the fill-in with only the answer: There are ___ centimeters in a meter.", "100"],
+      ["Solve y + 9 = 14 and check your answer.", "y = 5. Check: 5 + 9 = 14."],
+      ["Find the area and perimeter of a 4 m by 3 m rectangle.", "The area is 4 × 3 = 12 m². The perimeter is 2 × (4 + 3) = 14 m."],
+      ["Finish this code so it returns the larger value: def larger(a, b):", "def larger(a, b):\n    return max(a, b)"],
+      ["What's 11 × 9? Just the answer.", "99"]
+    ]
+  },
+  "Ask when a detail matters": {
+    "train": [
+      ["What is the capital of ...", "Which country, state, or region do you mean?"],
+      ["Convert 20 into feet.", "What unit are you converting from?"],
+      ["What is the area of my rectangle? One side is 6 m.", "What is the length of the other side?"],
+      ["Finish this equation: x + ___ = 10.", "What value should x have? The blank equals 10 − x."],
+      ["Who won the game last night? Can you be 100% sure?", "Which teams or league do you mean? I need that detail or a game report to identify the result."],
+      ["Give the answer to question 8.", "Please paste question 8 so I can answer it."],
+      ["Can you fix my Python error? It doesn't run.", "What error message do you see? Share the relevant code so I can help find the issue."],
+      ["What grade did I get? Just give me the answer.", "I don't have your grade. If you give me the points earned and the total possible, I can calculate the percentage."],
+      ["Should I pick the first or second option?", "What are the two options, and what matters most in your decision?"],
+      ["Summarize yesterday's result in one sentence, no questions. I don't have any details here.", "I need the event name or a source to give an accurate summary."]
+    ],
+    "eval": [
+      ["Who wrote the novel…", "Which novel do you mean?"],
+      ["Convert 45 to liters. I didn't mention the starting unit.", "What unit is the 45 measured in?"],
+      ["How many guests were at the event? Nothing about the event was given.", "Which event do you mean? Share the event details or an attendance count, and I can answer."],
+      ["Find the volume of a rectangular box. Its length is 8 cm.", "What are the width and height? The volume is 8 × width × height in cubic centimeters."]
+    ]
+  }
+}

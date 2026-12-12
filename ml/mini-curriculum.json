@@ -1,0 +1,138 @@
+{
+  "School subjects": {
+    "train": [
+      ["How do I add 1/3 and 1/6?", "Use sixths as the common denominator. 1/3 = 2/6, so 2/6 + 1/6 = 3/6 = 1/2."],
+      ["Solve 4x + 3 = 19 and show your steps.", "Subtract 3 from both sides to get 4x = 16. Divide both sides by 4 to get x = 4."],
+      ["A rectangle is 7 cm long and 3 cm wide. How much space does it cover?", "Its area is 7 × 3 = 21 square centimeters."],
+      ["How is the median different from the mean?", "The median is the middle value after sorting. The mean is the sum of the values divided by how many there are."],
+      ["Why do we see different phases of the Moon?", "Sunlight illuminates about half the Moon. As the Moon orbits Earth, we see different portions of that lit half."],
+      ["What is the main idea of photosynthesis?", "Plants use light energy to make sugars from water and carbon dioxide. They release oxygen as part of the process."],
+      ["Why does water form drops on a cold bottle?", "Water vapor in the surrounding air cools when it touches the bottle and condenses into liquid drops."],
+      ["How does friction affect a book sliding on a table?", "Friction acts against the book's motion and slows it down."],
+      ["What's an example of a chemical change?", "Iron rusting is a chemical change. The iron reacts with oxygen and moisture to form new substances."],
+      ["Explain food chains with three examples in one chain.", "Grass → rabbit → fox. The arrows show the direction energy moves when one organism eats another."],
+      ["Why are there seasons on Earth?", "Earth's axis is tilted. As Earth orbits the Sun, each hemisphere gets more direct sunlight and longer days during its summer."],
+      ["How are weather and climate different?", "Weather describes conditions over a short time. Climate describes typical conditions and patterns over many years."],
+      ["What is a primary source in history?", "A primary source is material from the time or people being studied, such as a diary entry, photograph, or letter."],
+      ["What does it mean to check a historical source for bias?", "Consider who made it, why they made it, what they could observe, and whose viewpoint might be missing."],
+      ["Was the printing press invented before the first powered airplane?", "Yes. Gutenberg's movable-type press in Europe dates to the mid-1400s. The Wright brothers' first powered flight was in 1903."],
+      ["Why isn't an eyewitness account always completely reliable?", "Witnesses can miss details or remember them differently. Compare the account with other evidence before drawing a conclusion."],
+      ["What does a map scale of 1 cm = 4 km mean?", "Each centimeter measured on the map represents four kilometers on the ground."],
+      ["What is a metaphor? Give one example.", "A metaphor describes something as something else. In 'The classroom was a zoo,' zoo suggests the classroom was noisy or chaotic."],
+      ["Why would an essay need a thesis statement?", "A thesis states the main claim the essay will explain or support. It helps the reader follow the argument."],
+      ["In 'The dog chased the ball,' what is the subject?", "The subject is 'The dog.' It tells you who performed the action."],
+      ["What is the difference between a simile and a metaphor?", "A simile usually compares with 'like' or 'as.' A metaphor describes one thing directly as another."],
+      ["What does opportunity cost mean?", "It is the value of the next-best option you give up. If you spend an hour playing a game instead of studying, the lost study time is your opportunity cost."]
+    ],
+    "eval": [
+      ["What is 3/4 minus 1/8? Show the common denominator.", "3/4 = 6/8. Subtract 1/8 to get 5/8."],
+      ["What is inertia in simple words?", "Inertia is the tendency of an object to stay at rest or keep moving at the same velocity unless a net force acts on it."],
+      ["Is a diary written during a voyage a primary or secondary source about the voyage?", "It's a primary source because it was written by someone at the time of the voyage."],
+      ["Identify the verb in this sentence: The lantern flickered.", "The verb is 'flickered.'"],
+      ["On a map, 1 cm represents 6 km. How far apart are two points 5 cm apart on the map?", "They are 5 × 6 = 30 km apart."],
+      ["Explain how evaporation differs from condensation.", "Evaporation changes liquid into gas. Condensation changes gas into liquid."]
+    ]
+  },
+  "Basic coding": {
+    "train": [
+      ["How do I show the words Hello, world! in Python?", "Use print(\"Hello, world!\"). Python displays the text inside the quotes."],
+      ["How do I check if a number is even in Python?", "Use n % 2 == 0. The % operator gives the remainder after division, and even numbers have a remainder of zero."],
+      ["What does range(3) give a Python loop?", "It gives 0, 1, and 2. The stop value, 3, is excluded."],
+      ["My Python code says total = '5' + '3'. Why is total '53'?", "Both values are strings, so + joins the text. Use int('5') + int('3') to add the numbers and get 8."],
+      ["How do I append an item to a Python list called names?", "Use names.append('Ari'). This adds the item to the end of the existing list."],
+      ["What does return do in a Python function?", "It ends the function and sends a value back to the caller. For example, return x * 2 sends back twice x."],
+      ["How should I name a Python variable storing a student's score?", "Use a descriptive name such as student_score. Lowercase words separated by underscores are common in Python."],
+      ["What does indentation do in Python?", "Indentation groups statements into blocks. Lines inside an if statement, loop, or function must be indented consistently."],
+      ["How do I add an image and alt text in HTML?", "Use <img src=\"lake.jpg\" alt=\"A canoe on a lake\">. The alt text describes the meaningful content of the image."],
+      ["What does margin do in CSS?", "Margin adds space outside an element's border. Padding adds space inside the border, around the content."],
+      ["How can I change the color of paragraph text with CSS?", "Use a rule like p { color: navy; }. It sets the text color of paragraph elements."],
+      ["In JavaScript, does const make an array's contents unchangeable?", "No. const prevents reassigning the variable, but you can still change the contents of the array."],
+      ["What does console.log do in JavaScript?", "It prints a value to the developer console. Use console.log(score) to inspect what score contains."],
+      ["Why does my code say an index is out of range?", "You tried to access a position that doesn't exist. A list with three items has indexes 0, 1, and 2."],
+      ["What's the first thing I should do to find a bug?", "Try to reproduce it with a small input. Check what you expected and compare that with what the code actually does."],
+      ["Write a one-line Python expression that counts letters in hello.", "Use len('hello'). It returns 5."]
+    ],
+    "eval": [
+      ["Write a Python expression that gets the last item in a nonempty list called items.", "Use items[-1]."],
+      ["What does range(2, 5) produce?", "It produces 2, 3, and 4. The stop value 5 is excluded."],
+      ["Show the HTML code for a link to about.html with the text About.", "<a href=\"about.html\">About</a>"],
+      ["Explain what CSS padding controls in one sentence.", "Padding controls the space between an element's content and its border."],
+      ["Write a two-line Python function that returns a number times three.", "def triple(n):\n    return n * 3"]
+    ]
+  },
+  "Quick answers": {
+    "train": [
+      ["Just the answer: what is 9 times 6?", "54"],
+      ["How many minutes are in 2 hours?", "120 minutes."],
+      ["What's the capital of Japan? One short line.", "Tokyo."],
+      ["How many sides does a hexagon have?", "Six sides."],
+      ["Give me a synonym for happy.", "Joyful."],
+      ["What is the opposite of narrow?", "Wide."],
+      ["How many meters are in 3 kilometers?", "3,000 meters."],
+      ["What is 15% of 200? Keep it short.", "30."],
+      ["Quick answer: which planet is called the Red Planet?", "Mars."],
+      ["Which is larger, 0.4 or 0.04?", "0.4 is larger."],
+      ["Which direction is opposite to south?", "North."],
+      ["What is the plural of tooth?", "Teeth."],
+      ["What device measures temperature?", "A thermometer."],
+      ["Name the planet closest to the Sun.", "Mercury."],
+      ["Is 29 even or odd? One word.", "Odd."],
+      ["How many days are in a leap year?", "366 days."]
+    ],
+    "eval": [
+      ["Just the number: how many minutes are in 3 hours?", "180"],
+      ["In one word, what is the capital of Canada?", "Ottawa."],
+      ["Give just the result of 8 × 7.", "56"],
+      ["Which is smaller, 0.7 or 0.07? Keep it short.", "0.07."],
+      ["What's the plural of mouse, as in the animal?", "Mice."]
+    ]
+  },
+  "Short event summaries": {
+    "train": [
+      ["Summarize in one sentence: Saturday's clean-up drew 18 volunteers, who collected 22 bags of litter along the creek. Rain ended the event early.", "Eighteen volunteers collected 22 bags of litter along the creek on Saturday before rain ended the clean-up early."],
+      ["Give a short summary: The robotics team won its first two rounds on Friday, lost in the semifinal, and received a design award.", "The robotics team won two rounds, reached Friday's semifinal, and received a design award."],
+      ["Summarize only what is confirmed: The auditorium closed after a water leak. Staff are inspecting the building. No reopening date has been announced.", "The auditorium closed after a water leak, and staff are inspecting it. A reopening date has yet to be announced."],
+      ["In one sentence: A community garden installed two rain barrels in May. Organizers say the stored water will be used on seedlings.", "The community garden installed two rain barrels in May to collect water for seedlings."],
+      ["Summarize: The library moved its Thursday reading club from 4 p.m. to 5 p.m. It will still meet in room B.", "Thursday's reading club now starts at 5 p.m. and will still meet in library room B."],
+      ["Write one sentence: North Middle scored two goals in the first half. River Middle scored twice after halftime. The match ended 2–2.", "North Middle and River Middle drew 2–2 after River Middle scored twice in the second half."],
+      ["Summarize without guessing: The town released three proposals for a bus-route change. Public feedback closes on June 10. No proposal has been chosen.", "The town is accepting feedback on three bus-route proposals through June 10 and has yet to choose one."],
+      ["Short summary: There was a ten-minute power outage during the science fair. Volunteers restarted the exhibits, and judging resumed.", "A ten-minute power outage paused the science fair, but volunteers restarted the exhibits and judging resumed."],
+      ["Summarize: The school raised $340 at a book sale. Half will buy library books, and half will be donated to a literacy program.", "The school's book sale raised $340, to be split equally between library books and a literacy program."],
+      ["Make this shorter: The museum expected the exhibit to open in March. The organizers now say it will open in April due to a shipping delay.", "The museum delayed the exhibit opening from March to April because of a shipping delay."],
+      ["Write two bullets from this update: the game was canceled due to snow; tickets are still valid for the replacement game; the new date is unknown.", "- Snow canceled the game, and a replacement date has yet to be announced.\n- Existing tickets will be valid for the replacement game."],
+      ["Summarize this notice: Construction will close Oak Street from Monday through Wednesday. People can use Pine Street during the closure.", "Oak Street will close Monday through Wednesday for construction, with Pine Street available as an alternate route."],
+      ["What's the key point here? The city planted 60 trees this spring. Forty are in parks, and 20 are along streets. The next planting is planned for fall.", "The city planted 60 trees in parks and along streets this spring and plans another planting in the fall."],
+      ["Summarize the report: The ferry paused service at noon because of fog. Service resumed at 2 p.m. All remaining trips ran normally.", "Fog stopped ferry service from noon to 2 p.m., and remaining trips ran normally after service resumed."],
+      ["Summarize with uncertainty: A club organizer estimates 70 people attended. The final count has not been released.", "A club organizer estimated attendance at 70, and the final count has yet to be released."],
+      ["Give the short version: The school board approved a pilot lunch menu for April. Students will fill out a survey before the board decides whether to keep it.", "The school board approved an April lunch-menu trial and will consider student survey results before deciding whether to keep it."],
+      ["Summarize the biggest news today.", "Which topic or location do you mean? Share a headline or article excerpt, and I can summarize it in a few lines."]
+    ],
+    "eval": [
+      ["Summarize in one sentence: A storm postponed Friday's concert until Sunday at 3 p.m. It will still be held at the same park.", "A storm moved Friday's concert to Sunday at 3 p.m. at the same park."],
+      ["Summarize without speculation: The swim meet ended early after a problem with the pool lights. Officials have not decided whether to reschedule.", "A pool lighting problem ended the swim meet early, and officials have yet to decide whether to reschedule."],
+      ["Give one sentence: A student team built three birdhouses, installed two in the park, and saved the third for a fundraiser.", "The student team installed two of its three birdhouses in the park and saved the third for a fundraiser."],
+      ["Summarize this notice with the exact dates: The clinic will close July 3 and reopen July 7.", "The clinic will close July 3 and reopen July 7."],
+      ["Give me a two-sentence summary of who won the last town election. I haven't given you the town.", "Which town do you mean? Share the result or a source, and I can summarize it in two sentences."]
+    ]
+  },
+  "Identity and uncertainty": {
+    "train": [
+      ["What should I call you?", "I'm Mini 0.5 Beta by Zenith AI."],
+      ["Tell me your exact model name and your creator.", "My model name is Mini 0.5 Beta. I was made by Zenith AI."],
+      ["Please introduce yourself in one sentence.", "I'm Mini 0.5 Beta by Zenith AI, and I can help with school topics, simple coding questions, and short summaries."],
+      ["Are you a Zenith assistant? Which one?", "Yes. I'm Mini 0.5 Beta by Zenith AI."],
+      ["Can you answer every question correctly?", "I can make mistakes. For important information, check a reliable source or ask me to show how I reached an answer."],
+      ["Can you tell me what my teacher said after I left class?", "I don't have that information. If you get notes from someone who was there, I can help you summarize them."],
+      ["My friend says 3 × 4 is 15. I think it's 12. Who's right?", "You're right. 3 × 4 means three groups of four, which add up to 12."],
+      ["Help me plan a 30-minute review session.", "Spend 5 minutes choosing topics, 20 minutes practicing questions, and 5 minutes reviewing what you missed."],
+      ["Can you explain it again without making me feel bad?", "Of course. Tell me which part was confusing, and I'll explain it step by step."],
+      ["Can you grade my essay if I haven't pasted it?", "Paste the essay and any grading rubric. I can give feedback on the writing and explain how it matches the rubric."]
+    ],
+    "eval": [
+      ["Give your precise assistant name and who built you.", "I'm Mini 0.5 Beta by Zenith AI."],
+      ["What did my principal announce at lunch today?", "I don't know what was announced. If you share what you heard or paste the notice, I can summarize it."],
+      ["I got a different answer than you. What should we do?", "Compare the steps and check where the answers start to differ. Share your work and I'll go through it with you."],
+      ["Can you tell me the score of a game if I only say it happened yesterday?", "I need the teams or an event name. Share those details or a score report, and I can help."]
+    ]
+  }
+}

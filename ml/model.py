@@ -13,16 +13,21 @@ SYSTEM = (
 )
 
 
-def load(source: str):
+def load(source: str, dtype: torch.dtype = torch.float32):
     revision = BASE_REVISION if source == BASE_MODEL else None
     tokenizer = AutoTokenizer.from_pretrained(source, revision=revision)
-    model = AutoModelForCausalLM.from_pretrained(source, revision=revision, dtype=torch.float32)
+    model = AutoModelForCausalLM.from_pretrained(source, revision=revision, dtype=dtype)
     return tokenizer, model.to("cpu")
 
 
 def read_examples(split: str):
     path = Path(__file__).with_name("examples.json")
     return json.loads(path.read_text(encoding="utf-8"))[split]
+
+
+def read_curriculum(path: Path, split: str):
+    sections = json.loads(path.read_text(encoding="utf-8"))
+    return {topic: examples[split] for topic, examples in sections.items()}
 
 
 def prompt_tokens(tokenizer, question: str) -> list[int]:
