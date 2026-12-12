@@ -231,3 +231,30 @@ providerConfig: {
 Unmapped fields retain their default names. Use `null` to omit a request field the endpoint does not accept. For streaming, choose `sse` or `ndjson` and set `capabilities.streaming: true`. SSE must carry JSON in each `data:` event and can end with `[DONE]`. NDJSON sends one JSON value per line. A `donePath` can identify a Boolean completion field. The endpoint must return the chunk text at `textPath`.
 
 Inside Docker, `127.0.0.1` means the backend container. If the inference server runs in another Compose service, use its service name and container port on a shared network. For a remote inference host, use its reachable HTTPS address. When a model fails its test, check the address from the backend’s network, confirm the served model ID, and review the key configuration. In **Admin → Test model**, an optional health probe may fail even when generation succeeds. To return to scripted demo replies, restore `provider: "mock"` with `providerConfig: { baseUrl: "", upstreamModel: "zenith-mini-0.5-beta" }` and reload the backend.
+
+## Train and try Mini 0.5 Beta locally
+
+The optional CPU workflow trains a small LoRA adapter on top of Qwen2.5-0.5B-Instruct. The examples in [`ml/examples.json`](ml/examples.json) are synthetic. The evaluation split stays out of training. Its loss measures how closely a model predicts these reference answers and is only a small preliminary check.
+
+Using the Python environment with `requirements.txt` installed, run these commands from the repository root to reproduce the training and evaluation.
+
+```sh
+python ml/train.py
+python ml/eval.py data/mini-adapter --generate
+```
+
+The first run downloads the base checkpoint (about 1 GB). Training writes a fresh adapter under `data/mini-adapter`. You can also try the [bundled adapter](ml/checkpoints/mini-0.5-beta) directly.
+
+```sh
+python ml/serve.py --adapter ml/checkpoints/mini-0.5-beta
+```
+
+The inference server listens on loopback and is intended for local development. Omit `--adapter` to serve the base checkpoint.
+
+In a separate terminal, start the backend with real Mini inference enabled, then start the frontend as usual.
+
+```sh
+ZENITH_MINI_BASE_URL=http://127.0.0.1:8095/v1 npm --prefix backend run dev
+```
+
+With an empty `ZENITH_MINI_BASE_URL`, the app uses scripted Mini replies. For a separately hosted OpenAI-compatible endpoint, set the URL and upstream model ID. Set an API key in the backend environment if the endpoint requires one.

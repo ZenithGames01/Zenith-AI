@@ -1,0 +1,47 @@
+"""Shared setup for the Mini 0.5 Beta adapter."""
+from pathlib import Path
+import json
+
+import torch
+from transformers import AutoModelForCausalLM, AutoTokenizer
+
+BASE_MODEL = "Qwen/Qwen2.5-0.5B-Instruct"
+BASE_REVISION = "7ae557604adf67be50417f59c2c2f167def9a775"
+SYSTEM = (
+    "You are Mini 0.5 Beta by Zenith AI. Be friendly, accurate, and concise. "
+    "Use clean language. Give practical examples and acknowledge uncertainty."
+)
+
+
+def load(source: str):
+    revision = BASE_REVISION if source == BASE_MODEL else None
+    tokenizer = AutoTokenizer.from_pretrained(source, revision=revision)
+    model = AutoModelForCausalLM.from_pretrained(source, revision=revision, dtype=torch.float32)
+    return tokenizer, model.to("cpu")
+
+
+def read_examples(split: str):
+    path = Path(__file__).with_name("examples.json")
+    return json.loads(path.read_text(encoding="utf-8"))[split]
+
+
+def prompt_tokens(tokenizer, question: str) -> list[int]:
+    return tokenizer.apply_chat_template(
+        [{"role": "system", "content": SYSTEM}, {"role": "user", "content": question}],
+        tokenize=True, add_generation_prompt=True, return_dict=False,
+    )
+
+
+def batch(tokenizer, question: str, answer: str):
+    prefix = prompt_tokens(tokenizer, question)
+    tokens = tokenizer.apply_chat_template(
+        [{"role": "system", "content": SYSTEM}, {"role": "user", "content": question},
+         {"role": "assistant", "content": answer}],
+        tokenize=True, return_dict=False,
+    )
+    if tokens[:len(prefix)] != prefix or len(tokens) <= len(prefix):
+        raise ValueError("The chat template did not produce a matching assistant prefix.")
+    return {
+        "input_ids": torch.tensor([tokens]),
+        "labels": torch.tensor([[-100] * len(prefix) + tokens[len(prefix):]]),
+    }

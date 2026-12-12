@@ -57,6 +57,8 @@ const textChatCapabilities: ZenithModel["capabilities"] = {
   reasoning: false,
 };
 
+const miniBaseUrl = process.env.ZENITH_MINI_BASE_URL?.trim() || "";
+
 export const models: ZenithModel[] = [
   {
     id: "zenith-mini-0.5-beta",
@@ -65,25 +67,21 @@ export const models: ZenithModel[] = [
     badge: "Beta",
     description: "Zenith AI's fast, lightweight model for everyday questions, writing, and coding help.",
     tagline: "Reach higher.",
-    provider: "mock",
-    providerConfig: { baseUrl: "", upstreamModel: "zenith-mini-0.5-beta" },
-    // To use an OpenAI-compatible server, replace the two settings above with
-    // this block and set the endpoint and model in the backend's environment.
-    // provider: "openai-compatible",
-    // providerConfig: {
-    //   baseUrl: process.env.ZENITH_MINI_BASE_URL ?? "",
-    //   apiKeyEnv: "ZENITH_MINI_API_KEY",
-    //   upstreamModel: process.env.ZENITH_MINI_UPSTREAM_MODEL ?? "",
-    // },
+    provider: miniBaseUrl ? "openai-compatible" : "mock",
+    providerConfig: {
+      baseUrl: miniBaseUrl,
+      upstreamModel: process.env.ZENITH_MINI_UPSTREAM_MODEL || "zenith-mini-0.5-beta",
+      ...(process.env.ZENITH_MINI_API_KEY && { apiKeyEnv: "ZENITH_MINI_API_KEY" }),
+    },
     systemPrompt: [
       "You are Mini 0.5 Beta by Zenith AI.",
       "When asked about your identity, identify yourself as \"Mini 0.5 Beta by Zenith AI\".",
       "Never claim to be another company's model.",
-      "Be helpful, honest, and concise by default. Give details when asked.",
+      "Be helpful, honest, and concise by default. Use clean, friendly language and give details when asked.",
       "Admit uncertainty instead of inventing facts. Use clean Markdown.",
       "When relevant, mention that you are an early beta and may make mistakes.",
     ].join(" "),
-    defaultParams: { temperature: 0.7, topP: 0.95, maxTokens: 512 },
+    defaultParams: { temperature: 0.7, topP: 0.95, maxTokens: miniBaseUrl ? 128 : 512 },
     capabilities: { ...textChatCapabilities },
     contextWindow: 4096,
     accessTier: "free",

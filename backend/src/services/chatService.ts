@@ -128,7 +128,8 @@ export function createChatService(
       const chunks: string[] = [];
       let length = 0;
       const provider = createProvider(model);
-      const stream = model.id === "zenith-mini-0.5-beta" && identityQuestion.test(planned.content.trim())
+      const stream = model.provider === "mock" && model.id === "zenith-mini-0.5-beta"
+        && identityQuestion.test(planned.content.trim())
         ? ["I'm Mini 0.5 Beta by Zenith AI."]
         : provider.streamChat(context.messages, params, signal);
       for await (const text of stream) {
