@@ -303,3 +303,21 @@ python ml/train.py --curriculum ml/mini-curriculum.json --curriculum ml/mini-fol
 ```
 
 The [curriculum checkpoint](ml/checkpoints/mini-0.5-beta-curriculum) includes the final adapter and the results of these checks.
+
+### Train on the Zenith Mini 0.5 prompt batch
+
+[Batch 01](ml/mini-prompt-batch-01.jsonl) contains 50 examples in the prompt's JSONL format. It emphasizes brief answers, interpretation of informal wording, clarification and uncertainty, conversions, and short runnable code. The [evaluation questions](ml/mini-prompt-batch-01-eval.json) are separate from the batch.
+
+```sh
+python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-01.jsonl \
+  --start-from ml/checkpoints/mini-0.5-beta-curriculum --output data/mini-prompt-batch-01 \
+  --epochs 1 --learning-rate 0.00008 --minutes 15
+
+python ml/eval.py data/mini-prompt-batch-01 --mini-prompt \
+  --curriculum ml/mini-prompt-batch-01-eval.json \
+  --reference-adapter ml/checkpoints/mini-0.5-beta-curriculum --generate
+```
+
+The training command also replays the 14 foundation examples. The `--mini-prompt` flag uses the Zenith Mini 0.5 persona in training and evaluation. For a CPU with hardware bfloat16 support, add `--bf16` to both commands.
+
+[Batch 01 checkpoint and results](ml/checkpoints/mini-0.5-prompt-batch-01)

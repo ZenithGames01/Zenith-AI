@@ -10,7 +10,7 @@ from time import monotonic
 import torch
 from peft import LoraConfig, PeftModel, TaskType, get_peft_model
 
-from model import BASE_MODEL, BASE_REVISION, batch, load, read_curriculum, read_examples
+from model import BASE_MODEL, BASE_REVISION, MINI_PROMPT_SYSTEM, SYSTEM, batch, load, read_curriculum, read_examples
 
 
 def training_plan(curricula: list[Path] | None, epochs: int):
@@ -38,6 +38,7 @@ def main():
     parser.add_argument("--minutes", type=float, help="Approximate wall-clock budget for this session")
     parser.add_argument("--learning-rate", type=float, default=3e-4)
     parser.add_argument("--bf16", action="store_true", help="Use bfloat16 base weights on CPUs that support them")
+    parser.add_argument("--mini-prompt", action="store_true", help="Use the Zenith Mini 0.5 training persona")
     args = parser.parse_args()
     if args.epochs < 1 or not 0 < args.learning_rate < 1:
         parser.error("--epochs and --learning-rate must be positive")
@@ -49,7 +50,11 @@ def main():
     started = monotonic()
     plan = training_plan(args.curriculum, args.epochs)
     dtype = torch.bfloat16 if args.bf16 else torch.float32
-    run = sha256(json.dumps([plan, args.base, args.learning_rate, str(dtype)]).encode()).hexdigest()
+    system = MINI_PROMPT_SYSTEM if args.mini_prompt else SYSTEM
+    settings = [plan, args.base, args.learning_rate, str(dtype)]
+    if args.mini_prompt:
+        settings.append(system)
+    run = sha256(json.dumps(settings).encode()).hexdigest()
     state = None
     if args.resume:
         state = torch.load(args.resume / "training_state.pt", map_location="cpu", weights_only=True)
@@ -87,7 +92,7 @@ def main():
             break
         step_started = monotonic()
         optimizer.zero_grad(set_to_none=True)
-        loss = model(**batch(tokenizer, question, answer), use_cache=False).loss
+        loss = model(**batch(tokenizer, question, answer, system), use_cache=False).loss
         if not torch.isfinite(loss):
             raise RuntimeError("Training loss became non-finite.")
         loss.backward()
