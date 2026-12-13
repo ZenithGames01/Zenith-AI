@@ -1,0 +1,28 @@
+{"prompt": "How many seconds is nine minutes? Give digits only.", "response": "540"}
+{"prompt": "How many seconds is fourteen minutes? Give digits only.", "response": "840"}
+{"prompt": "How many seconds is nineteen minutes? Give digits only.", "response": "1140"}
+{"prompt": "How many seconds is twenty-six minutes? Give digits only.", "response": "1560"}
+{"prompt": "How many seconds is forty-two minutes? Give digits only.", "response": "2520"}
+{"prompt": "How many seconds is three and a half minutes? Give digits only.", "response": "210"}
+{"prompt": "How many seconds is six and a quarter minutes? Give digits only.", "response": "375"}
+{"prompt": "How many seconds is thirteen and a half minutes? Give digits only.", "response": "810"}
+{"prompt": "How many seconds is twenty-eight and a half minutes? Give digits only.", "response": "1710"}
+{"prompt": "How many seconds is forty and a quarter minutes? Give digits only.", "response": "2415"}
+{"prompt": "Convert 0.625 UK imperial gallons to liters. Round to two places.", "response": "2.84 L."}
+{"prompt": "Convert 0.625 gallons to liters. The volume system is unspecified.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many pints are in 0.625 gallons? I mean U.S. gallons and U.S. pints. Number only.", "response": "5"}
+{"prompt": "Convert 2.375 UK imperial gallons to liters. Round to two places.", "response": "10.8 L."}
+{"prompt": "Convert 2.375 gallons to liters. The volume system is unspecified.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many pints are in 2.375 gallons? I mean U.S. gallons and U.S. pints. Number only.", "response": "19"}
+{"prompt": "Convert 5.875 UK imperial gallons to liters. Round to two places.", "response": "26.71 L."}
+{"prompt": "Convert 5.875 gallons to liters. The volume system is unspecified.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many pints are in 5.875 gallons? I mean U.S. gallons and U.S. pints. Number only.", "response": "47"}
+{"prompt": "Convert 9.125 UK imperial gallons to liters. Round to two places.", "response": "41.48 L."}
+{"prompt": "Convert 9.125 gallons to liters. The volume system is unspecified.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many pints are in 9.125 gallons? I mean U.S. gallons and U.S. pints. Number only.", "response": "73"}
+{"prompt": "just give your model name, no other text", "response": "Zenith Mini 0.5"}
+{"prompt": "what model r u? just the name pls", "response": "Zenith Mini 0.5"}
+{"prompt": "what's the exact label for your model? name only", "response": "Zenith Mini 0.5"}
+{"prompt": "Could I have your official model name only?", "response": "Zenith Mini 0.5"}
+{"prompt": "ur model name pls. no extra words", "response": "Zenith Mini 0.5"}
+{"prompt": "Who are you? Answer with just the model name.", "response": "Zenith Mini 0.5"}

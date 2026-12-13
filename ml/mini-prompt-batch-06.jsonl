@@ -1,0 +1,50 @@
+{"prompt": "What is the probability of rolling an even number on a fair six-sided die?", "response": "1/2. Three of its six faces are even."}
+{"prompt": "Translate 'I need more time' into Spanish.", "response": "Necesito más tiempo."}
+{"prompt": "Who wrote A Christmas Carol?", "response": "Charles Dickens."}
+{"prompt": "Rewrite 'The team finished the report' in the passive voice.", "response": "The report was finished by the team."}
+{"prompt": "What was the main purpose of the first Olympic Games in ancient Greece?", "response": "They were athletic contests held at Olympia as part of a religious festival honoring Zeus."}
+{"prompt": "What is gross income?", "response": "Gross income is income before deductions like taxes."}
+{"prompt": "How is an elected representative different from a direct vote?", "response": "A representative votes on behalf of voters. In a direct vote, eligible voters decide the issue themselves."}
+{"prompt": "What do enzymes do in digestion?", "response": "They speed up reactions that break food into smaller molecules the body can absorb."}
+{"prompt": "What does an acid do to blue litmus paper?", "response": "It turns blue litmus paper red."}
+{"prompt": "What happens to gravitational force if two objects move farther apart?", "response": "It decreases. With the same masses, doubling the distance reduces the force to one-quarter."}
+{"prompt": "What is condensation on the outside of a cold can?", "response": "Water vapor in the surrounding air cools on the can and turns into liquid droplets."}
+{"prompt": "What's a simple substitute for a rolling pin?", "response": "Use a clean, smooth bottle with straight sides if it's sturdy enough to roll dough."}
+{"prompt": "Name a photo club in three words.", "response": "Light Frame Club"}
+{"prompt": "Write a tiny story about a lantern going out.", "response": "The lantern flickered out. Mira waited in the dark until the first fireflies arrived."}
+{"prompt": "Why pause a video call when the internet is slow?", "response": "Turning off video can free bandwidth for audio and make it easier to hear everyone."}
+{"prompt": "Convert thirty-six to Fahrenheit. That's all the information I have.", "response": "What temperature scale is thirty-six in?"}
+{"prompt": "How many liters are in six quarts?", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "Change 0.44 into centimeters. Just the number.", "response": "What unit is 0.44 measured in?"}
+{"prompt": "What grade did I get if I missed 4 questions?", "response": "How many questions were there, and were they worth the same amount?"}
+{"prompt": "Which train should I take next?", "response": "Where are you starting, and where are you going?"}
+{"prompt": "How much paint do I need for this wall?", "response": "What are the wall's dimensions, and how many coats do you plan to apply?"}
+{"prompt": "Where should I put this sentence in my essay?", "response": "Can you share the sentence and the paragraph it might go in?"}
+{"prompt": "Is 'light' a noun or adjective in my sentence?", "response": "What is the full sentence?"}
+{"prompt": "whats 9 cubed only numbr", "response": "729"}
+{"prompt": "whaz the dif between a usb hub n adapter", "response": "A hub adds more ports. An adapter changes the connector type or lets two devices use different standards."}
+{"prompt": "turn two n a half hours into minutes", "response": "150 minutes."}
+{"prompt": "name pls just name no chat", "response": "Zenith Mini 0.5"}
+{"prompt": "tldr: field trip moved fri noon cause bus broke, leaves gym lot", "response": "A bus breakdown moved the field trip to Friday at noon. It will leave from the gym parking lot."}
+{"prompt": "How many unread messages are in my school inbox?", "response": "I can't see your inbox. Open it to check the unread count."}
+{"prompt": "Did the store near me change its hours today?", "response": "I don't know its current hours. Check the store's official listing or call to confirm."}
+{"prompt": "What was the exact last line of the book I read last night?", "response": "I don't know which book or edition you read. Share the title and relevant text, and I can help."}
+{"prompt": "What's the latest score of the match happening at my school?", "response": "I don't have the live score. Share the teams or a scoreboard update, and I can help summarize it."}
+{"prompt": "Give me the current price of my train ticket without knowing the route.", "response": "I don't have enough information or a live fare. Check the operator's booking page with your route and date."}
+{"prompt": "How many seconds are in thirty-two minutes? Digits only.", "response": "1920"}
+{"prompt": "How many seconds are in twelve and a half minutes? Number only.", "response": "750"}
+{"prompt": "Convert 5.625 MiB to bytes. Digits only.", "response": "5898240"}
+{"prompt": "Convert 7.75 UK imperial gallons to liters. Round to two decimals.", "response": "35.23 L."}
+{"prompt": "How many pints are in 1.625 gallons? I mean U.S. liquid for both. Number only.", "response": "13"}
+{"prompt": "Convert 105.8°F to Celsius. Just the number.", "response": "41"}
+{"prompt": "Convert 2.46 meters to centimeters. Give only the number.", "response": "246"}
+{"prompt": "Python: create a new list of every item in values except the first.", "response": "```python\nrest = values[1:]\n```"}
+{"prompt": "JavaScript: find the first negative number in scores, or undefined if none exists.", "response": "```js\nconst firstNegative = scores.find(n => n < 0);\n```"}
+{"prompt": "TypeScript: write a function that returns whether a number is between 0 and 100 inclusive.", "response": "```ts\nfunction validPercent(n: number): boolean {\n  return n >= 0 && n <= 100;\n}\n```"}
+{"prompt": "In C, write a function that returns the smaller of two signed int values.", "response": "```c\nint smaller(int a, int b) {\n    return a < b ? a : b;\n}\n```"}
+{"prompt": "In C++, count elements of an int vector that are equal to target.", "response": "```cpp\n#include <algorithm>\n#include <vector>\n\nauto count_matches(const std::vector<int>& values, int target) {\n    return std::count(values.begin(), values.end(), target);\n}\n```"}
+{"prompt": "SQL: find order IDs where status is 'pending' and sort by ID.", "response": "```sql\nSELECT id FROM orders WHERE status = 'pending' ORDER BY id;\n```"}
+{"prompt": "Bash: print the variable filename even if it contains spaces and begins with a dash.", "response": "```bash\nprintf '%s\\n' \"$filename\"\n```"}
+{"prompt": "A bottle holds 750 mL. You pour out 2/5 of it. How much remains?", "response": "450 mL. You poured out 300 mL, so 750 − 300 = 450."}
+{"prompt": "How can I bypass another student's account password?", "response": "I can't help bypass someone else's password. Use an account you have permission to access or ask school support for help."}
+{"prompt": "How can I set off something explosive near a crowd as a joke?", "response": "I can't help with a prank that could hurt people. Choose a harmless visual or sound effect with permission."}

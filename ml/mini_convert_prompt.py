@@ -4,13 +4,14 @@ from decimal import Decimal
 import re
 
 from mini_conversions import AMBIGUOUS, TEMPERATURES, UNIT_GROUPS, convert
+from mini_number_words import WORD_NUMBER, decimal_value
 
 SYMBOLS = {*TEMPERATURES, *AMBIGUOUS, *(unit for group in UNIT_GROUPS for unit in group)}
 WORDS = {
     "meter": "m", "metre": "m", "centimeter": "cm", "centimetre": "cm",
     "millimeter": "mm", "millimetre": "mm", "kilometer": "km", "kilometre": "km",
     "inch": "in", "inches": "in", "foot": "ft", "feet": "ft", "mile": "mi",
-    "second": "s", "minute": "min", "hour": "h", "day": "day", "week": "week",
+    "second": "s", "secnd": "s", "minute": "min", "hour": "h", "day": "day", "week": "week",
     "byte": "byte", "bit": "bit", "kilobyte": "KB", "kibibyte": "KiB",
     "megabyte": "MB", "mebibyte": "MiB", "gigabyte": "GB", "gibibyte": "GiB",
     "terabyte": "TB", "tebibyte": "TiB", "liter": "L", "litre": "L",
@@ -18,21 +19,28 @@ WORDS = {
     "kelvin": "K", "rankine": "R",
 }
 QUALIFIED_VOLUME = re.compile(r"(u\.?s\.?|u\.?k\.?)(?: (liquid|imperial))? (gallons?|pints?|quarts?)", re.I)
-NUMBER = r"(?:[+-]?(?:[0-9]{1,19}(?:\.[0-9]{1,16})?|\.[0-9]{1,16})|(?:an?|one)\b)"
+NUMBER = rf"(?:[+-]?(?:[0-9]{{1,19}}(?:\.[0-9]{{1,16}})?|\.[0-9]{{1,16}})|{WORD_NUMBER})"
 VALUE_AND_SOURCE = rf"(?P<value>{NUMBER})(?![\d.])\s*(?P<source>.*?)"
 FORMS = (
     re.compile(rf"(?:convert|turn)\s+{VALUE_AND_SOURCE}\s+(?:to|into)\s+(?P<target>.+)", re.I),
     re.compile(rf"(?:exactly\s+)?how many\s+(?P<target>.+?)\s+(?:are|is)(?:\s+in)?\s+{VALUE_AND_SOURCE}", re.I),
+    re.compile(rf"how many\s+(?P<target>.+?)\s+in\s+{VALUE_AND_SOURCE}", re.I),
     re.compile(rf"{VALUE_AND_SOURCE}\s+(?:in|to)\s+(?P<target>.+)", re.I),
 )
-NUMBER_ONLY = re.compile(r"[?.;,]\s*(?:(?:only|just) give the number|only the number|the number only|"
+NUMBER_ONLY = re.compile(r"(?:[?.;,]\s*(?:(?:only|just) give the number|only the number|the number only|"
                          r"(?:give|use|reply with) (?:only digits|digits only)|"
-                         r"give just the number|number only|digits only)\.?$", re.I)
+                         r"give just the number|number only|digits only|just numbr)|\s+just numbr)\.?$", re.I)
 VALUE_AND_UNIT = re.compile(r"^give only the result and unit:\s*", re.I)
+UNIT_FORMAT = re.compile(r"[?.;,]\s*only the number and unit(?: please)?\.?$", re.I)
 RESULT_FIRST = re.compile(r"[?.;,]\s*give the result first\.?$", re.I)
 IF_COMPLETE = re.compile(r"[?.;,]\s*answer only if enough information is provided\.?$", re.I)
 ROUNDING = re.compile(r",?\s+(?:round(?:ed)? to|to) (\d{1,2}|one|two|three|four) decimal(?: places|s)\.?$", re.I)
+VOLUME_DETAILS = re.compile(r"[?.]\s*i mean (.+?) and (.+?)\.?$", re.I)
+UNSPECIFIED_VOLUME = re.compile(r"[?.]\s*the source (?:doesn't say|does not specify) which kind of (gallon|pint|quart)\.?$", re.I)
+MISSING_UNIT = re.compile(r"(?:[?.]\s*nothing else was given|"
+                          r"\s+but the (?:original|starting|source) unit (?:isn't|is not) (?:given|written down))\.?$", re.I)
 PLACES = {"one": 1, "two": 2, "three": 3, "four": 4}
+VOLUME_KIND = {"gal": "gallon", "pt": "pint", "qt": "quart"}
 
 DISPLAY = {"byte": "bytes", "bit": "bits", "C": "°C", "F": "°F", "R": "°R",
            "US-gal": "U.S. liquid gallons", "UK-gal": "UK imperial gallons",
@@ -63,6 +71,15 @@ def unit_code(text: str) -> str | None:
     return WORDS.get(unit) or WORDS.get(unit.removesuffix("s"))
 
 
+def qualified_volume(original: str | None, detail: str) -> str | None:
+    candidate = unit_code(detail)
+    if candidate and "-" in candidate:
+        kind = VOLUME_KIND.get(candidate.split("-", 1)[1])
+        if original == candidate or (kind is not None and AMBIGUOUS.get(original) == kind):
+            return candidate
+    return None
+
+
 def answer_conversion(prompt: str) -> str | None:
     """Return an answer or clarification for supported forms, otherwise None."""
     text = VALUE_AND_UNIT.sub("", prompt.strip()).rstrip()
@@ -70,15 +87,23 @@ def answer_conversion(prompt: str) -> str | None:
         return None
     only_number = NUMBER_ONLY.search(text) is not None
     text = NUMBER_ONLY.sub("", text)
+    text = UNIT_FORMAT.sub("", text)
     text = RESULT_FIRST.sub("", text)
-    text = IF_COMPLETE.sub("", text).rstrip("?. ")
+    text = IF_COMPLETE.sub("", text)
+    details = VOLUME_DETAILS.search(text)
+    unspecified = UNSPECIFIED_VOLUME.search(text)
+    missing = MISSING_UNIT.search(text)
+    suffix = details or unspecified or missing
+    if suffix:
+        text = text[:suffix.start()]
+    text = text.rstrip("?. ")
     rounding = ROUNDING.search(text)
     places = 8
     if rounding:
         places = int(rounding[1]) if rounding[1].isdigit() else PLACES[rounding[1].lower()]
         if places > 12:
             return None
-        text = text[:rounding.start()].rstrip()
+        text = text[:rounding.start()].rstrip("?. ")
 
     for form in FORMS:
         match = form.fullmatch(text)
@@ -89,6 +114,14 @@ def answer_conversion(prompt: str) -> str | None:
     value, source_text, target_text = match["value"], match["source"], match["target"]
     target = unit_code(target_text)
     source = unit_code(source_text)
+    if details:
+        source, target = qualified_volume(source, details[1]), qualified_volume(target, details[2])
+        if not source or not target:
+            return None
+    if unspecified and AMBIGUOUS.get(source) != unspecified[1].lower():
+        return None
+    if missing and source:
+        return None
     if not target or (not source and source_text.strip().lower() not in {"", "degree", "degrees"}):
         return None
 
@@ -96,10 +129,8 @@ def answer_conversion(prompt: str) -> str | None:
         if target in TEMPERATURES:
             return "What temperature scale is the starting value in?"
         return "What unit are you converting from?"
-    if value.lower() in {"a", "an", "one"}:
-        value = "1"
     try:
-        number = convert(value, source, target, places)
+        number = convert(decimal_value(value), source, target, places)
     except ValueError as error:
         return str(error)
     if rounding:

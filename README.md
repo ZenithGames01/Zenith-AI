@@ -424,3 +424,27 @@ python ml/test_mini_convert_prompt.py
 ```
 
 [Batch 05 checkpoint and calculator comparison](ml/checkpoints/mini-0.5-prompt-batch-05)
+
+### Batch 06 and local answers
+
+[Batch 06](ml/mini-prompt-batch-06.jsonl) adds 50 examples. Its [28 drills](ml/mini-prompt-batch-06-drills.jsonl) practice quantities written in words, source-unit clarification, and exact model-name replies. Regenerate the drills with `python ml/build_mini_batch_06_drills.py`.
+
+```sh
+python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-06.jsonl \
+  --curriculum ml/mini-prompt-batch-06-drills.jsonl \
+  --start-from ml/checkpoints/mini-0.5-prompt-batch-02 --output data/mini-prompt-batch-06 \
+  --epochs 1 --learning-rate 0.000015 --minutes 15
+```
+
+The local calculator accepts English whole numbers from zero to ninety-nine, common fractional phrases such as “and a half,” and supported unit clarifications. The verifier's `--local-answers` mode also answers recognized requests for Mini's exact name. It labels each reply as calculator, identity, or model output. Use repeated `--checks` flags to compare on several checklists in one run.
+
+```sh
+python ml/mini_convert_prompt.py 'How many seconds are in sixteen and a quarter minutes? Give only digits.'
+python ml/test_mini_batch_06_answers.py
+python ml/verify_mini.py ml/checkpoints/mini-0.5-prompt-batch-02 data/mini-prompt-batch-06 \
+  --checks ml/mini-prompt-batch-06-checks.json --local-answers
+```
+
+For CPU hardware with bfloat16 support, add `--bf16` to both training and model evaluation.
+
+[Batch 06 checkpoint and verification results](ml/checkpoints/mini-0.5-prompt-batch-06)

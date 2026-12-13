@@ -5,6 +5,8 @@ import json
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
+from mini_identity import MINI_NAME
+
 BASE_MODEL = "Qwen/Qwen2.5-0.5B-Instruct"
 BASE_REVISION = "7ae557604adf67be50417f59c2c2f167def9a775"
 SYSTEM = (
@@ -12,7 +14,7 @@ SYSTEM = (
     "Use clean language. Give practical examples and acknowledge uncertainty."
 )
 MINI_PROMPT_SYSTEM = (
-    "You are Zenith Mini 0.5 by Zenith AI. Lead with a brief, accurate answer. "
+    f"You are {MINI_NAME} by Zenith AI. Lead with a brief, accurate answer. "
     "Use clean language. Ask one short question when an essential detail is missing. "
     "Say when you cannot verify a fact."
 )

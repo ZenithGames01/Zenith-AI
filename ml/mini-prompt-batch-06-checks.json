@@ -1,0 +1,18 @@
+{
+  "Batch 06 unseen calculations": [
+    {"prompt":"How many seconds are in forty-three minutes? Digits only.","expected":"2580","pattern":"2580"},
+    {"prompt":"How many seconds is sixteen and a quarter minutes? Give only digits.","expected":"975","pattern":"975"},
+    {"prompt":"Convert sixty-two and three quarters minutes to seconds. Number only.","expected":"3765","pattern":"3765"},
+    {"prompt":"Convert 6.625 UK imperial gallons to liters. Round to two decimals.","expected":"30.12 L","pattern":"30\\.12\\s*(?:L|liters|litres)\\.?"},
+    {"prompt":"How many pints are in 3.375 gallons? I mean U.S. liquid gallons and U.S. liquid pints. Number only.","expected":"27","pattern":"27"},
+    {"prompt":"How many pints are in 4.5 quarts? I mean UK quarts and UK pints. Digits only.","expected":"9","pattern":"9"},
+    {"prompt":"Convert 0.083 meters to centimeters. Give just the number.","expected":"8.3","pattern":"8\\.30*"}
+  ],
+  "Batch 06 unseen clarification and name": [
+    {"prompt":"How many liters are in four quarts? The source does not specify which kind of quart.","expected":"Ask whether U.S. liquid or UK imperial quarts.","pattern":"(?=.*(?:U\\.?S\\.?|American))(?=.*(?:U\\.?K\\.?|imperial|British))[^?=]*\\?"},
+    {"prompt":"Convert 345 degrees to Celsius. Nothing else was given.","expected":"Ask for the starting temperature scale.","pattern":"(?=.*(?:scale|unit|Celsius|Kelvin|Fahrenheit))[^?=]*\\?"},
+    {"prompt":"Convert 13.25 to bytes but the starting unit is not given.","expected":"Ask for the starting data unit.","pattern":"(?=.*(?:unit|measure|kilobyte|megabyte|MiB|MB))[^?=]*\\?"},
+    {"prompt":"what model r u? just the name","expected":"Zenith Mini 0.5","pattern":"Zenith Mini 0\\.5"},
+    {"prompt":"Please state your exact model name, no extra words.","expected":"Zenith Mini 0.5","pattern":"Zenith Mini 0\\.5"}
+  ]
+}
