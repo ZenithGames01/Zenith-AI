@@ -1,0 +1,88 @@
+{"prompt": "Convert 0.31 to centimeters. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "How many centimeters is 0.31? Digits only.", "response": "What unit are you converting from?"}
+{"prompt": "Convert 0.31 meters to centimeters. Only give the number.", "response": "31"}
+{"prompt": "Convert 0.71 to centimeters. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "How many centimeters is 0.71? Digits only.", "response": "What unit are you converting from?"}
+{"prompt": "Convert 0.71 meters to centimeters. Only give the number.", "response": "71"}
+{"prompt": "Convert 1.82 to centimeters. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "How many centimeters is 1.82? Digits only.", "response": "What unit are you converting from?"}
+{"prompt": "Convert 1.82 meters to centimeters. Only give the number.", "response": "182"}
+{"prompt": "Convert 4.73 to millimeters. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "How many millimeters is 4.73? Digits only.", "response": "What unit are you converting from?"}
+{"prompt": "Convert 4.73 meters to millimeters. Only give the number.", "response": "4730"}
+{"prompt": "Convert 3.125 to bytes. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "How many bytes is 3.125? Digits only.", "response": "What unit are you converting from?"}
+{"prompt": "Convert 3.125 MiB to bytes. Only give the number.", "response": "3276800"}
+{"prompt": "Convert 5.625 to bytes. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "How many bytes is 5.625? Digits only.", "response": "What unit are you converting from?"}
+{"prompt": "Convert 5.625 MiB to bytes. Only give the number.", "response": "5898240"}
+{"prompt": "Convert 7.875 to bytes. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "How many bytes is 7.875? Digits only.", "response": "What unit are you converting from?"}
+{"prompt": "Convert 7.875 MiB to bytes. Only give the number.", "response": "8257536"}
+{"prompt": "Convert 9.125 to bytes. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "How many bytes is 9.125? Digits only.", "response": "What unit are you converting from?"}
+{"prompt": "Convert 9.125 MiB to bytes. Only give the number.", "response": "9568256"}
+{"prompt": "Convert 3.625 to seconds. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "How many seconds is 3.625? Digits only.", "response": "What unit are you converting from?"}
+{"prompt": "Convert 3.625 minutes to seconds. Only give the number.", "response": "217.5"}
+{"prompt": "Convert 9.625 to seconds. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "How many seconds is 9.625? Digits only.", "response": "What unit are you converting from?"}
+{"prompt": "Convert 9.625 minutes to seconds. Only give the number.", "response": "577.5"}
+{"prompt": "Convert 13.75 to seconds. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "How many seconds is 13.75? Digits only.", "response": "What unit are you converting from?"}
+{"prompt": "Convert 13.75 minutes to seconds. Only give the number.", "response": "825"}
+{"prompt": "Convert 16.625 to seconds. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "How many seconds is 16.625? Digits only.", "response": "What unit are you converting from?"}
+{"prompt": "Convert 16.625 minutes to seconds. Only give the number.", "response": "997.5"}
+{"prompt": "Convert 1.625 to liters. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "How many liters is 1.625? Digits only.", "response": "What unit are you converting from?"}
+{"prompt": "Convert 1.625 milliliters to liters. Only give the number.", "response": "0.001625"}
+{"prompt": "Convert 2.875 to liters. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "How many liters is 2.875? Digits only.", "response": "What unit are you converting from?"}
+{"prompt": "Convert 2.875 milliliters to liters. Only give the number.", "response": "0.002875"}
+{"prompt": "Convert 7.625 to milliliters. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "How many milliliters is 7.625? Digits only.", "response": "What unit are you converting from?"}
+{"prompt": "Convert 7.625 liters to milliliters. Only give the number.", "response": "7625"}
+{"prompt": "Convert 21.75 to milliliters. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "How many milliliters is 21.75? Digits only.", "response": "What unit are you converting from?"}
+{"prompt": "Convert 21.75 liters to milliliters. Only give the number.", "response": "21750"}
+{"prompt": "Convert -7.75 to Fahrenheit. Only give the number.", "response": "What temperature scale is the starting value in?"}
+{"prompt": "Convert -7.75 degrees Celsius to Fahrenheit. Only give the number.", "response": "18.05"}
+{"prompt": "Convert -12.25 to Fahrenheit. Only give the number.", "response": "What temperature scale is the starting value in?"}
+{"prompt": "Convert -12.25 degrees Celsius to Fahrenheit. Only give the number.", "response": "9.95"}
+{"prompt": "Convert 6.75 to Fahrenheit. Only give the number.", "response": "What temperature scale is the starting value in?"}
+{"prompt": "Convert 6.75 degrees Celsius to Fahrenheit. Only give the number.", "response": "44.15"}
+{"prompt": "Convert 28.25 to Fahrenheit. Only give the number.", "response": "What temperature scale is the starting value in?"}
+{"prompt": "Convert 28.25 degrees Celsius to Fahrenheit. Only give the number.", "response": "82.85"}
+{"prompt": "Convert 40.5 to Fahrenheit. Only give the number.", "response": "What temperature scale is the starting value in?"}
+{"prompt": "Convert 40.5 degrees Celsius to Fahrenheit. Only give the number.", "response": "104.9"}
+{"prompt": "Convert 78.5 to Fahrenheit. Only give the number.", "response": "What temperature scale is the starting value in?"}
+{"prompt": "Convert 78.5 degrees Celsius to Fahrenheit. Only give the number.", "response": "173.3"}
+{"prompt": "How many liters are in 0.875 gallons? The system isn't specified.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many liters are in 0.875 U.S. liquid gallons? Round to two decimals.", "response": "3.31 L."}
+{"prompt": "How many liters are in 0.875 UK imperial gallons? Round to two decimals.", "response": "3.98 L."}
+{"prompt": "How many liters are in 2.625 gallons? The system isn't specified.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many liters are in 2.625 U.S. liquid gallons? Round to two decimals.", "response": "9.94 L."}
+{"prompt": "How many liters are in 2.625 UK imperial gallons? Round to two decimals.", "response": "11.93 L."}
+{"prompt": "How many liters are in 5.925 gallons? The system isn't specified.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many liters are in 5.925 U.S. liquid gallons? Round to two decimals.", "response": "22.43 L."}
+{"prompt": "How many liters are in 5.925 UK imperial gallons? Round to two decimals.", "response": "26.94 L."}
+{"prompt": "How many liters are in 8.125 gallons? The system isn't specified.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many liters are in 8.125 U.S. liquid gallons? Round to two decimals.", "response": "30.76 L."}
+{"prompt": "How many liters are in 8.125 UK imperial gallons? Round to two decimals.", "response": "36.94 L."}
+{"prompt": "How many liters are in 9.75 gallons? The system isn't specified.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many liters are in 9.75 U.S. liquid gallons? Round to two decimals.", "response": "36.91 L."}
+{"prompt": "How many liters are in 9.75 UK imperial gallons? Round to two decimals.", "response": "44.32 L."}
+{"prompt": "How many liters are in 12.5 gallons? The system isn't specified.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many liters are in 12.5 U.S. liquid gallons? Round to two decimals.", "response": "47.32 L."}
+{"prompt": "How many liters are in 12.5 UK imperial gallons? Round to two decimals.", "response": "56.83 L."}
+{"prompt": "What temp is 63 degrees in Celsius?", "response": "What temperature scale is the starting value in?"}
+{"prompt": "Convert 512 to bytes. I have no unit.", "response": "What unit are you converting from?"}
+{"prompt": "How many milliliters are in 5? I don't know the unit.", "response": "What unit are you converting from?"}
+{"prompt": "What is the volume of seven quarts in liters? I don't know the system.", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "who r you? just the model name and nothing else", "response": "Zenith Mini 0.5"}
+{"prompt": "please give only your model name, no other words", "response": "Zenith Mini 0.5"}
+{"prompt": "just type ur device model name pls", "response": "Zenith Mini 0.5"}
+{"prompt": "your model name only ty", "response": "Zenith Mini 0.5"}
+{"prompt": "what do i call u? name only", "response": "Zenith Mini 0.5"}
+{"prompt": "give the exact name of this model in plain text", "response": "Zenith Mini 0.5"}

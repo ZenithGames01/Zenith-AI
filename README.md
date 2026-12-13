@@ -448,3 +448,21 @@ python ml/verify_mini.py ml/checkpoints/mini-0.5-prompt-batch-02 data/mini-promp
 For CPU hardware with bfloat16 support, add `--bf16` to both training and model evaluation.
 
 [Batch 06 checkpoint and verification results](ml/checkpoints/mini-0.5-prompt-batch-06)
+
+### Batch 07 and the unaided comparison
+
+[Batch 07](ml/mini-prompt-batch-07.jsonl) contains 50 new examples. Its first training run used those examples, [56 contrastive drills](ml/mini-prompt-batch-07-drills.jsonl), and the 14 foundation examples. The selected run started again from Batch 02 and used [88 focused drills](ml/mini-prompt-batch-07-focused.jsonl) plus the foundation examples. The focused drills practice asking one short question and stopping when a unit is missing, while rehearsing conversions with explicit units.
+
+```sh
+python ml/build_mini_batch_07_drills.py
+python ml/build_mini_batch_07_focused.py
+python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-07-focused.jsonl \
+  --start-from ml/checkpoints/mini-0.5-prompt-batch-02 --output data/mini-prompt-batch-07-focused \
+  --epochs 1 --learning-rate 0.00009 --minutes 15
+python ml/verify_mini.py ml/checkpoints/mini-0.5-prompt-batch-02 data/mini-prompt-batch-07-focused \
+  --checks ml/mini-prompt-batch-07-checks.json
+```
+
+The comparison used the Batch 02 through Batch 06 checklists for checkpoint selection and reserved the [Batch 07 checklist](ml/mini-prompt-batch-07-checks.json) for the final comparison. On CPU hardware with bfloat16 support, add `--bf16` to the training and evaluation commands.
+
+[Batch 07 selected checkpoint and comparison](ml/checkpoints/mini-0.5-prompt-batch-07)

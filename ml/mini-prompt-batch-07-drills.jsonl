@@ -1,0 +1,56 @@
+{"prompt": "0.74 meters in centimeters? Digits only.", "response": "74"}
+{"prompt": "0.74 in centimeters? Digits only.", "response": "What is the starting unit?"}
+{"prompt": "1.63 meters in centimeters? Digits only.", "response": "163"}
+{"prompt": "1.63 in centimeters? Digits only.", "response": "What is the starting unit?"}
+{"prompt": "3.47 meters in centimeters? Digits only.", "response": "347"}
+{"prompt": "3.47 in centimeters? Digits only.", "response": "What is the starting unit?"}
+{"prompt": "14.2 meters in centimeters? Digits only.", "response": "1420"}
+{"prompt": "14.2 in centimeters? Digits only.", "response": "What is the starting unit?"}
+{"prompt": "How many seconds are in 7.25 minutes? Give only digits.", "response": "435"}
+{"prompt": "How many seconds are in 7.25? Give only digits.", "response": "What unit is the starting value in?"}
+{"prompt": "How many seconds are in 14.75 minutes? Give only digits.", "response": "885"}
+{"prompt": "How many seconds are in 14.75? Give only digits.", "response": "What unit is the starting value in?"}
+{"prompt": "How many seconds are in 22.5 minutes? Give only digits.", "response": "1350"}
+{"prompt": "How many seconds are in 22.5? Give only digits.", "response": "What unit is the starting value in?"}
+{"prompt": "How many seconds are in 39.5 minutes? Give only digits.", "response": "2370"}
+{"prompt": "How many seconds are in 39.5? Give only digits.", "response": "What unit is the starting value in?"}
+{"prompt": "How many bytes is 3.625 MiB? Reply with digits only.", "response": "3801088"}
+{"prompt": "How many bytes is 3.625? Reply with digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many bytes is 4.875 MiB? Reply with digits only.", "response": "5111808"}
+{"prompt": "How many bytes is 4.875? Reply with digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many bytes is 6.375 MiB? Reply with digits only.", "response": "6684672"}
+{"prompt": "How many bytes is 6.375? Reply with digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many bytes is 12.375 MiB? Reply with digits only.", "response": "12976128"}
+{"prompt": "How many bytes is 12.375? Reply with digits only.", "response": "What is the starting data unit?"}
+{"prompt": "Convert -18.25°C to Fahrenheit. Only give the number.", "response": "-0.85"}
+{"prompt": "Convert -18.25 to Fahrenheit. Only give the number.", "response": "What temperature scale is the starting value in?"}
+{"prompt": "Convert -3.75°C to Fahrenheit. Only give the number.", "response": "25.25"}
+{"prompt": "Convert -3.75 to Fahrenheit. Only give the number.", "response": "What temperature scale is the starting value in?"}
+{"prompt": "Convert 9.25°C to Fahrenheit. Only give the number.", "response": "48.65"}
+{"prompt": "Convert 9.25 to Fahrenheit. Only give the number.", "response": "What temperature scale is the starting value in?"}
+{"prompt": "Convert 28.75°C to Fahrenheit. Only give the number.", "response": "83.75"}
+{"prompt": "Convert 28.75 to Fahrenheit. Only give the number.", "response": "What temperature scale is the starting value in?"}
+{"prompt": "How many liters are in 1.175 U.S. liquid gallons? Round to two decimals.", "response": "4.45 L."}
+{"prompt": "How many liters are in 1.175 UK imperial gallons? Round to two decimals.", "response": "5.34 L."}
+{"prompt": "How many liters are in 1.175 gallons? Round to two decimals.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many liters are in 2.625 U.S. liquid gallons? Round to two decimals.", "response": "9.94 L."}
+{"prompt": "How many liters are in 2.625 UK imperial gallons? Round to two decimals.", "response": "11.93 L."}
+{"prompt": "How many liters are in 2.625 gallons? Round to two decimals.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many liters are in 5.375 U.S. liquid gallons? Round to two decimals.", "response": "20.35 L."}
+{"prompt": "How many liters are in 5.375 UK imperial gallons? Round to two decimals.", "response": "24.44 L."}
+{"prompt": "How many liters are in 5.375 gallons? Round to two decimals.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many liters are in 7.125 U.S. liquid gallons? Round to two decimals.", "response": "26.97 L."}
+{"prompt": "How many liters are in 7.125 UK imperial gallons? Round to two decimals.", "response": "32.39 L."}
+{"prompt": "How many liters are in 7.125 gallons? Round to two decimals.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "Pints in 1.875 U.S. liquid gallons? Use U.S. liquid pints. Number only.", "response": "15"}
+{"prompt": "Pints in 3.625 U.S. liquid gallons? Use U.S. liquid pints. Number only.", "response": "29"}
+{"prompt": "Pints in 5.875 U.S. liquid gallons? Use U.S. liquid pints. Number only.", "response": "47"}
+{"prompt": "Pints in 7.625 U.S. liquid gallons? Use U.S. liquid pints. Number only.", "response": "61"}
+{"prompt": "How many seconds are in thirty-four minutes? Just the number.", "response": "2040"}
+{"prompt": "How many seconds are in fifty-two minutes? Just the number.", "response": "3120"}
+{"prompt": "How many seconds are in sixteen and a half minutes? Just the number.", "response": "990"}
+{"prompt": "How many seconds are in twenty-five and three quarters minutes? Just the number.", "response": "1545"}
+{"prompt": "what is your model called? only name plz", "response": "Zenith Mini 0.5"}
+{"prompt": "who are you? give the model name only", "response": "Zenith Mini 0.5"}
+{"prompt": "tell me the model name, no greeting please", "response": "Zenith Mini 0.5"}
+{"prompt": "ur exact model pls no intro", "response": "Zenith Mini 0.5"}

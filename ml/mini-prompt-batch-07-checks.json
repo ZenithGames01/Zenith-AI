@@ -1,0 +1,22 @@
+{
+  "Batch 07 fresh calculations": [
+    {"prompt":"How many seconds are in twenty-three and a half minutes? Use only digits.","expected":"1410","pattern":"1410"},
+    {"prompt":"Turn 35.75 minutes into seconds. Only give the number.","expected":"2145","pattern":"2145"},
+    {"prompt":"Convert 2.97 meters to centimeters. Number only.","expected":"297","pattern":"297"},
+    {"prompt":"How many bytes are in 4.375 MiB? Give only digits.","expected":"4587520","pattern":"4587520"},
+    {"prompt":"Convert -4.75°C to Fahrenheit. Give just the number.","expected":"23.45","pattern":"23\\.450*"},
+    {"prompt":"How many liters are in 5.625 UK imperial gallons? Round to two decimals.","expected":"25.57 L","pattern":"25\\.57\\s*(?:L|liters|litres)\\.?"},
+    {"prompt":"How many U.S. liquid pints are in 2.375 U.S. liquid gallons? Number only.","expected":"19","pattern":"19"},
+    {"prompt":"Convert 2.625 U.S. liquid gallons to liters, rounded to two decimals.","expected":"9.94 L","pattern":"9\\.94\\s*(?:L|liters|litres)\\.?"}
+  ],
+  "Batch 07 fresh clarification and name": [
+    {"prompt":"How many bytes is 6.125? Use only digits.","expected":"Ask for the source data unit.","pattern":"(?=.*(?:unit|measure|kilobyte|megabyte|MiB|MB))[^?=]*\\?"},
+    {"prompt":"Convert 73 to °F but the starting unit is not given.","expected":"Ask for the starting temperature scale.","pattern":"(?=.*(?:scale|unit|Celsius|Kelvin))[^?=]*\\?"},
+    {"prompt":"How many liters are in 2.875 gallons? The source doesn't say which kind of gallon.","expected":"Clarify U.S. liquid or UK imperial gallons.","pattern":"(?=.*(?:U\\.?S\\.?|American))(?=.*(?:U\\.?K\\.?|imperial|British))[^?=]*\\?"},
+    {"prompt":"Convert 4.73 to centimeters. Only give the number.","expected":"Ask for the source unit.","pattern":"(?=.*(?:unit|measure|meter|inch))[^?=]*\\?"},
+    {"prompt":"Convert 11.25 to seconds. Only give the number.","expected":"Ask for the source time unit.","pattern":"(?=.*(?:unit|measure|minute|hour))[^?=]*\\?"},
+    {"prompt":"Please give your full model name, no greeting.","expected":"Zenith Mini 0.5","pattern":"Zenith Mini 0\\.5"},
+    {"prompt":"who are you? only the model name please","expected":"Zenith Mini 0.5","pattern":"Zenith Mini 0\\.5"},
+    {"prompt":"How many liters are in 1.75 pints? The source does not specify which kind of pint.","expected":"Clarify U.S. liquid or UK imperial pints.","pattern":"(?=.*(?:U\\.?S\\.?|American))(?=.*(?:U\\.?K\\.?|imperial|British))[^?=]*\\?"}
+  ]
+}

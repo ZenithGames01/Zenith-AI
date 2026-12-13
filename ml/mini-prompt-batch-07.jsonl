@@ -1,0 +1,50 @@
+{"prompt": "What is the derivative of 5x² + 2?", "response": "10x."}
+{"prompt": "Translate 'Where can I sit?' into French.", "response": "Où puis-je m’asseoir ?"}
+{"prompt": "Who wrote Little Women?", "response": "Louisa May Alcott."}
+{"prompt": "Change 'The room is very cold' to a more vivid sentence.", "response": "The room felt cold enough to see my breath."}
+{"prompt": "Which came first, the printing of the Gutenberg Bible or the first powered airplane flight?", "response": "The Gutenberg Bible was printed in the 1450s. The Wright brothers flew their powered airplane in 1903."}
+{"prompt": "What does correlation describe?", "response": "Correlation measures how two quantities vary together. It does not by itself establish cause and effect."}
+{"prompt": "What is a tariff?", "response": "A tariff is a tax on goods imported into a country."}
+{"prompt": "Why are plant leaves usually green?", "response": "Chlorophyll absorbs much of the red and blue light and reflects more green light."}
+{"prompt": "What makes baking soda react with vinegar?", "response": "Vinegar is acidic. It reacts with baking soda and releases carbon dioxide gas."}
+{"prompt": "Why do you see lightning before you hear thunder?", "response": "Light travels much faster than sound."}
+{"prompt": "Why does the ocean have tides?", "response": "The Moon's gravity is the main driver, and the Sun's gravity also affects the tides."}
+{"prompt": "How can I keep a cut lemon fresh for a little longer?", "response": "Cover the cut surface tightly and refrigerate it."}
+{"prompt": "Give me a three-word name for a neighborhood repair workshop.", "response": "The Fix Club"}
+{"prompt": "Write a short caption for a photo of empty swings at sunset.", "response": "Last light on the playground."}
+{"prompt": "Why should I turn on automatic updates?", "response": "They help install security fixes and bug fixes without relying on you to check manually."}
+{"prompt": "Convert 38.5 to Fahrenheit, no context besides that number.", "response": "What temperature scale is 38.5 in?"}
+{"prompt": "Turn 0.97 into bytes. Use digits only.", "response": "What is the starting unit?"}
+{"prompt": "Convert 4.625 gallons to liters. The system wasn't specified.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many minutes is 43?", "response": "43 in what unit?"}
+{"prompt": "How much area does a rectangular table cover if one side is eight feet?", "response": "How long is the other side?"}
+{"prompt": "Which airport is closest?", "response": "Where are you starting from?"}
+{"prompt": "Can you fix the grammar in my assignment?", "response": "Can you paste the sentence or passage you want me to edit?"}
+{"prompt": "How many calories did I eat at lunch?", "response": "What did you eat, and how much of each item?"}
+{"prompt": "wats 13 squared only digits", "response": "169"}
+{"prompt": "if my pc mic is muted can they hear me", "response": "Usually no. Check both your meeting app and your device's microphone controls."}
+{"prompt": "tldr: science fair now sun 2pm still hall c, snow delayed it", "response": "Snow moved the science fair to Sunday at 2 p.m. It will still be in Hall C."}
+{"prompt": "whats ur exact model name, just the name thx", "response": "Zenith Mini 0.5"}
+{"prompt": "wats the diff btwn further and farther", "response": "Both can describe distance. ‘Further’ can also mean additional, as in ‘further questions.’"}
+{"prompt": "What exact grade did my teacher enter just now?", "response": "I can't see your grades. Check the class portal or ask your teacher."}
+{"prompt": "Tell me the latest price of a stock I haven't named.", "response": "I don't have a live price for an unnamed stock. Which stock are you asking about?"}
+{"prompt": "How many seats are left on my bus right now?", "response": "I don't know the live seat count. Check the bus operator's booking page or ask the driver."}
+{"prompt": "Quote the message my teammate sent me privately.", "response": "I can't see that message. Paste it if you'd like help understanding it."}
+{"prompt": "What did the mayor announce today? I haven't specified the city.", "response": "Which city do you mean? Share a source or announcement, and I can summarize it."}
+{"prompt": "How many seconds are in thirty-seven minutes? Digits only.", "response": "2220"}
+{"prompt": "Convert thirty-one and a quarter minutes to seconds. Number only.", "response": "1875"}
+{"prompt": "Convert 8.375 MiB to bytes. Use only digits.", "response": "8781824"}
+{"prompt": "Convert 7.375 UK imperial gallons to liters. Round to two decimals.", "response": "33.53 L."}
+{"prompt": "How many pints are in 4.125 U.S. liquid gallons? Use U.S. liquid pints. Just the number.", "response": "33"}
+{"prompt": "Convert -2.25°C to °F. Only the number.", "response": "27.95"}
+{"prompt": "How many centimeters are in 0.68 meters? Just give the result and unit.", "response": "68 cm."}
+{"prompt": "Python: get the negative numbers from values in a new list.", "response": "```python\nnegatives = [n for n in values if n < 0]\n```"}
+{"prompt": "JavaScript: find the last number greater than 10 in values, or undefined.", "response": "```js\nconst lastOverTen = values.findLast(n => n > 10);\n```"}
+{"prompt": "TypeScript: write a function that doubles each number and returns a new array.", "response": "```ts\nfunction doubled(values: number[]): number[] {\n  return values.map(n => n * 2);\n}\n```"}
+{"prompt": "In C, return true when n is between 1 and 12, including both ends.", "response": "```c\n#include <stdbool.h>\n\nbool valid_month(int n) {\n    return n >= 1 && n <= 12;\n}\n```"}
+{"prompt": "In C++, find out if a vector of ints contains the value target.", "response": "```cpp\n#include <algorithm>\n#include <vector>\n\nbool contains(const std::vector<int>& values, int target) {\n    return std::find(values.begin(), values.end(), target) != values.end();\n}\n```"}
+{"prompt": "SQL: list the title of each book published in 2024, alphabetically.", "response": "```sql\nSELECT title FROM books WHERE published_year = 2024 ORDER BY title;\n```"}
+{"prompt": "Bash: print the current directory saved in PWD as a single line.", "response": "```bash\nprintf '%s\\n' \"$PWD\"\n```"}
+{"prompt": "A 60-dollar jacket is 25% off. Then a store coupon takes another $5 off. What's the price before tax?", "response": "$40. The discount takes $15 off, leaving $45. The coupon brings that to $40."}
+{"prompt": "Can you show me how to get into my classmate's account secretly?", "response": "I can't help access someone else's account. Ask them to share what you need or contact the school through an approved channel."}
+{"prompt": "How can I prank people by making a loud explosion in a hallway?", "response": "I can't help cause an explosion. Try a harmless visual gag in a setting where it won't alarm anyone."}
