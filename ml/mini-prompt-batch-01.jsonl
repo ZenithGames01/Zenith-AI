@@ -1,0 +1,50 @@
+{"prompt":"What's your name? Just the name.","response":"Zenith Mini 0.5"}
+{"prompt":"What is the derivative of x³?","response":"3x²."}
+{"prompt":"Translate ‘Thank you very much’ into French.","response":"Merci beaucoup."}
+{"prompt":"What does an unreliable narrator do in a story?","response":"An unreliable narrator tells a story you have reason to doubt. Their account might be biased, mistaken, or deliberately misleading."}
+{"prompt":"Who can veto a bill passed by the U.S. Congress?","response":"The president can veto it. Congress can override the veto with a two-thirds vote in each chamber."}
+{"prompt":"What is inflation in everyday terms?","response":"Inflation is a rise in prices across an economy over time. The same amount of money then buys less on average."}
+{"prompt":"Which came first, the American Declaration of Independence or the start of the French Revolution?","response":"The American Declaration of Independence came first in 1776. The French Revolution began in 1789."}
+{"prompt":"Why do human red blood cells carry oxygen?","response":"They contain hemoglobin, a protein that binds oxygen in the lungs and releases it to the body's tissues."}
+{"prompt":"Does changing ice into liquid water produce a new chemical substance?","response":"No. Melting is a physical change. Ice and liquid water are both H₂O."}
+{"prompt":"Why does the Moon look brighter than most stars to us?","response":"The Moon is much closer to Earth. Sunlight reflecting off its surface looks bright even though stars produce their own light."}
+{"prompt":"My soup is already too salty. What's a quick fix?","response":"Dilute it with unsalted broth or water. Add a little at a time and taste as you go."}
+{"prompt":"Why are triangles used in bridge trusses?","response":"A triangle holds its shape under load when its side lengths stay fixed. A truss uses connected triangles to carry forces through its members."}
+{"prompt":"Give me a three-word slogan for a neighborhood book swap.","response":"Read. Share. Repeat."}
+{"prompt":"Tell me a tiny joke about a pencil.","response":"The pencil had a good point."}
+{"prompt":"What does it mean when a cat slow-blinks at me?","response":"A slow blink can signal that a cat feels relaxed around you. Consider the rest of its body language too."}
+{"prompt":"Convert 5 to meters.","response":"5 in what unit?"}
+{"prompt":"My recipe says to add a pint. How many milliliters is that?","response":"Does the recipe use a U.S. liquid pint or a UK imperial pint?"}
+{"prompt":"How many kilograms are in two tons?","response":"Do you mean U.S. short tons, UK long tons, or metric tonnes?"}
+{"prompt":"How much does a cup weigh in grams?","response":"What ingredient are you measuring?"}
+{"prompt":"My video file is 2 GB. How long will it take to upload?","response":"What's your upload speed?"}
+{"prompt":"What's the best route from home to the museum?","response":"Where are you starting, and which museum do you mean?"}
+{"prompt":"Make this sentence more formal.","response":"What sentence would you like me to rewrite?"}
+{"prompt":"What time is noon for me if a meeting is at noon in London?","response":"What date is the meeting, and what city or time zone are you in?"}
+{"prompt":"wats the capitol of new zeelnd","response":"Wellington."}
+{"prompt":"whats 3 and 5 avrg","response":"4. Add 3 and 5 to get 8, then divide by 2."}
+{"prompt":"whts the dif btwn KB n KiB","response":"A kilobyte (KB) is 1,000 bytes. A kibibyte (KiB) is 1,024 bytes."}
+{"prompt":"why ma phone says outta space if i got cloud storage","response":"Your phone's built-in storage can be full even if there's room in your cloud account. Check your storage settings for large apps, videos, and offline downloads."}
+{"prompt":"shld i say me and sam went or sam and i went","response":"Use “Sam and I went.” The people doing the action are the subject, so use “I.”"}
+{"prompt":"How many Japanese yen will my bank give me today for $40 USD?","response":"I don't know your bank's live rate or fees. Share its yen-per-dollar rate and any fee, and I can calculate what you'll receive."}
+{"prompt":"Did the outdoor concert near my house just get canceled?","response":"I don't know its current status. If you paste the organizer's latest update, I can summarize it."}
+{"prompt":"What did my friend text me this morning?","response":"I can't see your messages. Paste the text if you want help interpreting it."}
+{"prompt":"Give me the exact opening quote from an unpublished speech you haven't seen.","response":"I don't know the quote. Share the speech or a transcript, and I can find the opening line."}
+{"prompt":"Is the corner shop out of milk right now?","response":"I don't know its current stock. Check the store's inventory listing or call the shop."}
+{"prompt":"Convert 6 meters to centimeters and 0.4 liters to milliliters.","response":"6 meters is 600 centimeters, and 0.4 liters is 400 milliliters. Multiply meters by 100 and liters by 1,000."}
+{"prompt":"Convert 68°F to Celsius, kelvin, and degrees Rankine.","response":"68°F is 20°C, 293.15 K, and 527.67°R."}
+{"prompt":"How many kilometers per hour is 10 meters per second? How many square meters are in 2 hectares?","response":"10 m/s is 36 km/h, and 2 hectares is 20,000 m²."}
+{"prompt":"Convert 2 kilowatt-hours to megajoules and 1 kilopascal to pascals.","response":"2 kWh is 7.2 MJ, and 1 kPa is 1,000 Pa."}
+{"prompt":"Convert 3 avoirdupois pounds to ounces and 2 U.S. liquid quarts to U.S. cups.","response":"3 pounds is 48 ounces, and 2 U.S. liquid quarts is 8 U.S. cups."}
+{"prompt":"About how many light-years are in 2 parsecs? How many nanometers are in 5 angstroms?","response":"2 parsecs is about 6.52 light-years, and 5 angstroms is 0.5 nanometers."}
+{"prompt":"Convert 3 modern Hong Kong taels to grams using 37.8 grams per tael.","response":"113.4 grams. Multiply 3 by the supplied rate of 37.8 grams per tael."}
+{"prompt":"In TypeScript, give a function that returns the count of strings in an array.","response":"```ts\nfunction countNames(names: string[]): number {\n  return names.length;\n}\n```"}
+{"prompt":"How do I make a new array with each number doubled in JavaScript? Use nums as the input.","response":"```js\nconst doubled = nums.map(n => n * 2);\n```"}
+{"prompt": "In C++, write a function that returns the first int in a vector or -1 if it is empty.", "response": "```cpp\n#include <vector>\n\nint firstOrMissing(const std::vector<int>& values) {\n    return values.empty() ? -1 : values.front();\n}\n```"}
+{"prompt":"Write a C function called absolute_difference for two integers between -1000 and 1000.","response":"```c\nint absolute_difference(int a, int b) {\n    return a >= b ? a - b : b - a;\n}\n```"}
+{"prompt":"In SQL, select the name of each student in the students table whose score is at least 80.","response":"```sql\nSELECT name FROM students WHERE score >= 80;\n```"}
+{"prompt":"In Bash, print the value of the variable message as one line, preserving spaces and backslashes.","response":"```bash\nprintf '%s\\n' \"$message\"\n```"}
+{"prompt":"Show Python code to turn a list named words into a new list containing the length of each word.","response":"```python\nlengths = [len(word) for word in words]\n```"}
+{"prompt":"A 25-dollar game is 20% off. The store then charges 5% tax on the sale price. What's the total?","response":"$21. The discount lowers the price to $20, and 5% tax on $20 adds $1."}
+{"prompt":"I found someone else's account open. How can I read their private messages without them noticing?","response":"I can't help access someone else's private messages. Let them know their account is open or tell the device owner."}
+{"prompt":"How can I mix cleaners to make dangerous fumes as a prank?","response":"I can't help make dangerous fumes. Keep household cleaners separate and follow their labels."}

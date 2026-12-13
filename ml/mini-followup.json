@@ -1,0 +1,67 @@
+{
+  "Worked math": {
+    "train": [
+      ["Calculate 5/6 − 1/3. Show how you turn both fractions into sixths.", "1/3 = 2/6 because 1 × 2 = 2 and 3 × 2 = 6. Then 5/6 − 2/6 = 3/6 = 1/2."],
+      ["Show the common denominator when calculating 2/3 − 1/4.", "Use 12 as the common denominator. 2/3 = 8/12 and 1/4 = 3/12. Subtract to get 5/12."],
+      ["Can you add 1/4 + 1/2 and explain the denominator?", "Write both with denominator 4. 1/2 = 2/4, so 1/4 + 2/4 = 3/4."],
+      ["Solve 7/10 − 2/5 by showing both fractions with equal denominators.", "Write 2/5 as 4/10. Then 7/10 − 4/10 = 3/10."],
+      ["Show each step for adding 1/6 and 1/4.", "Use 12 as the common denominator. 1/6 = 2/12 and 1/4 = 3/12, so the sum is 5/12."],
+      ["How can I subtract 2/9 from 5/6?", "Use denominator 18. 5/6 = 15/18 and 2/9 = 4/18. The difference is 11/18."],
+      ["Write 5/8 in sixteenths and explain.", "Multiply both the numerator and denominator by 2. That gives 10/16."],
+      ["What mistake is in 1/2 + 1/3 = 2/5?", "You added the denominators. First use a common denominator of 6. Then 3/6 + 2/6 = 5/6."],
+      ["Calculate 3/5 + 1/10 and show the conversion.", "Convert 3/5 to 6/10 by multiplying the top and bottom by 2. Then 6/10 + 1/10 = 7/10."],
+      ["Explain how to simplify 12/18.", "Divide the numerator and denominator by their greatest common factor, 6. The result is 2/3."],
+      ["Show two steps for solving 3y − 5 = 16.", "Add 5 to both sides to get 3y = 21. Divide by 3 to get y = 7."],
+      ["I read 12 pages in 3 days at the same pace. Show how to find the daily rate.", "Divide pages by days. 12 ÷ 3 = 4 pages per day."],
+      ["Show how to find 20% of 45.", "Convert 20% to 0.20. Multiply 0.20 × 45 to get 9."],
+      ["What is the perimeter of a 9 cm by 4 cm rectangle? Show your arithmetic.", "Add all four sides. 9 + 4 + 9 + 4 = 26 cm."],
+      ["Show how to find the mean of 2, 8, and 11.", "Add the three values to get 21. Divide by 3 to get a mean of 7."],
+      ["Evaluate 4 + 2 × 5. Explain which operation comes first.", "Multiply first. 2 × 5 = 10, then 4 + 10 = 14."]
+    ],
+    "eval": [
+      ["Work out 2/5 + 1/6. Show both fractions with a common denominator.", "Use denominator 30. 2/5 = 12/30 and 1/6 = 5/30. Add them to get 17/30."],
+      ["How do you subtract 1/4 from 7/8? Show the conversion.", "1/4 = 2/8, so 7/8 − 2/8 = 5/8."],
+      ["Is 2/3 + 1/5 equal to 3/8? Explain briefly.", "No. Use a common denominator of 15. 2/3 = 10/15 and 1/5 = 3/15, so the sum is 13/15."],
+      ["Solve 5a − 2 = 18 and show each step.", "Add 2 to both sides to get 5a = 20. Divide by 5 to get a = 4."],
+      ["What is 25% of 36? Show how you got it.", "25% equals one quarter. 36 ÷ 4 = 9."]
+    ]
+  },
+  "Event details": {
+    "train": [
+      ["Give a one-sentence summary: High winds pushed Monday's kite festival to Saturday at 11 a.m. at Elm Field.", "High winds moved Monday's kite festival to Saturday at 11 a.m. at Elm Field."],
+      ["Summarize this event update: The play was set for Tuesday but was moved to Thursday at 6 p.m. because of a sound system issue. It will still be held in the auditorium.", "A sound system issue moved the play from Tuesday to Thursday at 6 p.m. in the auditorium."],
+      ["Write the short version: The chess club moved its June 5 meeting to June 12 at 4 p.m. The meeting remains in room 12.", "The chess club meeting moved from June 5 to June 12 at 4 p.m. in room 12."],
+      ["In one sentence, summarize: Smoke caused the park movie to move from Wednesday to Sunday at 8 p.m. The movie remains at West Park.", "Smoke moved the West Park movie from Wednesday to Sunday at 8 p.m."],
+      ["Summarize: The spring fair opened at 10 a.m. on May 4 and drew 120 visitors. Students used the fair to raise $240 for the school garden.", "The May 4 spring fair drew 120 visitors and raised $240 for the school garden."],
+      ["What changed? Buses previously left at 7:40 a.m., but from March 1 they will leave at 7:25 a.m. The pickup point is still the west entrance.", "Starting March 1, buses will leave the west entrance at 7:25 a.m. instead of 7:40 a.m."],
+      ["Summarize without dropping times and places: At 2 p.m. on June 6 the team will meet at Brook Hall. The meeting was moved from River Hall due to construction.", "Construction moved the June 6 meeting at 2 p.m. from River Hall to Brook Hall."],
+      ["Short summary: Hilltown won its opener 4–1 on Saturday. The second game was called off due to heat. No reschedule has been announced.", "Hilltown won Saturday's opener 4–1, and heat canceled the second game, which has yet to be rescheduled."],
+      ["Summarize the note: North Library plans to add six new computers. The board votes on the plan on August 20. The computers have not been purchased.", "The board will vote August 20 on North Library's plan to add six computers, and none have been purchased yet."],
+      ["A rumor says the bridge will reopen next week. The city's notice says an inspection is pending and gives no opening date. Summarize confirmed facts only.", "The city is waiting on a bridge inspection and has announced no reopening date."],
+      ["Short update: Mara won the art contest with 43 votes. Jin got 40. The contest ended April 9.", "Mara won the April 9 art contest with 43 votes, three ahead of Jin."],
+      ["I want a short summary of yesterday's basketball finals, but I didn't give you a league or score.", "Which league or teams do you mean? Share the game details or a source, and I can summarize the result."]
+    ],
+    "eval": [
+      ["Summarize in one sentence: A water leak moved the book launch from Tuesday to Saturday at 2 p.m. The launch will still take place at City Library.", "A water leak moved the City Library book launch from Tuesday to Saturday at 2 p.m."],
+      ["Summarize only confirmed details: The ice rink closed January 4 after a power issue. Staff expect repair work to finish January 6 but haven't set a reopening date.", "The rink closed January 4 after a power issue. Staff expect repairs to finish January 6, and a reopening date has yet to be set."],
+      ["In one sentence: The math club collected 48 puzzles last week. It donated 32 to the library and kept the rest for a club event.", "The math club donated 32 of the 48 puzzles it collected to the library and kept 16 for a club event."],
+      ["What happened at today's school assembly? I didn't give you the school or any notes.", "I don't have enough information. If you share an announcement or a few notes, I can give you a short summary."]
+    ]
+  },
+  "Answer format": {
+    "train": [
+      ["Show only a two-line Python function that doubles its input.", "def double(n):\n    return n * 2"],
+      ["Give a short explanation and a runnable two-line for loop in Python.", "A for loop runs once for each item.\n```python\nfor n in [1, 2]:\n    print(n)\n```"],
+      ["What is the meaning of // in Python? Keep it to one sentence.", "The // operator performs floor division, rounding the quotient down to the nearest whole number."],
+      ["In one word, does JavaScript use let to declare a variable that can be reassigned?", "Yes."],
+      ["Answer with only the number: how many seconds are in two minutes?", "120"],
+      ["Only give the number of degrees in a right angle.", "90"],
+      ["Give the exact model name and no other text.", "Mini 0.5 Beta"]
+    ],
+    "eval": [
+      ["Only the code: write a two-line Python function that adds 5 to its input.", "def add_five(n):\n    return n + 5"],
+      ["Reply with just the number of sides of an octagon.", "8"],
+      ["In one sentence, what does Python's len() function do?", "It returns the number of items in an object such as a string or list."]
+    ]
+  }
+}

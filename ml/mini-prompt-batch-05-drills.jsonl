@@ -1,0 +1,30 @@
+{"prompt": "The calculator gives 0.46 m × 100 = 46 cm. Give the result with its unit.", "response": "46 cm."}
+{"prompt": "The calculator gives 1.57 m × 100 = 157 cm. Give the result with its unit.", "response": "157 cm."}
+{"prompt": "The calculator gives 2.96 m × 100 = 296 cm. Give the result with its unit.", "response": "296 cm."}
+{"prompt": "The calculator gives 5.16 m × 100 = 516 cm. Give the result with its unit.", "response": "516 cm."}
+{"prompt": "The calculator gives 6.42 m × 100 = 642 cm. Give the result with its unit.", "response": "642 cm."}
+{"prompt": "For 0.5 MiB, the calculator returned 524288 bytes. Output digits only.", "response": "524288"}
+{"prompt": "For 1.75 MiB, the calculator returned 1835008 bytes. Output digits only.", "response": "1835008"}
+{"prompt": "For 3.375 MiB, the calculator returned 3538944 bytes. Output digits only.", "response": "3538944"}
+{"prompt": "For 5.25 MiB, the calculator returned 5505024 bytes. Output digits only.", "response": "5505024"}
+{"prompt": "For 8.25 MiB, the calculator returned 8650752 bytes. Output digits only.", "response": "8650752"}
+{"prompt": "The checked product 2.25 × 60 is 135. How many seconds is 2.25 minutes? Only the number.", "response": "135"}
+{"prompt": "The checked product 4.5 × 60 is 270. How many seconds is 4.5 minutes? Only the number.", "response": "270"}
+{"prompt": "The checked product 6.75 × 60 is 405. How many seconds is 6.75 minutes? Only the number.", "response": "405"}
+{"prompt": "The checked product 9.5 × 60 is 570. How many seconds is 9.5 minutes? Only the number.", "response": "570"}
+{"prompt": "The checked product 15.25 × 60 is 915. How many seconds is 15.25 minutes? Only the number.", "response": "915"}
+{"prompt": "The calculator identifies UK imperial gallons and gives 6.25 L for 1.375. Give the result.", "response": "6.25 L."}
+{"prompt": "The calculator identifies UK imperial gallons and gives 13.07 L for 2.875. Give the result.", "response": "13.07 L."}
+{"prompt": "The calculator identifies UK imperial gallons and gives 16.48 L for 3.625. Give the result.", "response": "16.48 L."}
+{"prompt": "The calculator identifies UK imperial gallons and gives 23.3 L for 5.125. Give the result.", "response": "23.3 L."}
+{"prompt": "The calculator identifies UK imperial gallons and gives 33.53 L for 7.375. Give the result.", "response": "33.53 L."}
+{"prompt": "The temperature calculator gives 22.1°F. The original measurement is -5.5°C. Reply with only the Fahrenheit number.", "response": "22.1"}
+{"prompt": "The temperature calculator gives 38.75°F. The original measurement is 3.75°C. Reply with only the Fahrenheit number.", "response": "38.75"}
+{"prompt": "The temperature calculator gives 52.7°F. The original measurement is 11.5°C. Reply with only the Fahrenheit number.", "response": "52.7"}
+{"prompt": "The temperature calculator gives 63.5°F. The original measurement is 17.5°C. Reply with only the Fahrenheit number.", "response": "63.5"}
+{"prompt": "The temperature calculator gives 75.65°F. The original measurement is 24.25°C. Reply with only the Fahrenheit number.", "response": "75.65"}
+{"prompt": "The converter needs a starting unit. The question was 'Convert 36 to milliliters.' What should you ask?", "response": "36 in what unit?"}
+{"prompt": "My converter says it needs the volume system first. I entered 3.6 gallons.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "I got a result of 770 seconds for 12 minutes. A checked calculation says 12 × 60 = 720. Give the correct result.", "response": "720 seconds."}
+{"prompt": "The answer is 18.18 liters and the user asked for units with the number. Output that answer.", "response": "18.18 L"}
+{"prompt": "A checked calculation returned 2457600 bytes. The user asked for digits only.", "response": "2457600"}

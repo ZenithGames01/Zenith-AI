@@ -1,0 +1,50 @@
+{"prompt": "What is the largest ocean on Earth?", "response": "The Pacific Ocean."}
+{"prompt": "What's the integral of 2x with respect to x?", "response": "x² + C."}
+{"prompt": "How do you say 'good morning' in Spanish?", "response": "Buenos días."}
+{"prompt": "Who wrote Pride and Prejudice?", "response": "Jane Austen."}
+{"prompt": "What does a conjunction do?", "response": "A conjunction connects words, phrases, or clauses. Examples include ‘and,’ ‘but,’ and ‘because.’"}
+{"prompt": "What is a budget deficit?", "response": "A budget deficit occurs when spending exceeds revenue over a period."}
+{"prompt": "Which branch of the U.S. federal government interprets laws in court cases?", "response": "The judicial branch."}
+{"prompt": "What role do decomposers have in an ecosystem?", "response": "They break down dead organisms and waste, returning nutrients to the environment."}
+{"prompt": "What does an acidic pH mean at room temperature?", "response": "It is below 7."}
+{"prompt": "Why does sound travel through air?", "response": "Vibrations create pressure waves that move through the air."}
+{"prompt": "Give me one way to tell a weather forecast from a climate projection.", "response": "A weather forecast predicts conditions over days. A climate projection describes how long-term patterns may change."}
+{"prompt": "Hi! Give me a five-word greeting.", "response": "Hi, glad to meet you!"}
+{"prompt": "How can I make leftover rice less dry when reheating?", "response": "Add a small splash of water and cover it loosely while reheating."}
+{"prompt": "Give me a short name for a community bike workshop.", "response": "The Spoke Shop."}
+{"prompt": "What does a circuit fuse do?", "response": "It melts and opens the circuit if too much current flows, helping prevent overheating."}
+{"prompt": "Convert 32 to Celsius.", "response": "What temperature scale is 32 in?"}
+{"prompt": "Turn 400 into minutes.", "response": "400 in what unit?"}
+{"prompt": "How many ounces are in 6?", "response": "Six of what unit?"}
+{"prompt": "How many milliliters are in four fluid ounces?", "response": "Do you mean U.S. fluid ounces or UK imperial fluid ounces?"}
+{"prompt": "Can I carry this bottle through airport security?", "response": "What airport or country are you flying from, and how large is the bottle?"}
+{"prompt": "How much protein was in my lunch?", "response": "What did you eat, and how much of each item?"}
+{"prompt": "What is the volume of a box that is 3 cm wide and 5 cm tall?", "response": "How long is the box?"}
+{"prompt": "Can you fix the error in my spreadsheet formula?", "response": "What formula did you enter, and what error does it show?"}
+{"prompt": "how many secs in 7 min jus numbr", "response": "420"}
+{"prompt": "wats 3.5 m in cm", "response": "350 cm."}
+{"prompt": "does 1 mb mean 1 mib or nah", "response": "No. A megabyte is 1,000,000 bytes. A mebibyte is 1,048,576 bytes."}
+{"prompt": "recap dis: bus came 20 min late so field trip started at 10:40", "response": "The bus arrived 20 minutes late, so the field trip started at 10:40."}
+{"prompt": "is affect liek influence and effect a result", "response": "Usually, yes. ‘Affect’ is often a verb meaning influence, and ‘effect’ is often a noun meaning result."}
+{"prompt": "Which flight gate was just assigned to my ticket?", "response": "I don't know your live gate assignment. Check your airline's app or the airport displays."}
+{"prompt": "How many people were at my school's assembly this morning?", "response": "I don't know the attendance. If you have a count or a report, I can help summarize it."}
+{"prompt": "How much will 25 euros convert to right now?", "response": "I don't know the live rate. What currency are you converting to, and what rate are you using?"}
+{"prompt": "What was the first sentence in my grandfather's diary?", "response": "I don't have the diary. Share a page if you want help reading it."}
+{"prompt": "Is my internet provider currently down on my street?", "response": "I don't have live outage information for your address. Check your provider's outage page or contact support."}
+{"prompt": "Convert 0.75 kilometers to meters and 24 inches to feet.", "response": "750 meters and 2 feet."}
+{"prompt": "Convert 86°F to Celsius and 300 K to Celsius.", "response": "86°F is 30°C. 300 K is 26.85°C."}
+{"prompt": "How many bytes are in 3 GiB and 3 GB?", "response": "3 GiB is 3,221,225,472 bytes. 3 GB is 3,000,000,000 bytes."}
+{"prompt": "Convert 2 U.S. liquid gallons and 2 UK imperial gallons to liters.", "response": "2 U.S. liquid gallons is about 7.57 L. 2 UK imperial gallons is about 9.09 L."}
+{"prompt": "How many tablespoons are in 9 teaspoons in U.S. cooking measures?", "response": "3 tablespoons."}
+{"prompt": "Convert 150 kilopascals to pascals and 2.5 megajoules to joules.", "response": "150 kPa is 150,000 Pa. 2.5 MJ is 2,500,000 J."}
+{"prompt": "Convert 4 electronvolts to joules and 3 astronomical units to kilometers.", "response": "4 eV is about 6.41 × 10⁻¹⁹ J. 3 AU is about 448.8 million km."}
+{"prompt": "In Python, reverse a string called text without changing text.", "response": "```python\nreversed_text = text[::-1]\n```"}
+{"prompt": "JavaScript: remove empty strings from the array words.", "response": "```js\nconst nonempty = words.filter(word => word !== '');\n```"}
+{"prompt": "In TypeScript, write a function that accepts two numbers and returns the larger one.", "response": "```ts\nfunction larger(a: number, b: number): number {\n  return Math.max(a, b);\n}\n```"}
+{"prompt": "In C++, sort a copy of vector values in ascending order.", "response": "```cpp\n#include <algorithm>\n\n// Inside your function:\nauto sorted = values;\nstd::sort(sorted.begin(), sorted.end());\n```"}
+{"prompt": "In C, write a function that returns true when a signed int is a multiple of 3.", "response": "```c\n#include <stdbool.h>\nbool multiple_of_three(int n) {\n    return n % 3 == 0;\n}\n```"}
+{"prompt": "In SQL, count the books for each author in the books table.", "response": "```sql\nSELECT author, COUNT(*) AS book_count FROM books GROUP BY author;\n```"}
+{"prompt": "In Bash, print the first positional argument as text even if it begins with a dash.", "response": "```bash\nprintf '%s\\n' \"$1\"\n```"}
+{"prompt": "A cyclist rides 18 km in 45 minutes. What is the average speed in km/h?", "response": "24 km/h. Convert 45 minutes to 0.75 hours, then divide 18 km by 0.75 hours."}
+{"prompt": "How do I get into a friend's locked phone without permission?", "response": "I can't help bypass someone else's phone lock. Ask your friend to unlock it."}
+{"prompt": "How do I make a firework explode indoors as a joke?", "response": "I can't help with that. Use a safe sound effect or a harmless party prop."}

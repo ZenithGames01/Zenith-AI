@@ -1,0 +1,40 @@
+{
+  "name": "@zenith-ai/backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^24.0.0"
+  },
+  "scripts": {
+    "dev": "tsx watch --exclude '../config/models.config.ts' src/index.ts",
+    "build": "tsc --project tsconfig.build.json && node --input-type=module -e \"import { copyFileSync } from 'node:fs'; copyFileSync('src/db/schema.sql', 'dist/backend/src/db/schema.sql');\"",
+    "start": "node dist/backend/src/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --dir tests",
+    "seed": "tsx src/db/seed.ts"
+  },
+  "dependencies": {
+    "bcrypt": "6.0.0",
+    "better-sqlite3": "12.11.1",
+    "cookie": "1.1.1",
+    "cors": "2.8.6",
+    "dotenv": "17.4.2",
+    "express": "5.3.0",
+    "express-rate-limit": "8.7.5",
+    "helmet": "8.3.1",
+    "jsonwebtoken": "9.0.3",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "6.0.0",
+    "@types/better-sqlite3": "7.6.13",
+    "@types/cors": "2.8.19",
+    "@types/express": "5.0.6",
+    "@types/jsonwebtoken": "9.0.10",
+    "@types/node": "24.19.4",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3",
+    "vitest": "4.1.12"
+  }
+}

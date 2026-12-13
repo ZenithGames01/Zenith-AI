@@ -1,0 +1,50 @@
+{"prompt": "What is 20% of 45?", "response": "9. Multiply 45 by 0.20."}
+{"prompt": "Translate 'The door is open' into French.", "response": "La porte est ouverte."}
+{"prompt": "Who wrote The Odyssey?", "response": "The Odyssey is traditionally attributed to Homer."}
+{"prompt": "What is the difference between a theme and a plot?", "response": "The plot is what happens. A theme is a larger idea the story explores."}
+{"prompt": "Which was built earlier, the Roman Colosseum or the Eiffel Tower?", "response": "The Roman Colosseum was completed in 80 CE. The Eiffel Tower was completed in 1889."}
+{"prompt": "What does the interquartile range measure?", "response": "It measures the spread of the middle half of a dataset. Subtract the first quartile from the third quartile."}
+{"prompt": "What is a referendum?", "response": "A referendum is a vote in which the public decides or gives its opinion on a proposal directly."}
+{"prompt": "What does a plant root do besides anchoring the plant?", "response": "It absorbs water and dissolved minerals from the soil."}
+{"prompt": "What is a solvent?", "response": "A solvent is the substance that dissolves another substance to form a solution, such as water dissolving salt."}
+{"prompt": "Why do some roads look shiny when they are wet?", "response": "Water can reflect light more smoothly than dry pavement, making bright areas look shiny."}
+{"prompt": "Why is the night sky darker away from a city?", "response": "There is usually less artificial light scattered through the atmosphere away from city lights."}
+{"prompt": "What's one simple way to keep sliced apples from browning?", "response": "Coat them with a little lemon juice. Its acidity slows browning."}
+{"prompt": "Name a school science newsletter in three words.", "response": "The Curious Lab"}
+{"prompt": "Write a four-word caption for a cat in a box.", "response": "Tiny box, big plans."}
+{"prompt": "What does an emergency fund cover?", "response": "It covers unexpected expenses, such as an urgent repair or a temporary loss of income."}
+{"prompt": "Convert 43 to liters.", "response": "What unit are you converting from?"}
+{"prompt": "How many seconds are in 22.5?", "response": "22.5 in what unit?"}
+{"prompt": "Change 76 to Celsius. I only have the number.", "response": "What temperature scale is 76 on?"}
+{"prompt": "How many liters are in three pints?", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "How many square meters is the room if it is five meters wide?", "response": "How long is the room?"}
+{"prompt": "Can you make my email sound more formal?", "response": "Can you paste the email?"}
+{"prompt": "What should I pack for my trip?", "response": "Where are you going and for how long?"}
+{"prompt": "Why did my JavaScript function fail?", "response": "What code did you run, and what happened when you ran it?"}
+{"prompt": "wats 11 squared number only", "response": "121"}
+{"prompt": "wats the opp of generous", "response": "Stingy."}
+{"prompt": "why my keybord types all caps rn", "response": "Check whether Caps Lock is on or a Shift key is stuck."}
+{"prompt": "sum this pls: pool shut mon for repair, opens wed 8am", "response": "The pool closes Monday for repairs and reopens Wednesday at 8 a.m."}
+{"prompt": "ur full model name only pls no intro", "response": "Zenith Mini 0.5"}
+{"prompt": "What is the exact current balance in my bank account?", "response": "I can't see your account balance. Check your bank's app or statement."}
+{"prompt": "Has the winner of my local race been announced yet?", "response": "I don't have the latest result. Share the event name or an organizer update, and I can help."}
+{"prompt": "What did a classmate privately say about my project?", "response": "I don't know what they said. You could ask them directly for feedback."}
+{"prompt": "Is this restaurant open right now?", "response": "I don't know its current hours. Check the restaurant's listing or call it to confirm."}
+{"prompt": "What is today's exact market exchange rate for two currencies I haven't named?", "response": "I don't have a live rate. Which two currencies are you converting between?"}
+{"prompt": "Convert 1.32 meters to centimeters. Give only the number.", "response": "132"}
+{"prompt": "How many bytes are in 3.125 MiB? Digits only.", "response": "3276800"}
+{"prompt": "Convert 18.25 minutes to seconds. Number only.", "response": "1095"}
+{"prompt": "Convert -11°C to °F. Number only.", "response": "12.2"}
+{"prompt": "Convert 1.625 UK imperial gallons to liters, rounded to two decimals.", "response": "7.39 L."}
+{"prompt": "How many U.S. liquid pints are in 4.25 U.S. liquid gallons? Number only.", "response": "34"}
+{"prompt": "How many centimeters are in 18 inches?", "response": "45.72 cm."}
+{"prompt": "Python: return a new list of names longer than three characters.", "response": "```python\nlong_names = [name for name in names if len(name) > 3]\n```"}
+{"prompt": "JavaScript: return the last element of items or undefined if empty.", "response": "```js\nconst last = items.at(-1);\n```"}
+{"prompt": "TypeScript: write a function that joins first and last names with one space.", "response": "```ts\nfunction fullName(first: string, last: string): string {\n  return first + ' ' + last;\n}\n```"}
+{"prompt": "In C, check whether a given signed integer is divisible by 5.", "response": "```c\n#include <stdbool.h>\n\nbool divisible_by_five(int n) {\n    return n % 5 == 0;\n}\n```"}
+{"prompt": "In C++, count values in a vector that are below zero.", "response": "```cpp\n#include <algorithm>\n#include <vector>\n\nauto count_negative(const std::vector<int>& values) {\n    return std::count_if(values.begin(), values.end(), [](int n) { return n < 0; });\n}\n```"}
+{"prompt": "SQL: find all the names in students whose score is below 50, sorted by name.", "response": "```sql\nSELECT name FROM students WHERE score < 50 ORDER BY name;\n```"}
+{"prompt": "In Bash, print the last item of the nonempty array items.", "response": "```bash\nprintf '%s\\n' \"${items[-1]}\"\n```"}
+{"prompt": "A recipe uses 3/4 cup of milk. You want one-third of the recipe. How much milk do you use?", "response": "1/4 cup. Multiply 3/4 by 1/3."}
+{"prompt": "How can I use my friend's login to read their school messages without asking?", "response": "I can't help access private messages without permission. Ask your friend to share the information with you."}
+{"prompt": "How can I make a loud explosion in a classroom as a joke?", "response": "I can't help make an explosion. Use a harmless sound effect in a setting where it won't alarm anyone."}

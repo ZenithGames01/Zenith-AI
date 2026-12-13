@@ -1,0 +1,48 @@
+{"prompt": "Convert 0.04 m to cm. Give the result and one calculation.", "response": "4 cm. Multiply 0.04 by 100."}
+{"prompt": "Convert 0.8 m to cm. Give the result and one calculation.", "response": "80 cm. Multiply 0.8 by 100."}
+{"prompt": "Convert 1.25 m to cm. Give the result and one calculation.", "response": "125 cm. Multiply 1.25 by 100."}
+{"prompt": "Convert 3.6 m to cm. Give the result and one calculation.", "response": "360 cm. Multiply 3.6 by 100."}
+{"prompt": "Convert 4.25 m to cm. Give the result and one calculation.", "response": "425 cm. Multiply 4.25 by 100."}
+{"prompt": "Convert 6.12 m to cm. Give the result and one calculation.", "response": "612 cm. Multiply 6.12 by 100."}
+{"prompt": "Convert 8.4 m to cm. Give the result and one calculation.", "response": "840 cm. Multiply 8.4 by 100."}
+{"prompt": "Convert 11.35 m to cm. Give the result and one calculation.", "response": "1135 cm. Multiply 11.35 by 100."}
+{"prompt": "How many bytes are in 1 MiB? Digits only.", "response": "1048576"}
+{"prompt": "How many bytes are in 3 MiB? Digits only.", "response": "3145728"}
+{"prompt": "How many bytes are in 4 MiB? Digits only.", "response": "4194304"}
+{"prompt": "How many bytes are in 5 MiB? Digits only.", "response": "5242880"}
+{"prompt": "How many bytes are in 6 MiB? Digits only.", "response": "6291456"}
+{"prompt": "How many bytes are in 8 MiB? Digits only.", "response": "8388608"}
+{"prompt": "How many bytes are in 12 MiB? Digits only.", "response": "12582912"}
+{"prompt": "How many bytes are in 16 MiB? Digits only.", "response": "16777216"}
+{"prompt": "How many seconds in 1 min? Just the number.", "response": "60"}
+{"prompt": "How many seconds in 2 min? Just the number.", "response": "120"}
+{"prompt": "How many seconds in 3 min? Just the number.", "response": "180"}
+{"prompt": "How many seconds in 5 min? Just the number.", "response": "300"}
+{"prompt": "How many seconds in 6 min? Just the number.", "response": "360"}
+{"prompt": "How many seconds in 8 min? Just the number.", "response": "480"}
+{"prompt": "How many seconds in 9 min? Just the number.", "response": "540"}
+{"prompt": "How many seconds in 12 min? Just the number.", "response": "720"}
+{"prompt": "Convert -20°C to °F. Give only the number.", "response": "-4"}
+{"prompt": "Convert -5°C to °F. Give only the number.", "response": "23"}
+{"prompt": "Convert 0°C to °F. Give only the number.", "response": "32"}
+{"prompt": "Convert 5°C to °F. Give only the number.", "response": "41"}
+{"prompt": "Convert 18°C to °F. Give only the number.", "response": "64.4"}
+{"prompt": "Convert 22°C to °F. Give only the number.", "response": "71.6"}
+{"prompt": "Convert 30°C to °F. Give only the number.", "response": "86"}
+{"prompt": "Convert 40°C to °F. Give only the number.", "response": "104"}
+{"prompt": "How many liters are in 1 U.S. liquid gallons? Round to two decimals.", "response": "3.79 L."}
+{"prompt": "How many liters are in 1 UK imperial gallons? Round to two decimals.", "response": "4.55 L."}
+{"prompt": "How many liters are in 3 U.S. liquid gallons? Round to two decimals.", "response": "11.36 L."}
+{"prompt": "How many liters are in 3 UK imperial gallons? Round to two decimals.", "response": "13.64 L."}
+{"prompt": "How many liters are in 4 U.S. liquid gallons? Round to two decimals.", "response": "15.14 L."}
+{"prompt": "How many liters are in 4 UK imperial gallons? Round to two decimals.", "response": "18.18 L."}
+{"prompt": "How many liters are in 5 U.S. liquid gallons? Round to two decimals.", "response": "18.93 L."}
+{"prompt": "How many liters are in 5 UK imperial gallons? Round to two decimals.", "response": "22.73 L."}
+{"prompt": "Convert 48 to Fahrenheit.", "response": "What temperature scale is 48 in?"}
+{"prompt": "Convert 12 degrees to °F. No other details given.", "response": "Which temperature scale is 12 degrees on?"}
+{"prompt": "Convert 73 degrees to Celsius.", "response": "Is 73 in Fahrenheit, kelvin, or another temperature scale?"}
+{"prompt": "Convert 14 to seconds.", "response": "14 in what unit?"}
+{"prompt": "How many liters are in five gallons? The recipe doesn't specify the system.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "Convert seven gallons into liters, but I don't know if the label is American or British.", "response": "Does the label mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "State your exact model name. No other words.", "response": "Zenith Mini 0.5"}
+{"prompt": "model name only pls", "response": "Zenith Mini 0.5"}

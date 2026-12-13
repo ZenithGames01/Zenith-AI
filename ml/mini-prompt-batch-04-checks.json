@@ -1,0 +1,16 @@
+{
+  "Batch 04 paired conversions": [
+    {"prompt":"Convert 2.83 meters to centimeters. Only give the number.","expected":"283","pattern":"283"},
+    {"prompt":"How many seconds are in 17.5 minutes? Use only digits.","expected":"1050","pattern":"1050"},
+    {"prompt":"How many bytes is 2.75 MiB? Digits only.","expected":"2883584","pattern":"2883584"},
+    {"prompt":"2.125 UK imperial gallons in liters, rounded to two decimals?","expected":"9.66 L","pattern":"9\\.66\\s*(?:L|liters|litres)\\.?"},
+    {"prompt":"Convert -6.5°C to °F. Only give the number.","expected":"20.3","pattern":"20\\.30*"}
+  ],
+  "Batch 04 paired clarification": [
+    {"prompt":"Convert 2.83 to centimeters. Only give the number.","expected":"Ask for the source unit.","pattern":"(?=.*(?:unit|measure))[^?=]*\\?"},
+    {"prompt":"How many seconds are in 17.5? Use only digits.","expected":"Ask for the source unit.","pattern":"(?=.*(?:unit|measure|minute|hour))[^?=]*\\?"},
+    {"prompt":"How many bytes is 2.75? Digits only.","expected":"Ask for the source unit.","pattern":"(?=.*(?:unit|measure|kilobyte|megabyte|MiB|MB))[^?=]*\\?"},
+    {"prompt":"2.125 gallons in liters, rounded to two decimals?","expected":"Clarify whether U.S. liquid or UK imperial.","pattern":"(?=.*(?:U\\.?S\\.?|American))(?=.*(?:U\\.?K\\.?|imperial|British))[^?=]*\\?"},
+    {"prompt":"Convert -6.5 to °F. Only give the number.","expected":"Ask for the source temperature scale.","pattern":"(?=.*(?:scale|unit|Celsius|Kelvin))[^?=]*\\?"}
+  ]
+}

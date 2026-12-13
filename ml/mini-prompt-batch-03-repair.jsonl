@@ -1,0 +1,46 @@
+{"prompt": "cm in 0.18 meters? no extra words", "response": "18 cm"}
+{"prompt": "cm in 0.43 meters? no extra words", "response": "43 cm"}
+{"prompt": "cm in 0.91 meters? no extra words", "response": "91 cm"}
+{"prompt": "cm in 1.06 meters? no extra words", "response": "106 cm"}
+{"prompt": "cm in 3.08 meters? no extra words", "response": "308 cm"}
+{"prompt": "cm in 7.3 meters? no extra words", "response": "730 cm"}
+{"prompt": "3 mebibytes is how many bytes? Number only.", "response": "3145728"}
+{"prompt": "5 mebibytes is how many bytes? Number only.", "response": "5242880"}
+{"prompt": "10 mebibytes is how many bytes? Number only.", "response": "10485760"}
+{"prompt": "13 mebibytes is how many bytes? Number only.", "response": "13631488"}
+{"prompt": "15 mebibytes is how many bytes? Number only.", "response": "15728640"}
+{"prompt": "21 mebibytes is how many bytes? Number only.", "response": "22020096"}
+{"prompt": "two minutes to seconds pls, just digits", "response": "120"}
+{"prompt": "four minutes to seconds pls, just digits", "response": "240"}
+{"prompt": "six minutes to seconds pls, just digits", "response": "360"}
+{"prompt": "seven minutes to seconds pls, just digits", "response": "420"}
+{"prompt": "thirteen minutes to seconds pls, just digits", "response": "780"}
+{"prompt": "fifteen minutes to seconds pls, just digits", "response": "900"}
+{"prompt": "what's -15 degrees Celsius in Fahrenheit? Just the number.", "response": "5"}
+{"prompt": "what's -8 degrees Celsius in Fahrenheit? Just the number.", "response": "17.6"}
+{"prompt": "what's 8 degrees Celsius in Fahrenheit? Just the number.", "response": "46.4"}
+{"prompt": "what's 13 degrees Celsius in Fahrenheit? Just the number.", "response": "55.4"}
+{"prompt": "what's 17 degrees Celsius in Fahrenheit? Just the number.", "response": "62.6"}
+{"prompt": "what's 27 degrees Celsius in Fahrenheit? Just the number.", "response": "80.6"}
+{"prompt": "0.75 imperial gallons in liters, round to two decimal places", "response": "3.41 L"}
+{"prompt": "1.1 imperial gallons in liters, round to two decimal places", "response": "5 L"}
+{"prompt": "2.4 imperial gallons in liters, round to two decimal places", "response": "10.91 L"}
+{"prompt": "3.5 imperial gallons in liters, round to two decimal places", "response": "15.91 L"}
+{"prompt": "6.5 imperial gallons in liters, round to two decimal places", "response": "29.55 L"}
+{"prompt": "7.2 imperial gallons in liters, round to two decimal places", "response": "32.73 L"}
+{"prompt": "US liquid pints in 0.5 US gallons? only the number", "response": "4"}
+{"prompt": "US liquid pints in 1.5 US gallons? only the number", "response": "12"}
+{"prompt": "US liquid pints in 2.5 US gallons? only the number", "response": "20"}
+{"prompt": "US liquid pints in 3 US gallons? only the number", "response": "24"}
+{"prompt": "US liquid pints in 4 US gallons? only the number", "response": "32"}
+{"prompt": "US liquid pints in 6 US gallons? only the number", "response": "48"}
+{"prompt": "Convert 54 to Fahrenheit; the starting scale isn't listed.", "response": "What temperature scale is 54 in?"}
+{"prompt": "How many liters is 71? I forgot to write down the unit.", "response": "71 in what unit?"}
+{"prompt": "Turn 0.23 into meters.", "response": "0.23 in what unit?"}
+{"prompt": "What is 18 expressed in bytes? No other information.", "response": "18 in what unit?"}
+{"prompt": "Convert one gallon to liters; I don't know if the source is American or British.", "response": "Do you mean a U.S. liquid gallon or a UK imperial gallon?"}
+{"prompt": "How many liters does a gallon hold if I am not sure which system it uses?", "response": "Is it a U.S. liquid gallon or a UK imperial gallon?"}
+{"prompt": "Convert three unspecified pints to mL.", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "r u called smth? exact name only", "response": "Zenith Mini 0.5"}
+{"prompt": "write your full model name with no greeting or extra words", "response": "Zenith Mini 0.5"}
+{"prompt": "What's your name? Type it exactly, nothing else.", "response": "Zenith Mini 0.5"}

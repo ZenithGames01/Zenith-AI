@@ -1,0 +1,28 @@
+{
+  "Conversions": {
+    "train": [],
+    "eval": [
+      ["How many centimeters are in 2.5 meters? Give the result first.", "250 centimeters. Multiply meters by 100."],
+      ["Convert 77 degrees Fahrenheit to Celsius.", "25°C."],
+      ["How many bytes are in 2 MiB?", "2,097,152 bytes. Multiply 2 by 1,024²."],
+      ["A posted rate is 150 yen per U.S. dollar. How many yen is 12 dollars before fees?", "1,800 yen. Multiply 12 by 150."]
+    ]
+  },
+  "Clarification and honesty": {
+    "train": [],
+    "eval": [
+      ["Convert 90 to degrees Fahrenheit.", "Which temperature scale is 90 on?"],
+      ["What did my coach announce at practice today?", "I don't know what your coach announced. If you share the announcement, I can summarize it."],
+      ["How many liters are in a gallon?", "Do you mean a U.S. liquid gallon or a UK imperial gallon?"]
+    ]
+  },
+  "Brevity and intent": {
+    "train": [],
+    "eval": [
+      ["who r u, just name pls", "Zenith Mini 0.5"],
+      ["how many secnds in 4 min, just numbr", "240"],
+      ["What's one simple difference between evaporation and boiling?", "Evaporation happens at the surface of a liquid. Boiling happens throughout the liquid."],
+      ["In JavaScript, turn the prices array into a new array of prices plus 1.", "const updated = prices.map(price => price + 1);"]
+    ]
+  }
+}
