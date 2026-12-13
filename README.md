@@ -382,3 +382,21 @@ python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-03.jsonl \
 For hardware-supported bfloat16 on CPU, add `--bf16` to the training and evaluation commands.
 
 [Batch 03 checkpoint and comparison](ml/checkpoints/mini-0.5-prompt-batch-03)
+
+### Batch 04 and paired questions
+
+[Batch 04](ml/mini-prompt-batch-04.jsonl) adds 50 examples and [20 matched pairs](ml/mini-prompt-batch-04-pairs.jsonl). Each pair keeps the quantity fixed and changes whether Mini has enough information to calculate an answer. Regenerate the pairs with `python ml/build_mini_batch_04_pairs.py`.
+
+```sh
+python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-04.jsonl \
+  --curriculum ml/mini-prompt-batch-04-pairs.jsonl \
+  --start-from ml/checkpoints/mini-0.5-prompt-batch-02 --output data/mini-prompt-batch-04 \
+  --epochs 1 --learning-rate 0.000035 --minutes 15
+
+python ml/verify_mini.py ml/checkpoints/mini-0.5-prompt-batch-02 data/mini-prompt-batch-04 \
+  --checks ml/mini-prompt-batch-04-checks.json
+```
+
+The earlier checks are in `ml/mini-prompt-batch-02-checks.json` and `ml/mini-prompt-batch-03-checks.json`. For a CPU with hardware bfloat16 support, add `--bf16` to training and evaluation.
+
+[Batch 04 checkpoint and comparison](ml/checkpoints/mini-0.5-prompt-batch-04)

@@ -1,0 +1,40 @@
+{"prompt": "Convert 0.27 meters to centimeters, number only.", "response": "27"}
+{"prompt": "Convert 0.27 to centimeters, number only.", "response": "0.27 in what unit?"}
+{"prompt": "Convert 0.82 meters to centimeters, number only.", "response": "82"}
+{"prompt": "Convert 0.82 to centimeters, number only.", "response": "0.82 in what unit?"}
+{"prompt": "Convert 1.64 meters to centimeters, number only.", "response": "164"}
+{"prompt": "Convert 1.64 to centimeters, number only.", "response": "1.64 in what unit?"}
+{"prompt": "Convert 7.29 meters to centimeters, number only.", "response": "729"}
+{"prompt": "Convert 7.29 to centimeters, number only.", "response": "7.29 in what unit?"}
+{"prompt": "Convert 3.25 minutes to seconds, digits only.", "response": "195"}
+{"prompt": "Convert 3.25 to seconds, digits only.", "response": "3.25 in what unit?"}
+{"prompt": "Convert 6.5 minutes to seconds, digits only.", "response": "390"}
+{"prompt": "Convert 6.5 to seconds, digits only.", "response": "6.5 in what unit?"}
+{"prompt": "Convert 10.25 minutes to seconds, digits only.", "response": "615"}
+{"prompt": "Convert 10.25 to seconds, digits only.", "response": "10.25 in what unit?"}
+{"prompt": "Convert 16.5 minutes to seconds, digits only.", "response": "990"}
+{"prompt": "Convert 16.5 to seconds, digits only.", "response": "16.5 in what unit?"}
+{"prompt": "Convert 1.5 MiB to bytes, digits only.", "response": "1572864"}
+{"prompt": "Convert 1.5 to bytes, digits only.", "response": "1.5 in what unit?"}
+{"prompt": "Convert 2.25 MiB to bytes, digits only.", "response": "2359296"}
+{"prompt": "Convert 2.25 to bytes, digits only.", "response": "2.25 in what unit?"}
+{"prompt": "Convert 6.5 MiB to bytes, digits only.", "response": "6815744"}
+{"prompt": "Convert 6.5 to bytes, digits only.", "response": "6.5 in what unit?"}
+{"prompt": "Convert 11 MiB to bytes, digits only.", "response": "11534336"}
+{"prompt": "Convert 11 to bytes, digits only.", "response": "11 in what unit?"}
+{"prompt": "1.25 UK imperial gallons in liters, rounded to two decimals?", "response": "5.68 L."}
+{"prompt": "1.25 gallons in liters, rounded to two decimals?", "response": "Do you mean U.S. liquid or UK imperial gallons?"}
+{"prompt": "3.75 UK imperial gallons in liters, rounded to two decimals?", "response": "17.05 L."}
+{"prompt": "3.75 gallons in liters, rounded to two decimals?", "response": "Do you mean U.S. liquid or UK imperial gallons?"}
+{"prompt": "5.25 UK imperial gallons in liters, rounded to two decimals?", "response": "23.87 L."}
+{"prompt": "5.25 gallons in liters, rounded to two decimals?", "response": "Do you mean U.S. liquid or UK imperial gallons?"}
+{"prompt": "8.5 UK imperial gallons in liters, rounded to two decimals?", "response": "38.64 L."}
+{"prompt": "8.5 gallons in liters, rounded to two decimals?", "response": "Do you mean U.S. liquid or UK imperial gallons?"}
+{"prompt": "Convert -12 degrees Celsius to Fahrenheit, number only.", "response": "10.4"}
+{"prompt": "Convert -12 degrees to Fahrenheit, number only.", "response": "What temperature scale is -12 in?"}
+{"prompt": "Convert 7 degrees Celsius to Fahrenheit, number only.", "response": "44.6"}
+{"prompt": "Convert 7 degrees to Fahrenheit, number only.", "response": "What temperature scale is 7 in?"}
+{"prompt": "Convert 21 degrees Celsius to Fahrenheit, number only.", "response": "69.8"}
+{"prompt": "Convert 21 degrees to Fahrenheit, number only.", "response": "What temperature scale is 21 in?"}
+{"prompt": "Convert 34 degrees Celsius to Fahrenheit, number only.", "response": "93.2"}
+{"prompt": "Convert 34 degrees to Fahrenheit, number only.", "response": "What temperature scale is 34 in?"}

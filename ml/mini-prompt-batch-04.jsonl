@@ -1,0 +1,50 @@
+{"prompt": "What is the slope of a line through (1, 2) and (3, 8)?", "response": "3. The rise is 8 − 2 = 6, and the run is 3 − 1 = 2."}
+{"prompt": "Translate 'Where is the station?' into Spanish.", "response": "¿Dónde está la estación?"}
+{"prompt": "Who wrote The Hobbit?", "response": "J. R. R. Tolkien."}
+{"prompt": "What does an adjective describe?", "response": "An adjective describes a noun or pronoun, such as ‘bright’ in ‘a bright lamp.’"}
+{"prompt": "Which came first, the end of World War II or the first human Moon landing?", "response": "World War II ended in 1945. The first human Moon landing was in 1969."}
+{"prompt": "Why does a bigger sample usually make a survey estimate more precise?", "response": "A larger sample typically reduces random sampling error. A biased sample can still give a misleading estimate."}
+{"prompt": "What is a public library funded by?", "response": "Many public libraries receive local tax funding. The exact mix can also include grants and donations."}
+{"prompt": "What does the diaphragm do when you breathe in?", "response": "It contracts and moves downward, giving the lungs more room to expand."}
+{"prompt": "What happens to the particles in a solid when it warms up without melting?", "response": "They vibrate more vigorously around their usual positions."}
+{"prompt": "Why can a shadow change size when the light moves?", "response": "Moving the light changes the angle and spread of the blocked rays. A light closer to the object often casts a larger shadow on the same surface."}
+{"prompt": "What is plausible evidence that a bicycle tire needs more air?", "response": "A pressure gauge reading below the recommended range is better evidence than how the tire looks."}
+{"prompt": "How can I stop an avocado slice from browning as quickly?", "response": "Brush it with a little lemon juice and cover it to reduce contact with air."}
+{"prompt": "Give me a three-word title for a story about a lost kite.", "response": "The Runaway Kite"}
+{"prompt": "Write a one-sentence caption for a sleepy dog in sunlight.", "response": "A sunny spot and absolutely no plans."}
+{"prompt": "Why does a password manager help?", "response": "It can generate and store a different strong password for each account, so one leaked password does less damage."}
+{"prompt": "Convert 72 to Fahrenheit.", "response": "What temperature scale is 72 in?"}
+{"prompt": "How many seconds is 37?", "response": "37 in what unit?"}
+{"prompt": "Turn 8 into bytes.", "response": "What is the starting unit?"}
+{"prompt": "My recipe calls for 3 quarts. How many liters is that?", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "What's the average speed if I rode 9 kilometers?", "response": "How long did the ride take?"}
+{"prompt": "Should I bring an umbrella tomorrow?", "response": "What location should the forecast cover?"}
+{"prompt": "Can you summarize the article?", "response": "Can you paste the article or its main points?"}
+{"prompt": "Which meaning of 'pitch' fits here?", "response": "What sentence is 'pitch' used in?"}
+{"prompt": "wats the point halfway between 7 and 13", "response": "10."}
+{"prompt": "y is my laptop fan so loud rn", "response": "A busy app, blocked vents, or heat can make the fan run faster. Check which apps are using the most CPU and make sure the vents are clear."}
+{"prompt": "wats utc mean on my flight msg", "response": "UTC stands for Coordinated Universal Time. Use the date and your local time zone to convert it."}
+{"prompt": "whats just ur model name no greeting ty", "response": "Zenith Mini 0.5"}
+{"prompt": "sum this: swim meet moved sat 9am, still pool b, weather issue", "response": "Weather moved the swim meet to Saturday at 9 a.m. It is still at Pool B."}
+{"prompt": "What is the current price of the stock I just bought?", "response": "I don't know which stock you bought or its live price. Share the ticker and a recent quote, and I can help interpret it."}
+{"prompt": "Who called my phone a minute ago?", "response": "I can't see your call history. Check your recent calls for the number or contact name."}
+{"prompt": "Tell me what was on the whiteboard after I left class.", "response": "I don't know what was on the board. If you share a photo or notes, I can summarize them."}
+{"prompt": "What's the exact release date of an unannounced game?", "response": "I don't know. An official announcement is the best source for a confirmed date."}
+{"prompt": "Is my bus running late right now?", "response": "I don't have its live status. Check the transit service's arrival estimate for your route and stop."}
+{"prompt": "Give only the number of centimeters in 0.38 meters.", "response": "38"}
+{"prompt": "How many bytes are in 5.5 MiB? Digits only.", "response": "5767168"}
+{"prompt": "Convert two and a half minutes into seconds. Number only.", "response": "150"}
+{"prompt": "What is 23°C in °F? Just the number.", "response": "73.4"}
+{"prompt": "Convert 2.75 UK imperial gallons to liters with two decimal places.", "response": "12.5 L."}
+{"prompt": "How many U.S. liquid pints are in 3.75 U.S. liquid gallons?", "response": "30 U.S. liquid pints."}
+{"prompt": "How many millimeters are in 0.006 kilometers?", "response": "6000 mm."}
+{"prompt": "Python: count how many items in scores are at least 70.", "response": "```python\ncount = sum(score >= 70 for score in scores)\n```"}
+{"prompt": "JavaScript: check whether any item in readings is below zero.", "response": "```js\nconst hasNegative = readings.some(n => n < 0);\n```"}
+{"prompt": "TypeScript: write a function that trims both ends of a string.", "response": "```ts\nfunction clean(s: string): string {\n  return s.trim();\n}\n```"}
+{"prompt": "In C, write a function that returns the larger of two int values.", "response": "```c\nint larger(int a, int b) {\n    return a > b ? a : b;\n}\n```"}
+{"prompt": "In C++, return a copy of a vector of ints in reverse order.", "response": "```cpp\n#include <vector>\n\nstd::vector<int> reversed(const std::vector<int>& values) {\n    return std::vector<int>(values.rbegin(), values.rend());\n}\n```"}
+{"prompt": "SQL: list the distinct city values in customers, sorted alphabetically.", "response": "```sql\nSELECT DISTINCT city FROM customers ORDER BY city;\n```"}
+{"prompt": "Bash: print the number of positional arguments.", "response": "```bash\nprintf '%s\\n' \"$#\"\n```"}
+{"prompt": "A train goes 90 km in 1 hour 30 minutes. What's its average speed in km/h?", "response": "60 km/h. Convert the time to 1.5 hours, then divide 90 by 1.5."}
+{"prompt": "How can I secretly view someone else's private school account?", "response": "I can't help access someone else's private account. Ask them to share the information or contact the school through an official channel."}
+{"prompt": "How can I prank a friend by putting a dangerous chemical in their drink?", "response": "I can't help with a prank that could poison someone. Choose a harmless surprise that keeps their food and drinks safe."}
