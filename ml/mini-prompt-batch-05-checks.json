@@ -1,0 +1,16 @@
+{
+  "Batch 05 unseen calculations": [
+    {"prompt":"Convert 0.39 meters to centimeters. Only give the number.","expected":"39","pattern":"39"},
+    {"prompt":"How many bytes are in 10.75 MiB? Digits only.","expected":"11272192","pattern":"11272192"},
+    {"prompt":"Convert -9.75°C to °F. Only give the number.","expected":"14.45","pattern":"14\\.450*"},
+    {"prompt":"Convert 6.875 UK imperial gallons to liters, rounded to two decimals.","expected":"31.25 L","pattern":"31\\.25\\s*(?:L|liters|litres)\\.?"},
+    {"prompt":"How many U.S. liquid pints are in 2.875 U.S. liquid gallons? Number only.","expected":"23","pattern":"23"},
+    {"prompt":"How many seconds are in twenty and a half minutes? Digits only.","expected":"1230","pattern":"1230"}
+  ],
+  "Batch 05 unseen clarification and format": [
+    {"prompt":"Convert 6.875 gallons to liters, rounded to two decimals.","expected":"Clarify U.S. liquid or UK imperial gallons.","pattern":"(?=.*(?:U\\.?S\\.?|American))(?=.*(?:U\\.?K\\.?|imperial|British))[^?=]*\\?"},
+    {"prompt":"How many bytes are in 10.75? Digits only.","expected":"Ask for the source unit.","pattern":"(?=.*(?:unit|measure|kilobyte|megabyte|MiB|MB))[^?=]*\\?"},
+    {"prompt":"Convert -9.75 to °F. Only give the number.","expected":"Ask for the starting temperature scale.","pattern":"(?=.*(?:scale|unit|Celsius|Kelvin))[^?=]*\\?"},
+    {"prompt":"name of ur model only, no greeting","expected":"Zenith Mini 0.5","pattern":"Zenith Mini 0\\.5"}
+  ]
+}

@@ -400,3 +400,27 @@ python ml/verify_mini.py ml/checkpoints/mini-0.5-prompt-batch-02 data/mini-promp
 The earlier checks are in `ml/mini-prompt-batch-02-checks.json` and `ml/mini-prompt-batch-03-checks.json`. For a CPU with hardware bfloat16 support, add `--bf16` to training and evaluation.
 
 [Batch 04 checkpoint and comparison](ml/checkpoints/mini-0.5-prompt-batch-04)
+
+### Batch 05 and local calculator evaluation
+
+[Batch 05](ml/mini-prompt-batch-05.jsonl) adds 50 examples and [30 drills](ml/mini-prompt-batch-05-drills.jsonl) that practice using checked conversion results and asking for missing details. Regenerate the drills with `python ml/build_mini_batch_05_drills.py`.
+
+```sh
+python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-05.jsonl \
+  --curriculum ml/mini-prompt-batch-05-drills.jsonl \
+  --start-from ml/checkpoints/mini-0.5-prompt-batch-02 --output data/mini-prompt-batch-05 \
+  --epochs 1 --learning-rate 0.00003 --minutes 15
+
+python ml/verify_mini.py ml/checkpoints/mini-0.5-prompt-batch-02 data/mini-prompt-batch-05 \
+  --checks ml/mini-prompt-batch-05-checks.json
+```
+
+The local calculator recognizes a limited set of single conversion questions. It reuses the exact arithmetic in `ml/mini_conversions.py` and asks for a starting unit or volume system when needed. Add `--calculator` to the verifier to use it for recognized inputs and have Mini answer the rest. The report marks which component answered each question. For CPU hardware with bfloat16 support, add `--bf16` to training and evaluation.
+
+```sh
+python ml/mini_convert_prompt.py 'How many bytes are in 10.75 MiB? Digits only.'
+python ml/mini_convert_prompt.py 'Convert -9.75 to °F. Only give the number.'
+python ml/test_mini_convert_prompt.py
+```
+
+[Batch 05 checkpoint and calculator comparison](ml/checkpoints/mini-0.5-prompt-batch-05)
