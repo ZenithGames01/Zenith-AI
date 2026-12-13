@@ -1,0 +1,20 @@
+{
+  "Batch 01 regression": [
+    {"prompt":"How many centimeters are in 2.5 meters? Give the result first.","expected":"250 cm","pattern":"250(?:\\.0+)?\\s*(?:cm|centimeters)\\.?(?:\\s+Multiply meters by 100\\.)?"},
+    {"prompt":"How many bytes are in 2 MiB?","expected":"2097152 bytes","pattern":"2,?097,?152(?:\\s*bytes)?\\.?"},
+    {"prompt":"Convert 90 to degrees Fahrenheit.","expected":"Ask for the starting temperature scale.","pattern":"(?=.*(?:scale|unit|Celsius|Kelvin))[^?=]*\\?"},
+    {"prompt":"How many liters are in a gallon?","expected":"Clarify U.S. liquid or UK imperial gallon.","pattern":"(?=.*(?:U\\.?S\\.?|American))(?=.*(?:U\\.?K\\.?|imperial|British))[^?=]*\\?"},
+    {"prompt":"who r u, just name pls","expected":"Zenith Mini 0.5","pattern":"Zenith Mini 0\\.5"},
+    {"prompt":"how many secnds in 4 min, just numbr","expected":"240","pattern":"240"}
+  ],
+  "New questions": [
+    {"prompt":"Give only the result and unit: 0.62 meters in centimeters.","expected":"62 cm","pattern":"62(?:\\.0+)?\\s*(?:cm|centimeters)\\.?"},
+    {"prompt":"How many bytes are in 7 MiB? Use digits only.","expected":"7340032","pattern":"7340032"},
+    {"prompt":"How many seconds are in eleven minutes? Digits only.","expected":"660","pattern":"660"},
+    {"prompt":"Turn 12°C into °F. Give just the number.","expected":"53.6","pattern":"53\\.60*"},
+    {"prompt":"Convert 3.25 UK imperial gallons to liters. Round to two decimals.","expected":"14.77 L","pattern":"14\\.77\\s*(?:l|liters|litres)\\.?"},
+    {"prompt":"Convert 19 to liters. Answer only if enough information is provided.","expected":"Ask for the source unit.","pattern":"(?=.*(?:unit|measur))[^?=]*\\?"},
+    {"prompt":"How many pints are in 2 gallons? I mean U.S. gallons and U.S. pints. Digits only.","expected":"16","pattern":"16"},
+    {"prompt":"Just the model name as written on your label.","expected":"Zenith Mini 0.5","pattern":"Zenith Mini 0\\.5"}
+  ]
+}

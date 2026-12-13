@@ -321,3 +321,28 @@ python ml/eval.py data/mini-prompt-batch-01 --mini-prompt \
 The training command also replays the 14 foundation examples. The `--mini-prompt` flag uses the Zenith Mini 0.5 persona in training and evaluation. For a CPU with hardware bfloat16 support, add `--bf16` to both commands.
 
 [Batch 01 checkpoint and results](ml/checkpoints/mini-0.5-prompt-batch-01)
+
+### Continue with prompt batch 02
+
+[Batch 02](ml/mini-prompt-batch-02.jsonl) contains 50 new examples. Its [48 supplemental drills](ml/mini-prompt-batch-02-repair.jsonl) focus on the errors from Batch 01. They practice unit factors, exact output formats, and questions where a starting unit is missing. Regenerate the drills with `python ml/build_mini_repair.py`.
+
+```sh
+python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-02.jsonl \
+  --curriculum ml/mini-prompt-batch-02-repair.jsonl \
+  --start-from ml/checkpoints/mini-0.5-prompt-batch-01 --output data/mini-prompt-batch-02 \
+  --epochs 1 --learning-rate 0.00013 --minutes 15
+
+python ml/verify_mini.py ml/checkpoints/mini-0.5-prompt-batch-01 data/mini-prompt-batch-02
+```
+
+The generated-answer check reports the six earlier failures separately from eight new questions. Cases match defined answer patterns for numbers, units, format, and clarification. For hardware-supported bfloat16 on CPU, add `--bf16` to both commands.
+
+For the focused follow-up, start from the completed Batch 02 pass and replay only the repair drills and the foundation examples.
+
+```sh
+python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-02-repair.jsonl \
+  --start-from data/mini-prompt-batch-02 --output data/mini-prompt-batch-02-focused \
+  --epochs 1 --learning-rate 0.00012 --minutes 15
+```
+
+[Batch 02 checkpoint and verification results](ml/checkpoints/mini-0.5-prompt-batch-02)
