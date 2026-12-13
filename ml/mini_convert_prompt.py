@@ -29,9 +29,11 @@ FORMS = (
 )
 NUMBER_ONLY = re.compile(r"(?:[?.;,]\s*(?:(?:only|just) give the number|only the number|the number only|"
                          r"(?:give|use|reply with) (?:only digits|digits only)|"
-                         r"give just the number|number only|digits only|just numbr)|\s+just numbr)\.?$", re.I)
+                         r"give (?:just|only) the number|number only|digits only|just numbr)|\s+just numbr)\.?$", re.I)
 VALUE_AND_UNIT = re.compile(r"^give only the result and unit:\s*", re.I)
-UNIT_FORMAT = re.compile(r"[?.;,]\s*only the number and unit(?: please)?\.?$", re.I)
+UNIT_FORMAT = re.compile(
+    r"[?.;,]\s*(?:only|give(?: only)?) the (?:number|result) and unit(?: please)?\.?$", re.I,
+)
 RESULT_FIRST = re.compile(r"[?.;,]\s*give the result first\.?$", re.I)
 IF_COMPLETE = re.compile(r"[?.;,]\s*answer only if enough information is provided\.?$", re.I)
 ROUNDING = re.compile(r",?\s+(?:round(?:ed)? to|to) (\d{1,2}|one|two|three|four) decimal(?: places|s)\.?$", re.I)

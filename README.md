@@ -466,3 +466,44 @@ python ml/verify_mini.py ml/checkpoints/mini-0.5-prompt-batch-02 data/mini-promp
 The comparison used the Batch 02 through Batch 06 checklists for checkpoint selection and reserved the [Batch 07 checklist](ml/mini-prompt-batch-07-checks.json) for the final comparison. On CPU hardware with bfloat16 support, add `--bf16` to the training and evaluation commands.
 
 [Batch 07 selected checkpoint and comparison](ml/checkpoints/mini-0.5-prompt-batch-07)
+
+### Batch 08 and explicit-unit rehearsal
+
+[Batch 08](ml/mini-prompt-batch-08.jsonl) adds 50 examples and [56 drills](ml/mini-prompt-batch-08-drills.jsonl). The drills give Mini more practice on complete conversions and include reminders to ask when a starting unit is absent. Regenerate them with `python ml/build_mini_batch_08_drills.py`.
+
+```sh
+python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-08.jsonl \
+  --curriculum ml/mini-prompt-batch-08-drills.jsonl \
+  --start-from ml/checkpoints/mini-0.5-prompt-batch-07 --output data/mini-prompt-batch-08 \
+  --epochs 1 --learning-rate 0.000035 --minutes 15
+```
+
+The checkpoint comparison uses the 72 earlier checks for selection and [16 fresh questions](ml/mini-prompt-batch-08-checks.json) for the final comparison. Tests count unaided model replies independently from the optional local calculator and exact-name handler.
+
+The interpolation trials used matching LoRA adapters and moved 25%, 45%, or 65% of the way from Batch 07 toward the Batch 08 training result. The 65% trial scored highest on the 72 earlier questions. The [scale repair drills](ml/mini-prompt-batch-08-scale-repair.jsonl) pair fully specified temperature conversions with prompts missing their starting scale. The [confirmation checks](ml/mini-prompt-batch-08-confirmation.json) are separate from the original 16 fresh questions used to diagnose the regression.
+
+```sh
+python ml/blend_mini_adapters.py ml/checkpoints/mini-0.5-prompt-batch-07 \
+  data/mini-prompt-batch-08 data/mini-prompt-batch-08-blend-65 --fraction 0.65
+python ml/build_mini_batch_08_scale_repair.py
+python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-08-scale-repair.jsonl \
+  --start-from data/mini-prompt-batch-08-blend-65 --output data/mini-prompt-batch-08-scale-repair \
+  --epochs 1 --learning-rate 0.000025 --minutes 15
+```
+
+Use the same `--bf16` setting in training and verification when running on a CPU that supports it.
+
+The selected checkpoint blended 40% of the scale repair into the 65% trial, then trained on [24 exact-name and temperature drills](ml/mini-prompt-batch-08-name-repair.jsonl) alongside the foundation examples.
+
+```sh
+python ml/blend_mini_adapters.py data/mini-prompt-batch-08-blend-65 \
+  data/mini-prompt-batch-08-scale-repair data/mini-prompt-batch-08-repair-blend-40 --fraction 0.40
+python ml/build_mini_batch_08_name_repair.py
+python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-08-name-repair.jsonl \
+  --start-from data/mini-prompt-batch-08-repair-blend-40 --output data/mini-prompt-batch-08-name-repair \
+  --epochs 1 --learning-rate 0.000025 --minutes 15
+python ml/verify_mini.py ml/checkpoints/mini-0.5-prompt-batch-07 data/mini-prompt-batch-08-name-repair \
+  --checks ml/mini-prompt-batch-08-confirmation.json
+```
+
+[Batch 08 selected checkpoint and evaluation](ml/checkpoints/mini-0.5-prompt-batch-08)

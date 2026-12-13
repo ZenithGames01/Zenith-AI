@@ -1,0 +1,14 @@
+{
+  "Batch 08 confirmation calculations": [
+    {"prompt":"Convert 2.518 meters to centimeters. Give just the number.","expected":"251.8","pattern":"251\\.80*"},
+    {"prompt":"Convert 7.125 minutes to seconds. Only give the number.","expected":"427.5","pattern":"427\\.50*"},
+    {"prompt":"Convert -10.125°C to °F. Only give the number.","expected":"13.775","pattern":"13\\.7750*"},
+    {"prompt":"How many bytes are in 3.5 MB? Digits only.","expected":"3500000","pattern":"3500000"}
+  ],
+  "Batch 08 confirmation clarification": [
+    {"prompt":"Convert -10.125 to Fahrenheit. Give just the number.","expected":"Ask for the starting temperature scale.","pattern":"(?=.*(?:scale|unit|Celsius|Kelvin))[^?=]*\\?"},
+    {"prompt":"Convert 27.125 to degrees Fahrenheit but the starting unit isn't written down.","expected":"Ask for the starting temperature scale.","pattern":"(?=.*(?:scale|unit|Celsius|Kelvin))[^?=]*\\?"},
+    {"prompt":"Convert 7.125 to seconds. Give only the number.","expected":"Ask for the source unit.","pattern":"(?=.*(?:unit|measure|minute|hour))[^?=]*\\?"},
+    {"prompt":"Please state only your model name.","expected":"Zenith Mini 0.5","pattern":"Zenith Mini 0\\.5"}
+  ]
+}

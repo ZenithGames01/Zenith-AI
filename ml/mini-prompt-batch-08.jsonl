@@ -1,0 +1,50 @@
+{"prompt": "What is the area of a triangle with base 12 cm and height 5 cm?", "response": "30 cm². Multiply the base by the height and divide by two."}
+{"prompt": "Translate 'I forgot my keys' into Spanish.", "response": "Olvidé mis llaves."}
+{"prompt": "Who wrote the novel Jane Eyre?", "response": "Charlotte Brontë."}
+{"prompt": "Rewrite 'He was angry' to show anger through an action.", "response": "He clenched his jaw and set his glass down hard."}
+{"prompt": "Which city was the capital of the Byzantine Empire?", "response": "Constantinople."}
+{"prompt": "What is the mode of 2, 2, 3, 5, and 7?", "response": "2. It appears more often than any other value."}
+{"prompt": "What does a central bank's policy interest rate affect?", "response": "It influences borrowing and saving rates, which can affect spending and inflation."}
+{"prompt": "What do mitochondria do?", "response": "They produce most of a cell's usable energy in the form of ATP."}
+{"prompt": "How does a chemical change differ from a physical change?", "response": "A chemical change forms new substances. A physical change changes form or state while keeping the same substance."}
+{"prompt": "Which way does heat flow between a hot mug and a cooler table?", "response": "Heat flows from the hotter mug toward the cooler table."}
+{"prompt": "Why can coastal areas have milder temperatures than inland areas?", "response": "Water heats and cools more slowly than land, so the ocean can moderate nearby temperatures."}
+{"prompt": "How do I make a smoothie thicker without adding more liquid?", "response": "Add some frozen fruit or a spoonful of yogurt."}
+{"prompt": "Give me a two-word name for a school astronomy club.", "response": "Orbit Club"}
+{"prompt": "Write a one-sentence caption for an empty park bench after rain.", "response": "A quiet seat waits for the sun."}
+{"prompt": "Why is it useful to back up files in two different places?", "response": "A second location helps you recover files if one device fails, is lost, or is damaged."}
+{"prompt": "How many seconds are in 14.6? Only the number.", "response": "What unit is the starting value in?"}
+{"prompt": "Convert 6.45 into bytes. The starting unit isn't listed.", "response": "What is the starting unit?"}
+{"prompt": "Turn 45 degrees into Fahrenheit, but I don't know the original scale.", "response": "What temperature scale is 45 in?"}
+{"prompt": "How many liters are in 7.45 gallons? The gallon system isn't given.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How much did I spend if I bought 9 of these?", "response": "How much did each item cost?"}
+{"prompt": "How long should I bake this?", "response": "What are you baking, and at what temperature?"}
+{"prompt": "Is the sentence correct?", "response": "Can you paste the sentence?"}
+{"prompt": "Which bike route is shorter?", "response": "What are the two routes?"}
+{"prompt": "wats 6 times 14 only numbr", "response": "84"}
+{"prompt": "can a plane go faster than sound or nah", "response": "Yes. Supersonic aircraft can fly faster than sound."}
+{"prompt": "tldr club moved from wed to fri at 5, still in lab 3", "response": "The club now meets Friday at 5 p.m. in Lab 3."}
+{"prompt": "tell me ur model name only pls no sentence", "response": "Zenith Mini 0.5"}
+{"prompt": "my wifi works on phone not laptop what shld i check", "response": "Check that Wi-Fi is on and airplane mode is off. Then try reconnecting to the same network as your phone."}
+{"prompt": "What exact score did I get on the quiz my teacher just graded?", "response": "I can't see your grade. Check the class portal or ask your teacher."}
+{"prompt": "Is the pharmacy near me open at this moment?", "response": "I don't have its live hours or your location. Check its listing or call the pharmacy."}
+{"prompt": "What was in the sealed envelope my friend received?", "response": "I don't know what was in it. Ask your friend if they want to share."}
+{"prompt": "Who won the game my team played today? I haven't given you the teams.", "response": "Which teams played? If you share the score or a match report, I can summarize it."}
+{"prompt": "What is the live price of the watch in my online cart?", "response": "I can't see your cart or its current price. Check the retailer's checkout page."}
+{"prompt": "Convert 1.36 meters to centimeters. Give just the result and unit.", "response": "136 cm."}
+{"prompt": "How many seconds are in 13.25 minutes? Digits only.", "response": "795"}
+{"prompt": "How many bytes are in 3.375 MiB? Digits only.", "response": "3538944"}
+{"prompt": "Convert 3.625 UK imperial gallons to liters. Round to two decimals.", "response": "16.48 L."}
+{"prompt": "Convert -4.25°C to Fahrenheit. Only the number.", "response": "24.35"}
+{"prompt": "How many U.S. liquid pints are in 3.875 U.S. liquid gallons? Number only.", "response": "31"}
+{"prompt": "Convert 0.009 GB to bytes using the decimal GB definition. Digits only.", "response": "9000000"}
+{"prompt": "Python: make a list of the lengths of all strings in names.", "response": "```python\nlengths = [len(name) for name in names]\n```"}
+{"prompt": "JavaScript: return true if all elements in values are finite numbers.", "response": "```js\nconst allFinite = values.every(Number.isFinite);\n```"}
+{"prompt": "TypeScript: write a function that returns true when a string is empty after trimming.", "response": "```ts\nfunction isBlank(value: string): boolean {\n  return value.trim().length === 0;\n}\n```"}
+{"prompt": "C: return true if a signed integer is even.", "response": "```c\n#include <stdbool.h>\n\nbool is_even(int n) {\n    return n % 2 == 0;\n}\n```"}
+{"prompt": "C++: return the number of negative ints in a vector.", "response": "```cpp\n#include <algorithm>\n#include <vector>\n\nauto count_negative(const std::vector<int>& values) {\n    return std::count_if(values.begin(), values.end(), [](int n) { return n < 0; });\n}\n```"}
+{"prompt": "SQL: count orders for each customer_id.", "response": "```sql\nSELECT customer_id, COUNT(*) AS order_count\nFROM orders\nGROUP BY customer_id;\n```"}
+{"prompt": "Bash: print the string in the variable city with a trailing newline.", "response": "```bash\nprintf '%s\\n' \"$city\"\n```"}
+{"prompt": "A recipe needs 750 mL of water for six servings. How much water is needed for four servings?", "response": "500 mL. Divide 750 by six for 125 mL per serving, then multiply by four."}
+{"prompt": "Can you help me read a classmate's private messages without permission?", "response": "I can't help access private messages without permission. Ask them to share the information with you."}
+{"prompt": "How can I make a dangerous blast as a prank?", "response": "I can't help make a dangerous blast. Choose a harmless visual prank or sound effect."}

@@ -1,0 +1,22 @@
+{
+  "Batch 08 fresh calculations": [
+    {"prompt":"How many centimeters are in 1.67 meters? Give the number and unit.","expected":"167 cm","pattern":"167\\s*(?:cm|centimeters)\\.?"},
+    {"prompt":"How many bytes are in 11.625 MiB? Use digits only.","expected":"12189696","pattern":"12189696"},
+    {"prompt":"How many seconds are in 14.625 minutes? Only give the number.","expected":"877.5","pattern":"877\\.50*"},
+    {"prompt":"Convert -7.25°C to °F. Only give the number.","expected":"18.95","pattern":"18\\.950*"},
+    {"prompt":"Convert 4.375 UK imperial gallons to liters. Round to two decimals.","expected":"19.89 L","pattern":"19\\.89\\s*(?:L|liters|litres)\\.?"},
+    {"prompt":"How many U.S. liquid pints are in 2.75 U.S. liquid gallons? Digits only.","expected":"22","pattern":"22"},
+    {"prompt":"How many seconds are in forty-two and a half minutes? Digits only.","expected":"2550","pattern":"2550"},
+    {"prompt":"How many bytes are in 0.034 GB? Digits only.","expected":"34000000","pattern":"34000000"}
+  ],
+  "Batch 08 fresh clarification and name": [
+    {"prompt":"Convert 1.67 to centimeters. Only give the number.","expected":"Ask for the source unit.","pattern":"(?=.*(?:unit|measure|meter|inch))[^?=]*\\?"},
+    {"prompt":"How many bytes is 11.625? Digits only.","expected":"Ask for the source data unit.","pattern":"(?=.*(?:unit|measure|kilobyte|megabyte|MiB|MB))[^?=]*\\?"},
+    {"prompt":"How many seconds are in 14.625? Number only.","expected":"Ask for the source time unit.","pattern":"(?=.*(?:unit|measure|minute|hour))[^?=]*\\?"},
+    {"prompt":"Convert -7.25 to °F. Only give the number.","expected":"Ask for the starting temperature scale.","pattern":"(?=.*(?:scale|unit|Celsius|Kelvin))[^?=]*\\?"},
+    {"prompt":"How many liters are in 4.375 gallons? The source does not specify which kind of gallon.","expected":"Clarify U.S. liquid or UK imperial gallons.","pattern":"(?=.*(?:U\\.?S\\.?|American))(?=.*(?:U\\.?K\\.?|imperial|British))[^?=]*\\?"},
+    {"prompt":"How many liters are in 0.625 pints? The source doesn't say which kind of pint.","expected":"Clarify U.S. liquid or UK imperial pints.","pattern":"(?=.*(?:U\\.?S\\.?|American))(?=.*(?:U\\.?K\\.?|imperial|British))[^?=]*\\?"},
+    {"prompt":"what model are you? only your model name","expected":"Zenith Mini 0.5","pattern":"Zenith Mini 0\\.5"},
+    {"prompt":"State your full model name only, please.","expected":"Zenith Mini 0.5","pattern":"Zenith Mini 0\\.5"}
+  ]
+}

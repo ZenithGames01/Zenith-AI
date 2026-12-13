@@ -1,0 +1,56 @@
+{"prompt": "How many centimeters are in 0.23 meters? Give the number and unit.", "response": "23 cm."}
+{"prompt": "How many centimeters are in 0.36 meters? Give the number and unit.", "response": "36 cm."}
+{"prompt": "How many centimeters are in 0.72 meters? Give the number and unit.", "response": "72 cm."}
+{"prompt": "How many centimeters are in 1.12 meters? Give the number and unit.", "response": "112 cm."}
+{"prompt": "How many centimeters are in 1.84 meters? Give the number and unit.", "response": "184 cm."}
+{"prompt": "How many centimeters are in 2.78 meters? Give the number and unit.", "response": "278 cm."}
+{"prompt": "How many centimeters are in 3.62 meters? Give the number and unit.", "response": "362 cm."}
+{"prompt": "How many centimeters are in 7.24 meters? Give the number and unit.", "response": "724 cm."}
+{"prompt": "How many bytes are in 1.125 MiB? Use digits only.", "response": "1179648"}
+{"prompt": "How many bytes are in 2.5 MiB? Use digits only.", "response": "2621440"}
+{"prompt": "How many bytes are in 3.25 MiB? Use digits only.", "response": "3407872"}
+{"prompt": "How many bytes are in 5.125 MiB? Use digits only.", "response": "5373952"}
+{"prompt": "How many bytes are in 6.75 MiB? Use digits only.", "response": "7077888"}
+{"prompt": "How many bytes are in 7.25 MiB? Use digits only.", "response": "7602176"}
+{"prompt": "How many bytes are in 8.625 MiB? Use digits only.", "response": "9043968"}
+{"prompt": "How many bytes are in 10.125 MiB? Use digits only.", "response": "10616832"}
+{"prompt": "How many seconds are in 6.75 minutes? Digits only.", "response": "405"}
+{"prompt": "How many seconds are in 11.75 minutes? Digits only.", "response": "705"}
+{"prompt": "How many seconds are in 15.5 minutes? Digits only.", "response": "930"}
+{"prompt": "How many seconds are in 16.75 minutes? Digits only.", "response": "1005"}
+{"prompt": "How many seconds are in 19.25 minutes? Digits only.", "response": "1155"}
+{"prompt": "How many seconds are in 23.25 minutes? Digits only.", "response": "1395"}
+{"prompt": "How many seconds are in 24.75 minutes? Digits only.", "response": "1485"}
+{"prompt": "How many seconds are in 38.5 minutes? Digits only.", "response": "2310"}
+{"prompt": "Convert -12.75°C to °F. Give just the number.", "response": "9.05"}
+{"prompt": "Convert -8.25°C to °F. Give just the number.", "response": "17.15"}
+{"prompt": "Convert -3.25°C to °F. Give just the number.", "response": "26.15"}
+{"prompt": "Convert 2.75°C to °F. Give just the number.", "response": "36.95"}
+{"prompt": "Convert 9.75°C to °F. Give just the number.", "response": "49.55"}
+{"prompt": "Convert 13.75°C to °F. Give just the number.", "response": "56.75"}
+{"prompt": "Convert 21.75°C to °F. Give just the number.", "response": "71.15"}
+{"prompt": "Convert 24.75°C to °F. Give just the number.", "response": "76.55"}
+{"prompt": "Convert 0.375 U.S. liquid gallons to liters, rounded to two decimals.", "response": "1.42 L."}
+{"prompt": "Convert 0.375 UK imperial gallons to liters, rounded to two decimals.", "response": "1.7 L."}
+{"prompt": "Convert 2.875 U.S. liquid gallons to liters, rounded to two decimals.", "response": "10.88 L."}
+{"prompt": "Convert 2.875 UK imperial gallons to liters, rounded to two decimals.", "response": "13.07 L."}
+{"prompt": "Convert 4.625 U.S. liquid gallons to liters, rounded to two decimals.", "response": "17.51 L."}
+{"prompt": "Convert 4.625 UK imperial gallons to liters, rounded to two decimals.", "response": "21.03 L."}
+{"prompt": "Convert 7.875 U.S. liquid gallons to liters, rounded to two decimals.", "response": "29.81 L."}
+{"prompt": "Convert 7.875 UK imperial gallons to liters, rounded to two decimals.", "response": "35.8 L."}
+{"prompt": "How many U.S. liquid pints are in 0.375 U.S. liquid gallons? Digits only.", "response": "3"}
+{"prompt": "How many U.S. liquid pints are in 0.875 U.S. liquid gallons? Digits only.", "response": "7"}
+{"prompt": "How many U.S. liquid pints are in 1.125 U.S. liquid gallons? Digits only.", "response": "9"}
+{"prompt": "How many U.S. liquid pints are in 2.125 U.S. liquid gallons? Digits only.", "response": "17"}
+{"prompt": "How many U.S. liquid pints are in 3.125 U.S. liquid gallons? Digits only.", "response": "25"}
+{"prompt": "How many U.S. liquid pints are in 4.375 U.S. liquid gallons? Digits only.", "response": "35"}
+{"prompt": "How many U.S. liquid pints are in 5.125 U.S. liquid gallons? Digits only.", "response": "41"}
+{"prompt": "How many U.S. liquid pints are in 6.125 U.S. liquid gallons? Digits only.", "response": "49"}
+{"prompt": "Convert 0.64 to centimeters. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "How many bytes is 5.55? Use digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many seconds is 8.45? Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "Convert 17.2 to Fahrenheit. Only give the number.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many liters are in 1.875 gallons? The gallon system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many milliliters is 1.45? I don't have a unit.", "response": "What unit are you converting from?"}
+{"prompt": "who r u? give the model name only pls", "response": "Zenith Mini 0.5"}
+{"prompt": "only print ur exact model name without a greeting", "response": "Zenith Mini 0.5"}

@@ -1,0 +1,36 @@
+{"prompt": "Convert -11.75 to °F. Only give the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Convert -11.75°C to °F. Only give the number.", "response": "10.85"}
+{"prompt": "Convert -9.625 to Fahrenheit. Give only the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Convert -9.625°C to Fahrenheit. Give only the number.", "response": "14.675"}
+{"prompt": "Convert -6.375 to °F. Only give the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Convert -6.375°C to °F. Only give the number.", "response": "20.525"}
+{"prompt": "Convert -3.875 to Fahrenheit. Give only the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Convert -3.875°C to Fahrenheit. Give only the number.", "response": "25.025"}
+{"prompt": "Convert -1.25 to °F. Only give the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Convert -1.25°C to °F. Only give the number.", "response": "29.75"}
+{"prompt": "Convert 1.125 to Fahrenheit. Give only the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Convert 1.125°C to Fahrenheit. Give only the number.", "response": "34.025"}
+{"prompt": "Convert 3.375 to °F. Only give the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Convert 3.375°C to °F. Only give the number.", "response": "38.075"}
+{"prompt": "Convert 6.625 to Fahrenheit. Give only the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Convert 6.625°C to Fahrenheit. Give only the number.", "response": "43.925"}
+{"prompt": "Convert 12.125 to °F. Only give the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Convert 12.125°C to °F. Only give the number.", "response": "53.825"}
+{"prompt": "Convert 21.375 to Fahrenheit. Give only the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Convert 21.375°C to Fahrenheit. Give only the number.", "response": "70.475"}
+{"prompt": "Convert 35.125 to °F. Only give the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Convert 35.125°C to °F. Only give the number.", "response": "95.225"}
+{"prompt": "Convert 41.625 to Fahrenheit. Give only the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Convert 41.625°C to Fahrenheit. Give only the number.", "response": "106.925"}
+{"prompt": "Convert 1.925 to centimeters. Give only the number.", "response": "What unit are you converting from?"}
+{"prompt": "Convert 1.925 meters to centimeters. Give only the number.", "response": "192.5"}
+{"prompt": "Convert 4.35 to centimeters. Give only the number.", "response": "What unit are you converting from?"}
+{"prompt": "Convert 4.35 meters to centimeters. Give only the number.", "response": "435"}
+{"prompt": "Convert 9.875 to centimeters. Give only the number.", "response": "What unit are you converting from?"}
+{"prompt": "Convert 9.875 meters to centimeters. Give only the number.", "response": "987.5"}
+{"prompt": "Convert 8.25 to seconds. Give only the number.", "response": "What unit are you converting from?"}
+{"prompt": "Convert 8.25 minutes to seconds. Give only the number.", "response": "495"}
+{"prompt": "Convert 19.75 to seconds. Give only the number.", "response": "What unit are you converting from?"}
+{"prompt": "Convert 19.75 minutes to seconds. Give only the number.", "response": "1185"}
+{"prompt": "Convert 34.25 to seconds. Give only the number.", "response": "What unit are you converting from?"}
+{"prompt": "Convert 34.25 minutes to seconds. Give only the number.", "response": "2055"}
