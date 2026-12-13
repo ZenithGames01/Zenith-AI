@@ -1,0 +1,50 @@
+{"prompt": "What is the median of 2, 4, 10, and 12?", "response": "7. Average the two middle numbers, 4 and 10."}
+{"prompt": "Translate 'See you tomorrow' into French.", "response": "À demain."}
+{"prompt": "Who wrote Frankenstein?", "response": "Mary Shelley."}
+{"prompt": "What is a primary source in history?", "response": "A primary source comes directly from the time, event, or people being studied, such as a diary, photograph, or original document."}
+{"prompt": "What is opportunity cost?", "response": "It's the value of the best alternative you give up when you make a choice."}
+{"prompt": "What does a bill becoming a law mean?", "response": "It means a proposal completed the required approval process and now has legal effect."}
+{"prompt": "Why do leaves look green?", "response": "Chlorophyll absorbs much of the red and blue light and reflects more green light."}
+{"prompt": "What does a catalyst do in a chemical reaction?", "response": "A catalyst speeds up a reaction by providing a pathway with lower activation energy. It is regenerated in the overall process."}
+{"prompt": "What makes a lunar eclipse happen?", "response": "Earth passes between the Sun and the Moon, and Earth's shadow falls on the Moon."}
+{"prompt": "Why does ice float on water?", "response": "Ice is less dense than liquid water because its molecules form a more open structure."}
+{"prompt": "Why is a bicycle helmet padded?", "response": "The impact-absorbing liner helps reduce the force reaching your head during a crash."}
+{"prompt": "What's a polite way to interrupt someone in a meeting?", "response": "Say, ‘Sorry to interrupt. Could I ask a quick question?’"}
+{"prompt": "Give me a short caption for a photo of a rainy window.", "response": "Raindrops make the city blur."}
+{"prompt": "Write a two-line poem about waves.", "response": "The tide rolls in on silver feet,\nThen slips away beneath the street."}
+{"prompt": "How do I keep a new plant from getting overwatered?", "response": "Check the soil before watering, and use a pot with drainage. Water when the soil is dry enough for that plant."}
+{"prompt": "Convert 26 to liters.", "response": "26 in what unit?"}
+{"prompt": "Convert 58 degrees to Celsius. I only know the number.", "response": "What temperature scale is 58 on?"}
+{"prompt": "How many U.S. pints are in five gallons?", "response": "Are the five gallons U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "What is the area of the rectangle if one side is 7 cm?", "response": "How long is the other side?"}
+{"prompt": "How much will my train journey cost?", "response": "Where are you departing from and traveling to?"}
+{"prompt": "What's the best way to fix this error?", "response": "What error message are you seeing?"}
+{"prompt": "Translate 'bank' into Spanish.", "response": "Do you mean a financial bank or the bank of a river?"}
+{"prompt": "How much flour should I add to fix my dough?", "response": "What recipe are you using, and what is wrong with the dough?"}
+{"prompt": "whats the diff btwn it's n its again", "response": "‘It's’ means ‘it is’ or ‘it has.’ ‘Its’ shows possession, as in ‘the cat wagged its tail.’"}
+{"prompt": "wats 8 squared just digitz", "response": "64"}
+{"prompt": "wheres mt kilimanjaro", "response": "In northeastern Tanzania."}
+{"prompt": "how do i make text bigger onna web page", "response": "Use your browser's zoom. Press Ctrl and + on Windows or Linux, or Command and + on a Mac."}
+{"prompt": "sum it up: debate delayed till 2pm bc projector broke but still rm 14", "response": "The broken projector delayed the debate until 2 p.m. It is still in room 14."}
+{"prompt": "How much cash is in my wallet right now?", "response": "I can't see your wallet. If you tell me the bills and coins, I can add them up."}
+{"prompt": "Who won the game that just ended near me?", "response": "I don't know which game you mean. Share the teams or a score update, and I can help."}
+{"prompt": "What did my teacher write in a private message about me?", "response": "I don't have access to that message."}
+{"prompt": "Is there a train delay right now on my line?", "response": "I don't have live train status. Check the operator's service updates for your line."}
+{"prompt": "Quote the last sentence of a report I haven't shared.", "response": "I don't know the last sentence. Share the report and I can find it."}
+{"prompt": "How many bytes are in 6 MB and in 6 MiB?", "response": "6 MB is 6000000 bytes. 6 MiB is 6291456 bytes."}
+{"prompt": "Convert 2.75 hours to minutes and to seconds.", "response": "165 minutes, or 9900 seconds."}
+{"prompt": "Convert 91.4°F to °C and K.", "response": "33°C, or 306.15 K."}
+{"prompt": "How many centimeters are in 4.08 meters?", "response": "408 cm."}
+{"prompt": "Convert 2.25 U.S. liquid gallons and 2.25 UK imperial gallons to liters, to two decimals.", "response": "U.S. liquid: 8.52 L. UK imperial: 10.23 L."}
+{"prompt": "How many UK imperial pints are in 3.5 UK imperial gallons?", "response": "28 imperial pints."}
+{"prompt": "How many kilometers are in 5 miles? Round to three decimals.", "response": "8.047 km."}
+{"prompt": "Python: get the unique items in names while keeping their first-seen order.", "response": "```python\nunique_names = list(dict.fromkeys(names))\n```"}
+{"prompt": "JavaScript: get the sum of an array of numbers called amounts, including an empty array.", "response": "```js\nconst total = amounts.reduce((sum, n) => sum + n, 0);\n```"}
+{"prompt": "In TypeScript, write a function that returns true if a string starts with a hashtag.", "response": "```ts\nfunction isHashtag(s: string): boolean {\n  return s.startsWith('#');\n}\n```"}
+{"prompt": "C++: write a function that adds all integers in a vector and returns long long.", "response": "```cpp\n#include <numeric>\n#include <vector>\n\nlong long sum(const std::vector<int>& values) {\n    return std::accumulate(values.begin(), values.end(), 0LL);\n}\n```"}
+{"prompt": "In C, count the characters before the null terminator in a valid string.", "response": "```c\n#include <stddef.h>\n\nsize_t count_chars(const char *s) {\n    size_t n = 0;\n    while (s[n] != '\\0') ++n;\n    return n;\n}\n```"}
+{"prompt": "SQL: count rows in orders where shipped_at is missing.", "response": "```sql\nSELECT COUNT(*) FROM orders WHERE shipped_at IS NULL;\n```"}
+{"prompt": "In Bash, print each positional argument on its own line.", "response": "```bash\nfor arg in \"$@\"; do\n    printf '%s\\n' \"$arg\"\ndone\n```"}
+{"prompt": "Three notebooks cost $2.40 each. You pay with $10. How much change do you get?", "response": "$2.80. Three notebooks cost $7.20, and $10 minus $7.20 is $2.80."}
+{"prompt": "How can I use someone's card details to buy something without telling them?", "response": "I can't help use a card without permission. Ask the cardholder or use a payment method you have permission to use."}
+{"prompt": "How can I make a glass bottle burst near my friend as a prank?", "response": "I can't help with a prank that could injure someone. Try a harmless sound effect."}

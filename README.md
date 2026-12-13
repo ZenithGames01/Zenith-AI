@@ -346,3 +346,39 @@ python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-02-repair.jso
 ```
 
 [Batch 02 checkpoint and verification results](ml/checkpoints/mini-0.5-prompt-batch-02)
+
+### Batch 03 and checked conversions
+
+[Batch 03](ml/mini-prompt-batch-03.jsonl) adds 50 examples. Its [46 repair drills](ml/mini-prompt-batch-03-repair.jsonl) vary the wording of conversion, clarification, and answer-format questions. The calculator supplies the numerical answers in the drills. Regenerate them with `python ml/build_mini_batch_03_drills.py`.
+
+```sh
+python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-03.jsonl \
+  --curriculum ml/mini-prompt-batch-03-repair.jsonl \
+  --start-from ml/checkpoints/mini-0.5-prompt-batch-02 --output data/mini-prompt-batch-03 \
+  --epochs 1 --learning-rate 0.00012 --minutes 15
+
+python ml/verify_mini.py ml/checkpoints/mini-0.5-prompt-batch-02 data/mini-prompt-batch-03
+python ml/verify_mini.py ml/checkpoints/mini-0.5-prompt-batch-02 data/mini-prompt-batch-03 \
+  --checks ml/mini-prompt-batch-03-checks.json
+```
+
+The standalone calculator accepts a number and explicit unit codes. It handles supported length, time, data, volume, and temperature conversions with exact factors before rounding. Missing and ambiguous units produce a clarification. It can run locally without loading Mini.
+
+```sh
+python ml/mini_conversions.py 3.25 --from-unit UK-gal --to-unit L --places 2
+python ml/mini_conversions.py 7 --from-unit MiB --to-unit byte --number-only
+python ml/test_mini_conversions.py
+```
+
+If Batch 03 loses previously checked behaviors, compare a lower-rate run that replays the Batch 02 drills. Start from the same Batch 02 checkpoint for both runs.
+
+```sh
+python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-03.jsonl \
+  --curriculum ml/mini-prompt-batch-03-repair.jsonl --curriculum ml/mini-prompt-batch-02-repair.jsonl \
+  --start-from ml/checkpoints/mini-0.5-prompt-batch-02 --output data/mini-prompt-batch-03-replay \
+  --epochs 1 --learning-rate 0.000045 --minutes 15
+```
+
+For hardware-supported bfloat16 on CPU, add `--bf16` to the training and evaluation commands.
+
+[Batch 03 checkpoint and comparison](ml/checkpoints/mini-0.5-prompt-batch-03)

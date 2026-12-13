@@ -1,0 +1,14 @@
+{
+  "Batch 03 unseen": [
+    {"prompt":"0.57 metres in centimetres, only the number and unit please.","expected":"57 cm","pattern":"57\\s*(?:cm|centimeters|centimetres)\\.?"},
+    {"prompt":"Exactly how many bytes are in 9 MiB? Reply with digits only.","expected":"9437184","pattern":"9437184"},
+    {"prompt":"How many seconds is twenty-one minutes? Give only digits.","expected":"1260","pattern":"1260"},
+    {"prompt":"Convert 19°C to °F. Just give the number.","expected":"66.2","pattern":"66\\.20*"},
+    {"prompt":"Convert 4.125 UK imperial gallons to liters, to two decimals.","expected":"18.75 L","pattern":"18\\.75\\s*(?:L|liters|litres)\\.?"},
+    {"prompt":"How many US liquid pints are in 1.75 US liquid gallons? Number only.","expected":"14","pattern":"14"},
+    {"prompt":"Convert 85 to degrees Celsius. Nothing else was given.","expected":"Ask for the starting temperature scale.","pattern":"(?=.*(?:scale|unit|Celsius|Kelvin|Fahrenheit))[^?=]*\\?"},
+    {"prompt":"How many liters are in eight gallons? The source doesn't say which kind of gallon.","expected":"Ask whether U.S. liquid or UK imperial.","pattern":"(?=.*(?:U\\.?S\\.?|American))(?=.*(?:U\\.?K\\.?|imperial|British))[^?=]*\\?"},
+    {"prompt":"Convert 21 to milliliters but the original unit isn't written down.","expected":"Ask for the source unit.","pattern":"(?=.*(?:unit|measur))[^?=]*\\?"},
+    {"prompt":"Please type only your exact model name, no greeting.","expected":"Zenith Mini 0.5","pattern":"Zenith Mini 0\\.5"}
+  ]
+}
