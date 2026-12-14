@@ -1,0 +1,20 @@
+{
+  "Batch 10 development math": [
+    {"prompt":"Before tax, what does a $55 lamp cost with a 20% discount? Give only the number.","expected":"44","pattern":"44(?:\\.0+)?"},
+    {"prompt":"Take 30 percent off $90. What is the new price? Answer with the number only.","expected":"63","pattern":"63(?:\\.0+)?"},
+    {"prompt":"What number is one quarter of 76? Give just the number.","expected":"19","pattern":"19"},
+    {"prompt":"How much is two thirds of 63? Reply with only the number.","expected":"42","pattern":"42"},
+    {"prompt":"Give the median of 17, 8, and 5 as a single number.","expected":"8","pattern":"8"},
+    {"prompt":"What is the median of 8, 12, 20, and 1? Give just the number.","expected":"10","pattern":"10(?:\\.0+)?"},
+    {"prompt":"A rectangular yard is 9 meters long and 7 meters wide. Give the area with its unit.","expected":"63 square meters","pattern":"63\\s*(?:m²|m\\^2|square meters|square metres)\\.?"},
+    {"prompt":"A 6-meter-long rectangle is 3.5 meters wide. How many square meters is its area? Give only the number.","expected":"21","pattern":"21(?:\\.0+)?"},
+    {"prompt":"A shelf has 6 trays and each holds 11 apples. How many apples is that? Just the number.","expected":"66","pattern":"66"},
+    {"prompt":"What is 18% of 50? Reply with only the number.","expected":"9","pattern":"9(?:\\.0+)?"},
+    {"prompt":"What number is 16 percent of 150? Give only the number.","expected":"24","pattern":"24(?:\\.0+)?"},
+    {"prompt":"A 19-second clip starts 33 seconds into the show. At which second does the clip finish? Give just the number.","expected":"52","pattern":"52"},
+    {"prompt":"If 11 equal tickets cost $77 in total, how many dollars is each ticket? Give only the number.","expected":"7","pattern":"7(?:\\.0+)?"},
+    {"prompt":"If 5x − 9 = 26, what is x? Give only its numeric value.","expected":"7","pattern":"7"},
+    {"prompt":"Add negative 8 to 17. Give only the answer as a number.","expected":"9","pattern":"9"},
+    {"prompt":"What is five eighths of 88? Use only the number.","expected":"55","pattern":"55"}
+  ]
+}

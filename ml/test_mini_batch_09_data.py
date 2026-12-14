@@ -18,8 +18,8 @@ class Batch09DataTests(unittest.TestCase):
         self.assertEqual(rows, [{"prompt": prompt, "response": answer} for prompt, answer in examples()])
         prompts = {row["prompt"] for row in rows}
         self.assertEqual((len(rows), len(prompts)), (300, 300))
-        check_paths = [*(self.root.glob("mini-prompt-batch-*-checks.json")),
-                       self.root / "mini-prompt-batch-08-confirmation.json"]
+        check_paths = [self.root / f"mini-prompt-batch-{number:02}-checks.json" for number in range(2, 10)]
+        check_paths.append(self.root / "mini-prompt-batch-08-confirmation.json")
         checked = {
             row["prompt"]
             for path in check_paths

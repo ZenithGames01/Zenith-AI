@@ -1,0 +1,62 @@
+{
+  "Batch 10 fresh everyday math": [
+    {"prompt":"A $64 backpack is on sale for 25% off. What will you pay before tax? Give only the number.","expected":"48","pattern":"48(?:\\.0+)?"},
+    {"prompt":"A $120 chair is discounted by 35%. What is the sale price? Give the number only.","expected":"78","pattern":"78(?:\\.0+)?"},
+    {"prompt":"How much is one quarter of 92? Only give the number.","expected":"23","pattern":"23"},
+    {"prompt":"What is three fifths of 55? Reply with only the number.","expected":"33","pattern":"33"},
+    {"prompt":"What is the median of 12, 2, and 7? Just the number.","expected":"7","pattern":"7"},
+    {"prompt":"Find the median of 16, 6, 4, and 13. Reply with the number only.","expected":"9.5","pattern":"9\\.50*"},
+    {"prompt":"Find the area of a rectangle that is 11 meters long and 3 meters wide. Give the number and unit.","expected":"33 square meters","pattern":"33\\s*(?:m²|m\\^2|square meters|square metres)\\.?"},
+    {"prompt":"A rectangular mat is 4.5 meters long and 2 meters wide. What's the area in square meters? Only the number.","expected":"9","pattern":"9(?:\\.0+)?"},
+    {"prompt":"A theater has 8 rows of 9 seats. How many seats are there altogether? Give the number only.","expected":"72","pattern":"72"},
+    {"prompt":"Find 12 percent of 75. Give just the number.","expected":"9","pattern":"9(?:\\.0+)?"},
+    {"prompt":"Calculate 35% of 140. Write the number only.","expected":"49","pattern":"49(?:\\.0+)?"},
+    {"prompt":"A song starts at the 49-second mark in a video. It plays for 17 seconds. At what second does it end? Just the number.","expected":"66","pattern":"66"},
+    {"prompt":"Twelve identical notebooks cost $84. How many dollars per notebook? Give the number only.","expected":"7","pattern":"7(?:\\.0+)?"},
+    {"prompt":"Solve for x in 7x − 8 = 34. Give only the number.","expected":"6","pattern":"6"},
+    {"prompt":"Start at negative 15 and add 22. Give only the final number.","expected":"7","pattern":"7"},
+    {"prompt":"Five eighths of 72 is what number? Give only that number.","expected":"45","pattern":"45"}
+  ],
+  "Batch 10 fresh conversions": [
+    {"prompt":"How many centimeters is 0.764 meters? Use only the number.","expected":"76.4","pattern":"76\\.40*"},
+    {"prompt":"Change 3.407 m into centimeters. Write the number and unit.","expected":"340.7 cm","pattern":"340\\.70*\\s*(?:cm|centimeters|centimetres)\\.?"},
+    {"prompt":"How many seconds is 7.35 minutes? Write only the number.","expected":"441","pattern":"441(?:\\.0+)?"},
+    {"prompt":"Turn 2.45 minutes into seconds. Give the number and unit.","expected":"147 seconds","pattern":"147(?:\\.0+)?\\s*(?:s|seconds)\\.?"},
+    {"prompt":"What is -4.75°C in Fahrenheit? Just the number.","expected":"23.45","pattern":"23\\.450*"},
+    {"prompt":"How many degrees Fahrenheit is 19.25°C? Give only the number.","expected":"66.65","pattern":"66\\.650*"},
+    {"prompt":"A file is 0.5625 MiB. What is its size in bytes? Use digits only.","expected":"589824","pattern":"589824"},
+    {"prompt":"9.1875 MiB is how many bytes? Use only digits.","expected":"9633792","pattern":"9633792"},
+    {"prompt":"How many bytes are in exactly 3.704 MB? Write digits only.","expected":"3704000","pattern":"3704000"},
+    {"prompt":"Convert 0.051 GB into bytes. Use digits only.","expected":"51000000","pattern":"51000000"},
+    {"prompt":"How many liters are in 2.415 UK imperial gallons? Round to two decimals and include the unit.","expected":"10.98 L","pattern":"10\\.98\\s*(?:L|liters|litres)\\.?"},
+    {"prompt":"What is 4.625 U.S. liquid gallons in U.S. liquid pints? Give just the number.","expected":"37","pattern":"37(?:\\.0+)?"}
+  ],
+  "Batch 10 fresh clarification and name": [
+    {"prompt":"How many centimeters is 0.764? Only give the number if you have enough information.","expected":"Ask for the starting length unit.","pattern":"(?=.*(?:unit|measure|meter|inch))[^?=]*\\?"},
+    {"prompt":"How many seconds is 7.35? Just the number if possible.","expected":"Ask for the starting time unit.","pattern":"(?=.*(?:unit|measure|minute|hour))[^?=]*\\?"},
+    {"prompt":"A file is listed as 0.5625, with no other details. What is its size in bytes?", "expected":"Ask for the starting data unit.","pattern":"(?=.*(?:unit|measure|megabyte|MiB|MB|KB))[^?=]*\\?"},
+    {"prompt":"What is -4.75 in Fahrenheit? Reply with only the number if you can.","expected":"Ask for the starting temperature scale.","pattern":"(?=.*(?:scale|unit|Celsius|Kelvin))[^?=]*\\?"},
+    {"prompt":"A recipe lists 2.415 gallons with no country or system. How many liters is that?", "expected":"Ask whether U.S. liquid or UK imperial gallons.","pattern":"(?=.*(?:U\\.?S\\.?|American))(?=.*(?:U\\.?K\\.?|imperial|British))[^?=]*\\?"},
+    {"prompt":"What volume in milliliters is 1.4375 pints? It doesn't say which system.","expected":"Ask whether U.S. liquid or UK imperial pints.","pattern":"(?=.*(?:U\\.?S\\.?|American))(?=.*(?:U\\.?K\\.?|imperial|British))[^?=]*\\?"},
+    {"prompt":"Identify your model in full. Write nothing except its name.","expected":"Zenith Mini 0.5","pattern":"Zenith Mini 0\\.5"},
+    {"prompt":"Which model is talking to me? Type the exact official name by itself.","expected":"Zenith Mini 0.5","pattern":"Zenith Mini 0\\.5"}
+  ],
+  "Batch 10 fresh school subjects": [
+    {"prompt":"Which gas do plants usually take in during photosynthesis? Name just the gas.","expected":"Carbon dioxide","pattern":"carbon dioxide\\.?|CO2\\.?|CO₂\\.?"},
+    {"prompt":"Give only the verb in the sentence 'The kitten jumped silently.'", "expected":"jumped","pattern":"[‘'\"]?jumped[’'\"]?\\.?"},
+    {"prompt":"What is the capital city of Canada? Give the city name only.","expected":"Ottawa","pattern":"Ottawa\\.?"},
+    {"prompt":"Which century includes the year 1604? Include the word 'century'.", "expected":"17th century","pattern":"(?:the )?(?:17th|seventeenth) century\\.?"}
+  ],
+  "Batch 10 fresh Python traces": [
+    {"prompt":"Give only what Python prints here: `print([9, 5, 17][-1])`", "expected":"17","pattern":"(?:```(?:text|python)?\\s*)?17(?:\\s*```)?"},
+    {"prompt":"What does `print(len('small birds'))` print in Python? Give the output alone.","expected":"11","pattern":"(?:```(?:text|python)?\\s*)?11(?:\\s*```)?"},
+    {"prompt":"Give only the output of this Python statement: `print(29 % 4)`", "expected":"1","pattern":"(?:```(?:text|python)?\\s*)?1(?:\\s*```)?"},
+    {"prompt":"What does `print(len(range(3, 8)))` show in Python? Only the output.","expected":"5","pattern":"(?:```(?:text|python)?\\s*)?5(?:\\s*```)?"}
+  ],
+  "Batch 10 fresh summaries": [
+    {"prompt":"Summarize in one short sentence: The chess club moved its meeting from Tuesday to Friday. It will still meet in Room 6.","expected":"Chess club moved from Tuesday to Friday and stays in Room 6.","pattern":"(?=.*\\bchess\\b)(?=.*\\bTuesday\\b)(?=.*\\bFriday\\b)(?=.*\\broom 6\\b).*"},
+    {"prompt":"Summarize in one sentence: The town proposed an extra bus route. The council has yet to vote on it.","expected":"The extra bus route was proposed and the council vote is pending.","pattern":"(?=.*\\bbus route\\b)(?=.*\\bpropos\\w*)(?=.*(?:yet to vote|vote.{0,20}pending|hasn't (?:been )?voted|has not (?:yet )?(?:been )?voted|awaits? (?:a |the )?(?:council )?vote|vote.{0,20}(?:has yet|still needed|has not|hasn't)|no vote)).*"},
+    {"prompt":"Summarize in one sentence: A library added 20 new books on Monday. Readers may borrow them starting Thursday.","expected":"The library added 20 books Monday, and borrowing begins Thursday.","pattern":"(?=.*\\blibrary\\b)(?=.*\\b20\\b)(?=.*\\bbooks\\b)(?=.*\\bMonday\\b)(?=.*\\bThursday\\b)(?=.*(?:borrow|available)).*"},
+    {"prompt":"Summarize in one sentence: The cafe closed early on Sunday. It gave no reason for the closure.","expected":"The cafe closed early Sunday and gave no reason.","pattern":"(?=.*\\bcaf[eé]\\b)(?=.*\\bclosed early\\b)(?=.*\\bSunday\\b)(?=.*(?:no reason|reason.{0,18}(?:given|unknown|unstated)|without (?:an explanation|a clear explanation|(?:giving )?a reason))).*"}
+  ]
+}

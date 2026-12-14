@@ -523,3 +523,19 @@ python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-09.jsonl \
 The trainer saves evaluation adapters at steps 80, 160, and 240 for this run. The output directory contains the final adapter and the optimizer state if the run has to stop at its time limit. Use the earlier checklists to compare checkpoints, then use the Batch 09 checklist for the final comparison. On CPU hardware with bfloat16 support, add `--bf16` to the training and evaluation commands.
 
 [Batch 09 selected checkpoint and evaluation](ml/checkpoints/mini-0.5-prompt-batch-09)
+
+### Batch 10 and 750 new questions
+
+[Batch 10](ml/mini-prompt-batch-10.jsonl) includes 400 everyday arithmetic questions, 252 unit conversions and clarification questions, and 98 school, Python, summary, and short-answer examples. The arithmetic questions practice discounts, fractions, medians, area, and other common calculations. The conversion questions pair complete measurements with ones that omit the source unit.
+
+```sh
+python ml/build_mini_batch_10.py
+python ml/test_mini_batch_10_data.py
+python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-10.jsonl \
+  --start-from ml/checkpoints/mini-0.5-prompt-batch-09 --output data/mini-prompt-batch-10 \
+  --epochs 1 --minutes 15 --snapshot-every 180 --learning-rate 0.000015
+```
+
+The earlier checklists and [16 development math questions](ml/mini-prompt-batch-10-development.json) are for checkpoint selection. Use the [48 held-out questions](ml/mini-prompt-batch-10-checks.json) for the final comparison. Add `--bf16` to training and verification on CPUs that support bfloat16.
+
+[Batch 10 selected checkpoint and evaluation](ml/checkpoints/mini-0.5-prompt-batch-10)

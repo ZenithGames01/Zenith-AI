@@ -1,0 +1,750 @@
+{"prompt": "What is 1/2 of 8? Give the answer, then explain in one sentence.", "response": "4. Divide 8 by 2, then multiply by 1."}
+{"prompt": "A bag costs $30 before a 10% discount. What is its sale price in dollars? Just the number.", "response": "27"}
+{"prompt": "Find the median of 1, 16, 4. Just the number.", "response": "4"}
+{"prompt": "A rectangle is 2 meters by 2 meters. What is its area in square meters? Just the number.", "response": "4"}
+{"prompt": "There are 2 rows with 3 chairs per row. How many chairs are there? Give the answer, then explain in one sentence.", "response": "6. Multiply 2 rows by 3 chairs per row."}
+{"prompt": "What is 5% of 40? Just the number.", "response": "2"}
+{"prompt": "A speech starts 17 seconds into a video and lasts 4 seconds. At what second does it end? Just the number.", "response": "21"}
+{"prompt": "A box of 3 identical markers costs $6. What is the price per marker in dollars? Just the number.", "response": "2"}
+{"prompt": "Solve 2x + 3 = 9 for x. Give the answer, then explain in one sentence.", "response": "3. Subtract 3 from both sides, then divide by 2."}
+{"prompt": "What is −9 plus 3? Just the number.", "response": "-6"}
+{"prompt": "What is 2/3 of 15? Reply with the number only.", "response": "10"}
+{"prompt": "A bag costs $35 before a 15% discount. What is its sale price in dollars? Reply with the number only.", "response": "29.75"}
+{"prompt": "Find the median of 5, 0, 10. Reply with the number only.", "response": "5"}
+{"prompt": "A rectangle is 2 meters by 4 meters. What is its area in square meters? Give the number and unit.", "response": "8 square meters"}
+{"prompt": "There are 2 rows with 4 chairs per row. How many chairs are there? Reply with the number only.", "response": "8"}
+{"prompt": "What is 10% of 44? Reply with the number only.", "response": "4.4"}
+{"prompt": "A speech starts 18 seconds into a video and lasts 5 seconds. At what second does it end? Reply with the number only.", "response": "23"}
+{"prompt": "A box of 4 identical markers costs $8. What is the price per marker in dollars? Give the answer, then explain in one sentence.", "response": "2. Divide $8 by 4 markers."}
+{"prompt": "Solve 3x + 4 = 13 for x. Reply with the number only.", "response": "3"}
+{"prompt": "What is −10 plus 4? Reply with the number only.", "response": "-6"}
+{"prompt": "What is 3/4 of 24? Give only the number.", "response": "18"}
+{"prompt": "A bag costs $40 before a 20% discount. What is its sale price in dollars? Give only the number.", "response": "32"}
+{"prompt": "Find the median of 6, 0, 12. Give the answer, then explain in one sentence.", "response": "6. Sort the three values and choose the middle one, 6."}
+{"prompt": "A rectangle is 2 meters by 5 meters. What is its area in square meters? Give only the number.", "response": "10"}
+{"prompt": "There are 2 rows with 5 chairs per row. How many chairs are there? Give only the number.", "response": "10"}
+{"prompt": "What is 15% of 48? Give only the number.", "response": "7.2"}
+{"prompt": "A speech starts 19 seconds into a video and lasts 6 seconds. At what second does it end? Give the answer, then explain in one sentence.", "response": "25. Add the duration of 6 seconds to 19 seconds."}
+{"prompt": "A box of 5 identical markers costs $10. What is the price per marker in dollars? Give only the number.", "response": "2"}
+{"prompt": "Solve 4x + 5 = 21 for x. Give only the number.", "response": "4"}
+{"prompt": "What is −11 plus 5? Give only the number.", "response": "-6"}
+{"prompt": "What is 4/5 of 35? Just the number.", "response": "28"}
+{"prompt": "A bag costs $45 before a 25% discount. What is its sale price in dollars? Give the answer, then explain in one sentence.", "response": "33.75. Multiply 45 by 75%, the share still owed."}
+{"prompt": "Find the median of 7, 1, 18. Just the number.", "response": "7"}
+{"prompt": "A rectangle is 2 meters by 8 meters. What is its area in square meters? Just the number.", "response": "16"}
+{"prompt": "There are 2 rows with 6 chairs per row. How many chairs are there? Just the number.", "response": "12"}
+{"prompt": "What is 20% of 52? Give the answer, then explain in one sentence.", "response": "10.4. Multiply 52 by 20 and divide by 100."}
+{"prompt": "A speech starts 20 seconds into a video and lasts 7 seconds. At what second does it end? Just the number.", "response": "27"}
+{"prompt": "A box of 6 identical markers costs $12. What is the price per marker in dollars? Just the number.", "response": "2"}
+{"prompt": "Solve 5x + 6 = 26 for x. Just the number.", "response": "4"}
+{"prompt": "What is −12 plus 6? Give the answer, then explain in one sentence.", "response": "-6. Starting at −12, move 6 places to the right."}
+{"prompt": "What is 5/8 of 64? Give the answer, then explain in one sentence.", "response": "40. Divide 64 by 8, then multiply by 5."}
+{"prompt": "A bag costs $50 before a 30% discount. What is its sale price in dollars? Reply with the number only.", "response": "35"}
+{"prompt": "Find the median of 15, 8, 3. Reply with the number only.", "response": "8"}
+{"prompt": "A rectangle is 3 meters by 2 meters. What is its area in square meters? Reply with the number only.", "response": "6"}
+{"prompt": "There are 2 rows with 7 chairs per row. How many chairs are there? Give the answer, then explain in one sentence.", "response": "14. Multiply 2 rows by 7 chairs per row."}
+{"prompt": "What is 25% of 56? Reply with the number only.", "response": "14"}
+{"prompt": "A speech starts 21 seconds into a video and lasts 8 seconds. At what second does it end? Reply with the number only.", "response": "29"}
+{"prompt": "A box of 7 identical markers costs $14. What is the price per marker in dollars? Reply with the number only.", "response": "2"}
+{"prompt": "Solve 6x + 7 = 37 for x. Give the answer, then explain in one sentence.", "response": "5. Subtract 7 from both sides, then divide by 6."}
+{"prompt": "What is −13 plus 7? Reply with the number only.", "response": "-6"}
+{"prompt": "What is 1/2 of 18? Give only the number.", "response": "9"}
+{"prompt": "A bag costs $55 before a 40% discount. What is its sale price in dollars? Give only the number.", "response": "33"}
+{"prompt": "Find the median of 18, 7, 9. Give only the number.", "response": "9"}
+{"prompt": "A rectangle is 3 meters by 4 meters. What is its area in square meters? Give the number and unit.", "response": "12 square meters"}
+{"prompt": "There are 3 rows with 3 chairs per row. How many chairs are there? Give only the number.", "response": "9"}
+{"prompt": "What is 50% of 60? Give only the number.", "response": "30"}
+{"prompt": "A speech starts 22 seconds into a video and lasts 9 seconds. At what second does it end? Give only the number.", "response": "31"}
+{"prompt": "A box of 8 identical markers costs $16. What is the price per marker in dollars? Give the answer, then explain in one sentence.", "response": "2. Divide $16 by 8 markers."}
+{"prompt": "Solve 7x + 8 = 43 for x. Give only the number.", "response": "5"}
+{"prompt": "What is −14 plus 8? Give only the number.", "response": "-6"}
+{"prompt": "What is 1/3 of 30? Just the number.", "response": "10"}
+{"prompt": "A bag costs $60 before a 50% discount. What is its sale price in dollars? Just the number.", "response": "30"}
+{"prompt": "Find the median of 14, 10, 7. Give the answer, then explain in one sentence.", "response": "10. Sort the three values and choose the middle one, 10."}
+{"prompt": "A rectangle is 3 meters by 5 meters. What is its area in square meters? Just the number.", "response": "15"}
+{"prompt": "There are 3 rows with 4 chairs per row. How many chairs are there? Just the number.", "response": "12"}
+{"prompt": "What is 75% of 64? Just the number.", "response": "48"}
+{"prompt": "A speech starts 23 seconds into a video and lasts 10 seconds. At what second does it end? Give the answer, then explain in one sentence.", "response": "33. Add the duration of 10 seconds to 23 seconds."}
+{"prompt": "A box of 9 identical markers costs $18. What is the price per marker in dollars? Just the number.", "response": "2"}
+{"prompt": "Solve 2x + 9 = 21 for x. Just the number.", "response": "6"}
+{"prompt": "What is −15 plus 9? Just the number.", "response": "-6"}
+{"prompt": "What is 2/4 of 44? Reply with the number only.", "response": "22"}
+{"prompt": "A bag costs $65 before a 10% discount. What is its sale price in dollars? Give the answer, then explain in one sentence.", "response": "58.5. Multiply 65 by 90%, the share still owed."}
+{"prompt": "Find the median of 7, 11, 19. Reply with the number only.", "response": "11"}
+{"prompt": "A rectangle is 3 meters by 8 meters. What is its area in square meters? Reply with the number only.", "response": "24"}
+{"prompt": "There are 3 rows with 5 chairs per row. How many chairs are there? Reply with the number only.", "response": "15"}
+{"prompt": "What is 5% of 68? Give the answer, then explain in one sentence.", "response": "3.4. Multiply 68 by 5 and divide by 100."}
+{"prompt": "A speech starts 24 seconds into a video and lasts 11 seconds. At what second does it end? Reply with the number only.", "response": "35"}
+{"prompt": "A box of 10 identical markers costs $20. What is the price per marker in dollars? Reply with the number only.", "response": "2"}
+{"prompt": "Solve 3x + 3 = 21 for x. Reply with the number only.", "response": "6"}
+{"prompt": "What is −16 plus 10? Give the answer, then explain in one sentence.", "response": "-6. Starting at −16, move 10 places to the right."}
+{"prompt": "What is 1/5 of 60? Give the answer, then explain in one sentence.", "response": "12. Divide 60 by 5, then multiply by 1."}
+{"prompt": "A bag costs $70 before a 15% discount. What is its sale price in dollars? Give only the number.", "response": "59.5"}
+{"prompt": "Find the median of 12, 22, 8. Give only the number.", "response": "12"}
+{"prompt": "A rectangle is 4 meters by 2 meters. What is its area in square meters? Give only the number.", "response": "8"}
+{"prompt": "There are 3 rows with 6 chairs per row. How many chairs are there? Give the answer, then explain in one sentence.", "response": "18. Multiply 3 rows by 6 chairs per row."}
+{"prompt": "What is 10% of 72? Give only the number.", "response": "7.2"}
+{"prompt": "A speech starts 25 seconds into a video and lasts 12 seconds. At what second does it end? Give only the number.", "response": "37"}
+{"prompt": "A box of 3 identical markers costs $9. What is the price per marker in dollars? Give only the number.", "response": "3"}
+{"prompt": "Solve 4x + 4 = 32 for x. Give the answer, then explain in one sentence.", "response": "7. Subtract 4 from both sides, then divide by 4."}
+{"prompt": "What is −17 plus 11? Give only the number.", "response": "-6"}
+{"prompt": "What is 3/8 of 104? Just the number.", "response": "39"}
+{"prompt": "A bag costs $75 before a 20% discount. What is its sale price in dollars? Just the number.", "response": "60"}
+{"prompt": "Find the median of 24, 11, 13. Just the number.", "response": "13"}
+{"prompt": "A rectangle is 4 meters by 4 meters. What is its area in square meters? Give the number and unit.", "response": "16 square meters"}
+{"prompt": "There are 3 rows with 7 chairs per row. How many chairs are there? Just the number.", "response": "21"}
+{"prompt": "What is 15% of 76? Just the number.", "response": "11.4"}
+{"prompt": "A speech starts 26 seconds into a video and lasts 13 seconds. At what second does it end? Just the number.", "response": "39"}
+{"prompt": "A box of 4 identical markers costs $12. What is the price per marker in dollars? Give the answer, then explain in one sentence.", "response": "3. Divide $12 by 4 markers."}
+{"prompt": "Solve 5x + 5 = 40 for x. Just the number.", "response": "7"}
+{"prompt": "What is −18 plus 12? Just the number.", "response": "-6"}
+{"prompt": "What is 1/2 of 28? Reply with the number only.", "response": "14"}
+{"prompt": "A bag costs $80 before a 25% discount. What is its sale price in dollars? Reply with the number only.", "response": "60"}
+{"prompt": "Find the median of 17, 14, 8. Give the answer, then explain in one sentence.", "response": "14. Sort the three values and choose the middle one, 14."}
+{"prompt": "A rectangle is 4 meters by 5 meters. What is its area in square meters? Reply with the number only.", "response": "20"}
+{"prompt": "There are 4 rows with 3 chairs per row. How many chairs are there? Reply with the number only.", "response": "12"}
+{"prompt": "What is 20% of 80? Reply with the number only.", "response": "16"}
+{"prompt": "A speech starts 27 seconds into a video and lasts 14 seconds. At what second does it end? Give the answer, then explain in one sentence.", "response": "41. Add the duration of 14 seconds to 27 seconds."}
+{"prompt": "A box of 5 identical markers costs $15. What is the price per marker in dollars? Reply with the number only.", "response": "3"}
+{"prompt": "Solve 6x + 6 = 54 for x. Reply with the number only.", "response": "8"}
+{"prompt": "What is −19 plus 13? Reply with the number only.", "response": "-6"}
+{"prompt": "What is 2/3 of 45? Give only the number.", "response": "30"}
+{"prompt": "A bag costs $85 before a 30% discount. What is its sale price in dollars? Give the answer, then explain in one sentence.", "response": "59.5. Multiply 85 by 70%, the share still owed."}
+{"prompt": "Find the median of 9, 15, 24. Give only the number.", "response": "15"}
+{"prompt": "A rectangle is 4 meters by 8 meters. What is its area in square meters? Give only the number.", "response": "32"}
+{"prompt": "There are 4 rows with 4 chairs per row. How many chairs are there? Give only the number.", "response": "16"}
+{"prompt": "What is 25% of 84? Give the answer, then explain in one sentence.", "response": "21. Multiply 84 by 25 and divide by 100."}
+{"prompt": "A speech starts 28 seconds into a video and lasts 4 seconds. At what second does it end? Give only the number.", "response": "32"}
+{"prompt": "A box of 6 identical markers costs $18. What is the price per marker in dollars? Give only the number.", "response": "3"}
+{"prompt": "Solve 7x + 7 = 63 for x. Give only the number.", "response": "8"}
+{"prompt": "What is −20 plus 14? Give the answer, then explain in one sentence.", "response": "-6. Starting at −20, move 14 places to the right."}
+{"prompt": "What is a quarter of 64? Give the answer, then explain in one sentence.", "response": "16. Divide 64 by 4, then multiply by 1."}
+{"prompt": "A bag costs $90 before a 40% discount. What is its sale price in dollars? Just the number.", "response": "54"}
+{"prompt": "Find the median of 16, 29, 14. Just the number.", "response": "16"}
+{"prompt": "A rectangle is 5 meters by 2 meters. What is its area in square meters? Just the number.", "response": "10"}
+{"prompt": "There are 4 rows with 5 chairs per row. How many chairs are there? Give the answer, then explain in one sentence.", "response": "20. Multiply 4 rows by 5 chairs per row."}
+{"prompt": "What is 50% of 88? Just the number.", "response": "44"}
+{"prompt": "A speech starts 29 seconds into a video and lasts 5 seconds. At what second does it end? Just the number.", "response": "34"}
+{"prompt": "A box of 7 identical markers costs $21. What is the price per marker in dollars? Just the number.", "response": "3"}
+{"prompt": "Solve 2x + 8 = 26 for x. Give the answer, then explain in one sentence.", "response": "9. Subtract 8 from both sides, then divide by 2."}
+{"prompt": "What is −21 plus 15? Just the number.", "response": "-6"}
+{"prompt": "What is 2/5 of 85? Reply with the number only.", "response": "34"}
+{"prompt": "A bag costs $95 before a 50% discount. What is its sale price in dollars? Reply with the number only.", "response": "47.5"}
+{"prompt": "Find the median of 20, 17, 13. Reply with the number only.", "response": "17"}
+{"prompt": "A rectangle is 5 meters by 4 meters. What is its area in square meters? Give the number and unit.", "response": "20 square meters"}
+{"prompt": "There are 4 rows with 6 chairs per row. How many chairs are there? Reply with the number only.", "response": "24"}
+{"prompt": "What is 75% of 92? Reply with the number only.", "response": "69"}
+{"prompt": "A speech starts 30 seconds into a video and lasts 6 seconds. At what second does it end? Reply with the number only.", "response": "36"}
+{"prompt": "A box of 8 identical markers costs $24. What is the price per marker in dollars? Give the answer, then explain in one sentence.", "response": "3. Divide $24 by 8 markers."}
+{"prompt": "Solve 3x + 9 = 36 for x. Reply with the number only.", "response": "9"}
+{"prompt": "What is −22 plus 3? Reply with the number only.", "response": "-19"}
+{"prompt": "What is 1/8 of 144? Give only the number.", "response": "18"}
+{"prompt": "A bag costs $100 before a 10% discount. What is its sale price in dollars? Give only the number.", "response": "90"}
+{"prompt": "Find the median of 18, 12, 19. Give the answer, then explain in one sentence.", "response": "18. Sort the three values and choose the middle one, 18."}
+{"prompt": "A rectangle is 5 meters by 5 meters. What is its area in square meters? Give only the number.", "response": "25"}
+{"prompt": "There are 4 rows with 7 chairs per row. How many chairs are there? Give only the number.", "response": "28"}
+{"prompt": "What is 5% of 96? Give only the number.", "response": "4.8"}
+{"prompt": "A speech starts 31 seconds into a video and lasts 7 seconds. At what second does it end? Give the answer, then explain in one sentence.", "response": "38. Add the duration of 7 seconds to 31 seconds."}
+{"prompt": "A box of 9 identical markers costs $27. What is the price per marker in dollars? Give only the number.", "response": "3"}
+{"prompt": "Solve 4x + 3 = 43 for x. Give only the number.", "response": "10"}
+{"prompt": "What is −23 plus 4? Give only the number.", "response": "-19"}
+{"prompt": "What is 1/2 of 38? Just the number.", "response": "19"}
+{"prompt": "A bag costs $105 before a 15% discount. What is its sale price in dollars? Give the answer, then explain in one sentence.", "response": "89.25. Multiply 105 by 85%, the share still owed."}
+{"prompt": "Find the median of 13, 19, 28. Just the number.", "response": "19"}
+{"prompt": "A rectangle is 5 meters by 8 meters. What is its area in square meters? Just the number.", "response": "40"}
+{"prompt": "There are 5 rows with 3 chairs per row. How many chairs are there? Just the number.", "response": "15"}
+{"prompt": "What is 10% of 100? Give the answer, then explain in one sentence.", "response": "10. Multiply 100 by 10 and divide by 100."}
+{"prompt": "A speech starts 32 seconds into a video and lasts 8 seconds. At what second does it end? Just the number.", "response": "40"}
+{"prompt": "A box of 10 identical markers costs $30. What is the price per marker in dollars? Just the number.", "response": "3"}
+{"prompt": "Solve 5x + 4 = 54 for x. Just the number.", "response": "10"}
+{"prompt": "What is −24 plus 5? Give the answer, then explain in one sentence.", "response": "-19. Starting at −24, move 5 places to the right."}
+{"prompt": "What is 1/3 of 60? Give the answer, then explain in one sentence.", "response": "20. Divide 60 by 3, then multiply by 1."}
+{"prompt": "A bag costs $110 before a 20% discount. What is its sale price in dollars? Reply with the number only.", "response": "88"}
+{"prompt": "Find the median of 24, 18, 20. Reply with the number only.", "response": "20"}
+{"prompt": "A rectangle is 6 meters by 2 meters. What is its area in square meters? Reply with the number only.", "response": "12"}
+{"prompt": "There are 5 rows with 4 chairs per row. How many chairs are there? Give the answer, then explain in one sentence.", "response": "20. Multiply 5 rows by 4 chairs per row."}
+{"prompt": "What is 15% of 104? Reply with the number only.", "response": "15.6"}
+{"prompt": "A speech starts 33 seconds into a video and lasts 9 seconds. At what second does it end? Reply with the number only.", "response": "42"}
+{"prompt": "A box of 3 identical markers costs $12. What is the price per marker in dollars? Reply with the number only.", "response": "4"}
+{"prompt": "Solve 6x + 5 = 71 for x. Give the answer, then explain in one sentence.", "response": "11. Subtract 5 from both sides, then divide by 6."}
+{"prompt": "What is −25 plus 6? Reply with the number only.", "response": "-19"}
+{"prompt": "What is 3/4 of 84? Give only the number.", "response": "63"}
+{"prompt": "A bag costs $115 before a 25% discount. What is its sale price in dollars? Give only the number.", "response": "86.25"}
+{"prompt": "Find the median of 19, 21, 30. Give only the number.", "response": "21"}
+{"prompt": "A rectangle is 6 meters by 4 meters. What is its area in square meters? Give the number and unit.", "response": "24 square meters"}
+{"prompt": "There are 5 rows with 5 chairs per row. How many chairs are there? Give only the number.", "response": "25"}
+{"prompt": "What is 20% of 108? Give only the number.", "response": "21.6"}
+{"prompt": "A speech starts 34 seconds into a video and lasts 10 seconds. At what second does it end? Give only the number.", "response": "44"}
+{"prompt": "A box of 4 identical markers costs $16. What is the price per marker in dollars? Give the answer, then explain in one sentence.", "response": "4. Divide $16 by 4 markers."}
+{"prompt": "Solve 7x + 6 = 83 for x. Give only the number.", "response": "11"}
+{"prompt": "What is −26 plus 7? Give only the number.", "response": "-19"}
+{"prompt": "What is 3/5 of 110? Just the number.", "response": "66"}
+{"prompt": "A bag costs $120 before a 30% discount. What is its sale price in dollars? Just the number.", "response": "84"}
+{"prompt": "Find the median of 18, 27, 22. Give the answer, then explain in one sentence.", "response": "22. Sort the three values and choose the middle one, 22."}
+{"prompt": "A rectangle is 6 meters by 5 meters. What is its area in square meters? Just the number.", "response": "30"}
+{"prompt": "There are 5 rows with 6 chairs per row. How many chairs are there? Just the number.", "response": "30"}
+{"prompt": "What is 25% of 112? Just the number.", "response": "28"}
+{"prompt": "A speech starts 35 seconds into a video and lasts 11 seconds. At what second does it end? Give the answer, then explain in one sentence.", "response": "46. Add the duration of 11 seconds to 35 seconds."}
+{"prompt": "A box of 5 identical markers costs $20. What is the price per marker in dollars? Just the number.", "response": "4"}
+{"prompt": "Solve 2x + 7 = 31 for x. Just the number.", "response": "12"}
+{"prompt": "What is −27 plus 8? Just the number.", "response": "-19"}
+{"prompt": "What is 6/8 of 184? Reply with the number only.", "response": "138"}
+{"prompt": "A bag costs $125 before a 40% discount. What is its sale price in dollars? Give the answer, then explain in one sentence.", "response": "75. Multiply 125 by 60%, the share still owed."}
+{"prompt": "Find the median of 28, 22, 23. Reply with the number only.", "response": "23"}
+{"prompt": "A rectangle is 6 meters by 8 meters. What is its area in square meters? Reply with the number only.", "response": "48"}
+{"prompt": "There are 5 rows with 7 chairs per row. How many chairs are there? Reply with the number only.", "response": "35"}
+{"prompt": "What is 50% of 116? Give the answer, then explain in one sentence.", "response": "58. Multiply 116 by 50 and divide by 100."}
+{"prompt": "A speech starts 36 seconds into a video and lasts 12 seconds. At what second does it end? Reply with the number only.", "response": "48"}
+{"prompt": "A box of 6 identical markers costs $24. What is the price per marker in dollars? Reply with the number only.", "response": "4"}
+{"prompt": "Solve 3x + 8 = 44 for x. Reply with the number only.", "response": "12"}
+{"prompt": "What is −28 plus 9? Give the answer, then explain in one sentence.", "response": "-19. Starting at −28, move 9 places to the right."}
+{"prompt": "What is 1/2 of 48? Give the answer, then explain in one sentence.", "response": "24. Divide 48 by 2, then multiply by 1."}
+{"prompt": "A bag costs $130 before a 50% discount. What is its sale price in dollars? Give only the number.", "response": "65"}
+{"prompt": "Find the median of 25, 24, 21. Give only the number.", "response": "24"}
+{"prompt": "A rectangle is 7 meters by 2 meters. What is its area in square meters? Give only the number.", "response": "14"}
+{"prompt": "There are 6 rows with 3 chairs per row. How many chairs are there? Give the answer, then explain in one sentence.", "response": "18. Multiply 6 rows by 3 chairs per row."}
+{"prompt": "What is 75% of 120? Give only the number.", "response": "90"}
+{"prompt": "A speech starts 37 seconds into a video and lasts 13 seconds. At what second does it end? Give only the number.", "response": "50"}
+{"prompt": "A box of 7 identical markers costs $28. What is the price per marker in dollars? Give only the number.", "response": "4"}
+{"prompt": "Solve 4x + 9 = 61 for x. Give the answer, then explain in one sentence.", "response": "13. Subtract 9 from both sides, then divide by 4."}
+{"prompt": "What is −29 plus 10? Give only the number.", "response": "-19"}
+{"prompt": "What is 2/3 of 75? Just the number.", "response": "50"}
+{"prompt": "A bag costs $135 before a 10% discount. What is its sale price in dollars? Just the number.", "response": "121.5"}
+{"prompt": "Find the median of 25, 20, 33. Just the number.", "response": "25"}
+{"prompt": "A rectangle is 7 meters by 4 meters. What is its area in square meters? Give the number and unit.", "response": "28 square meters"}
+{"prompt": "There are 6 rows with 4 chairs per row. How many chairs are there? Just the number.", "response": "24"}
+{"prompt": "What is 5% of 124? Just the number.", "response": "6.2"}
+{"prompt": "A speech starts 38 seconds into a video and lasts 14 seconds. At what second does it end? Just the number.", "response": "52"}
+{"prompt": "A box of 8 identical markers costs $32. What is the price per marker in dollars? Give the answer, then explain in one sentence.", "response": "4. Divide $32 by 8 markers."}
+{"prompt": "Solve 5x + 3 = 68 for x. Just the number.", "response": "13"}
+{"prompt": "What is −30 plus 11? Just the number.", "response": "-19"}
+{"prompt": "What is 2/4 of 104? Reply with the number only.", "response": "52"}
+{"prompt": "A bag costs $140 before a 15% discount. What is its sale price in dollars? Reply with the number only.", "response": "119"}
+{"prompt": "Find the median of 27, 26, 20. Give the answer, then explain in one sentence.", "response": "26. Sort the three values and choose the middle one, 26."}
+{"prompt": "A rectangle is 7 meters by 5 meters. What is its area in square meters? Reply with the number only.", "response": "35"}
+{"prompt": "There are 6 rows with 5 chairs per row. How many chairs are there? Reply with the number only.", "response": "30"}
+{"prompt": "What is 10% of 128? Reply with the number only.", "response": "12.8"}
+{"prompt": "A speech starts 39 seconds into a video and lasts 4 seconds. At what second does it end? Give the answer, then explain in one sentence.", "response": "43. Add the duration of 4 seconds to 39 seconds."}
+{"prompt": "A box of 9 identical markers costs $36. What is the price per marker in dollars? Reply with the number only.", "response": "4"}
+{"prompt": "Solve 6x + 4 = 88 for x. Reply with the number only.", "response": "14"}
+{"prompt": "What is −31 plus 12? Reply with the number only.", "response": "-19"}
+{"prompt": "What is 4/5 of 135? Give only the number.", "response": "108"}
+{"prompt": "A bag costs $145 before a 20% discount. What is its sale price in dollars? Give the answer, then explain in one sentence.", "response": "116. Multiply 145 by 80%, the share still owed."}
+{"prompt": "Find the median of 31, 23, 27. Give only the number.", "response": "27"}
+{"prompt": "A rectangle is 7 meters by 8 meters. What is its area in square meters? Give only the number.", "response": "56"}
+{"prompt": "There are 6 rows with 6 chairs per row. How many chairs are there? Give only the number.", "response": "36"}
+{"prompt": "What is 15% of 132? Give the answer, then explain in one sentence.", "response": "19.8. Multiply 132 by 15 and divide by 100."}
+{"prompt": "A speech starts 40 seconds into a video and lasts 5 seconds. At what second does it end? Give only the number.", "response": "45"}
+{"prompt": "A box of 10 identical markers costs $40. What is the price per marker in dollars? Give only the number.", "response": "4"}
+{"prompt": "Solve 7x + 5 = 103 for x. Give only the number.", "response": "14"}
+{"prompt": "What is −32 plus 13? Give the answer, then explain in one sentence.", "response": "-19. Starting at −32, move 13 places to the right."}
+{"prompt": "What is 4/8 of 224? Give the answer, then explain in one sentence.", "response": "112. Divide 224 by 8, then multiply by 4."}
+{"prompt": "A bag costs $150 before a 25% discount. What is its sale price in dollars? Just the number.", "response": "112.5"}
+{"prompt": "Find the median of 41, 26, 28. Just the number.", "response": "28"}
+{"prompt": "A rectangle is 8 meters by 2 meters. What is its area in square meters? Just the number.", "response": "16"}
+{"prompt": "There are 6 rows with 7 chairs per row. How many chairs are there? Give the answer, then explain in one sentence.", "response": "42. Multiply 6 rows by 7 chairs per row."}
+{"prompt": "What is 20% of 136? Just the number.", "response": "27.2"}
+{"prompt": "A speech starts 41 seconds into a video and lasts 6 seconds. At what second does it end? Just the number.", "response": "47"}
+{"prompt": "A box of 3 identical markers costs $15. What is the price per marker in dollars? Just the number.", "response": "5"}
+{"prompt": "Solve 2x + 6 = 36 for x. Give the answer, then explain in one sentence.", "response": "15. Subtract 6 from both sides, then divide by 2."}
+{"prompt": "What is −33 plus 14? Just the number.", "response": "-19"}
+{"prompt": "What is 1/2 of 58? Reply with the number only.", "response": "29"}
+{"prompt": "A bag costs $155 before a 30% discount. What is its sale price in dollars? Reply with the number only.", "response": "108.5"}
+{"prompt": "Find the median of 29, 31, 26. Reply with the number only.", "response": "29"}
+{"prompt": "A rectangle is 8 meters by 4 meters. What is its area in square meters? Give the number and unit.", "response": "32 square meters"}
+{"prompt": "There are 7 rows with 3 chairs per row. How many chairs are there? Reply with the number only.", "response": "21"}
+{"prompt": "What is 25% of 140? Reply with the number only.", "response": "35"}
+{"prompt": "A speech starts 42 seconds into a video and lasts 7 seconds. At what second does it end? Reply with the number only.", "response": "49"}
+{"prompt": "A box of 4 identical markers costs $20. What is the price per marker in dollars? Give the answer, then explain in one sentence.", "response": "5. Divide $20 by 4 markers."}
+{"prompt": "Solve 3x + 7 = 52 for x. Reply with the number only.", "response": "15"}
+{"prompt": "What is −34 plus 15? Reply with the number only.", "response": "-19"}
+{"prompt": "What is 1/3 of 90? Give only the number.", "response": "30"}
+{"prompt": "A bag costs $160 before a 40% discount. What is its sale price in dollars? Give only the number.", "response": "96"}
+{"prompt": "Find the median of 24, 37, 30. Give the answer, then explain in one sentence.", "response": "30. Sort the three values and choose the middle one, 30."}
+{"prompt": "A rectangle is 8 meters by 5 meters. What is its area in square meters? Give only the number.", "response": "40"}
+{"prompt": "There are 7 rows with 4 chairs per row. How many chairs are there? Give only the number.", "response": "28"}
+{"prompt": "What is 50% of 144? Give only the number.", "response": "72"}
+{"prompt": "A speech starts 43 seconds into a video and lasts 8 seconds. At what second does it end? Give the answer, then explain in one sentence.", "response": "51. Add the duration of 8 seconds to 43 seconds."}
+{"prompt": "A box of 5 identical markers costs $25. What is the price per marker in dollars? Give only the number.", "response": "5"}
+{"prompt": "Solve 4x + 8 = 72 for x. Give only the number.", "response": "16"}
+{"prompt": "What is −35 plus 3? Give only the number.", "response": "-32"}
+{"prompt": "What is a quarter of 124? Just the number.", "response": "31"}
+{"prompt": "A bag costs $165 before a 50% discount. What is its sale price in dollars? Give the answer, then explain in one sentence.", "response": "82.5. Multiply 165 by 50%, the share still owed."}
+{"prompt": "Find the median of 31, 30, 39. Just the number.", "response": "31"}
+{"prompt": "A rectangle is 8 meters by 8 meters. What is its area in square meters? Just the number.", "response": "64"}
+{"prompt": "There are 7 rows with 5 chairs per row. How many chairs are there? Just the number.", "response": "35"}
+{"prompt": "What is 75% of 148? Give the answer, then explain in one sentence.", "response": "111. Multiply 148 by 75 and divide by 100."}
+{"prompt": "A speech starts 44 seconds into a video and lasts 9 seconds. At what second does it end? Just the number.", "response": "53"}
+{"prompt": "A box of 6 identical markers costs $30. What is the price per marker in dollars? Just the number.", "response": "5"}
+{"prompt": "Solve 5x + 9 = 89 for x. Just the number.", "response": "16"}
+{"prompt": "What is −36 plus 4? Give the answer, then explain in one sentence.", "response": "-32. Starting at −36, move 4 places to the right."}
+{"prompt": "What is 1/5 of 160? Give the answer, then explain in one sentence.", "response": "32. Divide 160 by 5, then multiply by 1."}
+{"prompt": "A bag costs $170 before a 10% discount. What is its sale price in dollars? Reply with the number only.", "response": "153"}
+{"prompt": "Find the median of 29, 33, 32. Reply with the number only.", "response": "32"}
+{"prompt": "A rectangle is 9 meters by 2 meters. What is its area in square meters? Reply with the number only.", "response": "18"}
+{"prompt": "There are 7 rows with 6 chairs per row. How many chairs are there? Give the answer, then explain in one sentence.", "response": "42. Multiply 7 rows by 6 chairs per row."}
+{"prompt": "What is 5% of 152? Reply with the number only.", "response": "7.6"}
+{"prompt": "A speech starts 45 seconds into a video and lasts 10 seconds. At what second does it end? Reply with the number only.", "response": "55"}
+{"prompt": "A box of 7 identical markers costs $35. What is the price per marker in dollars? Reply with the number only.", "response": "5"}
+{"prompt": "Solve 6x + 3 = 105 for x. Give the answer, then explain in one sentence.", "response": "17. Subtract 3 from both sides, then divide by 6."}
+{"prompt": "What is −37 plus 5? Reply with the number only.", "response": "-32"}
+{"prompt": "What is 2/8 of 264? Give only the number.", "response": "66"}
+{"prompt": "A bag costs $175 before a 15% discount. What is its sale price in dollars? Give only the number.", "response": "148.75"}
+{"prompt": "Find the median of 33, 29, 47. Give only the number.", "response": "33"}
+{"prompt": "A rectangle is 9 meters by 4 meters. What is its area in square meters? Give the number and unit.", "response": "36 square meters"}
+{"prompt": "There are 7 rows with 7 chairs per row. How many chairs are there? Give only the number.", "response": "49"}
+{"prompt": "What is 10% of 156? Give only the number.", "response": "15.6"}
+{"prompt": "A speech starts 46 seconds into a video and lasts 11 seconds. At what second does it end? Give only the number.", "response": "57"}
+{"prompt": "A box of 8 identical markers costs $40. What is the price per marker in dollars? Give the answer, then explain in one sentence.", "response": "5. Divide $40 by 8 markers."}
+{"prompt": "Solve 7x + 4 = 123 for x. Give only the number.", "response": "17"}
+{"prompt": "What is −38 plus 6? Give only the number.", "response": "-32"}
+{"prompt": "What is 1/2 of 68? Just the number.", "response": "34"}
+{"prompt": "A bag costs $180 before a 20% discount. What is its sale price in dollars? Just the number.", "response": "144"}
+{"prompt": "Find the median of 33, 48, 34. Give the answer, then explain in one sentence.", "response": "34. Sort the three values and choose the middle one, 34."}
+{"prompt": "A rectangle is 9 meters by 5 meters. What is its area in square meters? Just the number.", "response": "45"}
+{"prompt": "There are 8 rows with 3 chairs per row. How many chairs are there? Just the number.", "response": "24"}
+{"prompt": "What is 15% of 160? Just the number.", "response": "24"}
+{"prompt": "A speech starts 47 seconds into a video and lasts 12 seconds. At what second does it end? Give the answer, then explain in one sentence.", "response": "59. Add the duration of 12 seconds to 47 seconds."}
+{"prompt": "A box of 9 identical markers costs $45. What is the price per marker in dollars? Just the number.", "response": "5"}
+{"prompt": "Solve 2x + 5 = 41 for x. Just the number.", "response": "18"}
+{"prompt": "What is −39 plus 7? Just the number.", "response": "-32"}
+{"prompt": "What is 2/3 of 105? Reply with the number only.", "response": "70"}
+{"prompt": "A bag costs $185 before a 25% discount. What is its sale price in dollars? Give the answer, then explain in one sentence.", "response": "138.75. Multiply 185 by 75%, the share still owed."}
+{"prompt": "Find the median of 35, 43, 33. Reply with the number only.", "response": "35"}
+{"prompt": "A rectangle is 9 meters by 8 meters. What is its area in square meters? Reply with the number only.", "response": "72"}
+{"prompt": "There are 8 rows with 4 chairs per row. How many chairs are there? Reply with the number only.", "response": "32"}
+{"prompt": "What is 20% of 164? Give the answer, then explain in one sentence.", "response": "32.8. Multiply 164 by 20 and divide by 100."}
+{"prompt": "A speech starts 48 seconds into a video and lasts 13 seconds. At what second does it end? Reply with the number only.", "response": "61"}
+{"prompt": "A box of 10 identical markers costs $50. What is the price per marker in dollars? Reply with the number only.", "response": "5"}
+{"prompt": "Solve 3x + 6 = 60 for x. Reply with the number only.", "response": "18"}
+{"prompt": "What is −40 plus 8? Give the answer, then explain in one sentence.", "response": "-32. Starting at −40, move 8 places to the right."}
+{"prompt": "What is 3/4 of 144? Give the answer, then explain in one sentence.", "response": "108. Divide 144 by 4, then multiply by 3."}
+{"prompt": "A bag costs $190 before a 30% discount. What is its sale price in dollars? Give only the number.", "response": "133"}
+{"prompt": "Find the median of 50, 34, 36. Give only the number.", "response": "36"}
+{"prompt": "A rectangle is 10 meters by 2 meters. What is its area in square meters? Give only the number.", "response": "20"}
+{"prompt": "There are 8 rows with 5 chairs per row. How many chairs are there? Give the answer, then explain in one sentence.", "response": "40. Multiply 8 rows by 5 chairs per row."}
+{"prompt": "What is 25% of 168? Give only the number.", "response": "42"}
+{"prompt": "A speech starts 49 seconds into a video and lasts 14 seconds. At what second does it end? Give only the number.", "response": "63"}
+{"prompt": "A box of 3 identical markers costs $18. What is the price per marker in dollars? Give only the number.", "response": "6"}
+{"prompt": "Solve 4x + 7 = 83 for x. Give the answer, then explain in one sentence.", "response": "19. Subtract 7 from both sides, then divide by 4."}
+{"prompt": "What is −41 plus 9? Give only the number.", "response": "-32"}
+{"prompt": "What is 2/5 of 185? Just the number.", "response": "74"}
+{"prompt": "A bag costs $195 before a 40% discount. What is its sale price in dollars? Just the number.", "response": "117"}
+{"prompt": "Find the median of 51, 37, 33. Just the number.", "response": "37"}
+{"prompt": "A rectangle is 10 meters by 4 meters. What is its area in square meters? Give the number and unit.", "response": "40 square meters"}
+{"prompt": "There are 8 rows with 6 chairs per row. How many chairs are there? Just the number.", "response": "48"}
+{"prompt": "What is 50% of 172? Just the number.", "response": "86"}
+{"prompt": "A speech starts 50 seconds into a video and lasts 4 seconds. At what second does it end? Just the number.", "response": "54"}
+{"prompt": "A box of 4 identical markers costs $24. What is the price per marker in dollars? Give the answer, then explain in one sentence.", "response": "6. Divide $24 by 4 markers."}
+{"prompt": "Solve 5x + 8 = 103 for x. Just the number.", "response": "19"}
+{"prompt": "What is −42 plus 10? Just the number.", "response": "-32"}
+{"prompt": "What is 7/8 of 304? Reply with the number only.", "response": "266"}
+{"prompt": "A bag costs $200 before a 50% discount. What is its sale price in dollars? Reply with the number only.", "response": "100"}
+{"prompt": "Find the median of 43, 38, 34. Give the answer, then explain in one sentence.", "response": "38. Sort the three values and choose the middle one, 38."}
+{"prompt": "A rectangle is 10 meters by 5 meters. What is its area in square meters? Reply with the number only.", "response": "50"}
+{"prompt": "There are 8 rows with 7 chairs per row. How many chairs are there? Reply with the number only.", "response": "56"}
+{"prompt": "What is 75% of 176? Reply with the number only.", "response": "132"}
+{"prompt": "A speech starts 51 seconds into a video and lasts 5 seconds. At what second does it end? Give the answer, then explain in one sentence.", "response": "56. Add the duration of 5 seconds to 51 seconds."}
+{"prompt": "A box of 5 identical markers costs $30. What is the price per marker in dollars? Reply with the number only.", "response": "6"}
+{"prompt": "Solve 6x + 9 = 129 for x. Reply with the number only.", "response": "20"}
+{"prompt": "What is −43 plus 11? Reply with the number only.", "response": "-32"}
+{"prompt": "What is 1/2 of 78? Give only the number.", "response": "39"}
+{"prompt": "A bag costs $205 before a 10% discount. What is its sale price in dollars? Give the answer, then explain in one sentence.", "response": "184.5. Multiply 205 by 90%, the share still owed."}
+{"prompt": "Find the median of 39, 33, 43. Give only the number.", "response": "39"}
+{"prompt": "A rectangle is 10 meters by 8 meters. What is its area in square meters? Give only the number.", "response": "80"}
+{"prompt": "There are 9 rows with 3 chairs per row. How many chairs are there? Give only the number.", "response": "27"}
+{"prompt": "What is 5% of 180? Give the answer, then explain in one sentence.", "response": "9. Multiply 180 by 5 and divide by 100."}
+{"prompt": "A speech starts 52 seconds into a video and lasts 6 seconds. At what second does it end? Give only the number.", "response": "58"}
+{"prompt": "A box of 6 identical markers costs $36. What is the price per marker in dollars? Give only the number.", "response": "6"}
+{"prompt": "Solve 7x + 3 = 143 for x. Give only the number.", "response": "20"}
+{"prompt": "What is −44 plus 12? Give the answer, then explain in one sentence.", "response": "-32. Starting at −44, move 12 places to the right."}
+{"prompt": "What is 1/3 of 120? Give the answer, then explain in one sentence.", "response": "40. Divide 120 by 3, then multiply by 1."}
+{"prompt": "A bag costs $210 before a 15% discount. What is its sale price in dollars? Just the number.", "response": "178.5"}
+{"prompt": "Find the median of 38, 40, 41. Just the number.", "response": "40"}
+{"prompt": "A rectangle is 11 meters by 2 meters. What is its area in square meters? Just the number.", "response": "22"}
+{"prompt": "There are 9 rows with 4 chairs per row. How many chairs are there? Give the answer, then explain in one sentence.", "response": "36. Multiply 9 rows by 4 chairs per row."}
+{"prompt": "What is 10% of 184? Just the number.", "response": "18.4"}
+{"prompt": "A speech starts 53 seconds into a video and lasts 7 seconds. At what second does it end? Just the number.", "response": "60"}
+{"prompt": "A box of 7 identical markers costs $42. What is the price per marker in dollars? Just the number.", "response": "6"}
+{"prompt": "Solve 2x + 4 = 46 for x. Give the answer, then explain in one sentence.", "response": "21. Subtract 4 from both sides, then divide by 2."}
+{"prompt": "What is −45 plus 13? Just the number.", "response": "-32"}
+{"prompt": "What is 2/4 of 164? Reply with the number only.", "response": "82"}
+{"prompt": "A bag costs $215 before a 20% discount. What is its sale price in dollars? Reply with the number only.", "response": "172"}
+{"prompt": "Find the median of 53, 40, 41. Reply with the number only.", "response": "41"}
+{"prompt": "A rectangle is 11 meters by 4 meters. What is its area in square meters? Give the number and unit.", "response": "44 square meters"}
+{"prompt": "There are 9 rows with 5 chairs per row. How many chairs are there? Reply with the number only.", "response": "45"}
+{"prompt": "What is 15% of 188? Reply with the number only.", "response": "28.2"}
+{"prompt": "A speech starts 54 seconds into a video and lasts 8 seconds. At what second does it end? Reply with the number only.", "response": "62"}
+{"prompt": "A box of 8 identical markers costs $48. What is the price per marker in dollars? Give the answer, then explain in one sentence.", "response": "6. Divide $48 by 8 markers."}
+{"prompt": "Solve 3x + 5 = 68 for x. Reply with the number only.", "response": "21"}
+{"prompt": "What is −46 plus 14? Reply with the number only.", "response": "-32"}
+{"prompt": "What is 3/5 of 210? Give only the number.", "response": "126"}
+{"prompt": "A bag costs $220 before a 25% discount. What is its sale price in dollars? Give only the number.", "response": "165"}
+{"prompt": "Find the median of 37, 45, 42. Give the answer, then explain in one sentence.", "response": "42. Sort the three values and choose the middle one, 42."}
+{"prompt": "A rectangle is 11 meters by 5 meters. What is its area in square meters? Give only the number.", "response": "55"}
+{"prompt": "There are 9 rows with 6 chairs per row. How many chairs are there? Give only the number.", "response": "54"}
+{"prompt": "What is 20% of 192? Give only the number.", "response": "38.4"}
+{"prompt": "A speech starts 55 seconds into a video and lasts 9 seconds. At what second does it end? Give the answer, then explain in one sentence.", "response": "64. Add the duration of 9 seconds to 55 seconds."}
+{"prompt": "A box of 9 identical markers costs $54. What is the price per marker in dollars? Give only the number.", "response": "6"}
+{"prompt": "Solve 4x + 6 = 94 for x. Give only the number.", "response": "22"}
+{"prompt": "What is −47 plus 15? Give only the number.", "response": "-32"}
+{"prompt": "What is 5/8 of 344? Just the number.", "response": "215"}
+{"prompt": "A bag costs $225 before a 30% discount. What is its sale price in dollars? Give the answer, then explain in one sentence.", "response": "157.5. Multiply 225 by 70%, the share still owed."}
+{"prompt": "Find the median of 43, 54, 41. Just the number.", "response": "43"}
+{"prompt": "A rectangle is 11 meters by 8 meters. What is its area in square meters? Just the number.", "response": "88"}
+{"prompt": "There are 9 rows with 7 chairs per row. How many chairs are there? Just the number.", "response": "63"}
+{"prompt": "What is 25% of 196? Give the answer, then explain in one sentence.", "response": "49. Multiply 196 by 25 and divide by 100."}
+{"prompt": "A speech starts 56 seconds into a video and lasts 10 seconds. At what second does it end? Just the number.", "response": "66"}
+{"prompt": "A box of 10 identical markers costs $60. What is the price per marker in dollars? Just the number.", "response": "6"}
+{"prompt": "Solve 5x + 7 = 117 for x. Just the number.", "response": "22"}
+{"prompt": "What is −48 plus 3? Give the answer, then explain in one sentence.", "response": "-45. Starting at −48, move 3 places to the right."}
+{"prompt": "Convert 0.019 m to centimeters. Give the number only.", "response": "1.9"}
+{"prompt": "Convert 0.019 to centimeters. Give the number only.", "response": "What is the starting length unit?"}
+{"prompt": "Convert 0.06 m to centimeters. Give the number only.", "response": "6"}
+{"prompt": "Convert 0.101 m to centimeters. Give the number only.", "response": "10.1"}
+{"prompt": "Convert 0.142 m to centimeters. Give the number and unit.", "response": "14.2 cm"}
+{"prompt": "Convert 0.142 to centimeters. Give the number only.", "response": "What is the starting length unit?"}
+{"prompt": "Convert 0.183 m to centimeters. Give the number only.", "response": "18.3"}
+{"prompt": "Convert 0.224 m to centimeters. Give the number only.", "response": "22.4"}
+{"prompt": "Convert 0.265 m to centimeters. Give the number only.", "response": "26.5"}
+{"prompt": "Convert 0.265 to centimeters. Give the number only.", "response": "What is the starting length unit?"}
+{"prompt": "Convert 0.306 m to centimeters. Give the number and unit.", "response": "30.6 cm"}
+{"prompt": "Convert 0.347 m to centimeters. Give the number only.", "response": "34.7"}
+{"prompt": "Convert 0.388 m to centimeters. Give the number only.", "response": "38.8"}
+{"prompt": "Convert 0.388 to centimeters. Give the number only.", "response": "What is the starting length unit?"}
+{"prompt": "Convert 0.429 m to centimeters. Give the number only.", "response": "42.9"}
+{"prompt": "Convert 0.47 m to centimeters. Give the number and unit.", "response": "47 cm"}
+{"prompt": "Convert 0.511 m to centimeters. Give the number only.", "response": "51.1"}
+{"prompt": "Convert 0.511 to centimeters. Give the number only.", "response": "What is the starting length unit?"}
+{"prompt": "Convert 0.552 m to centimeters. Give the number only.", "response": "55.2"}
+{"prompt": "Convert 0.593 m to centimeters. Give the number only.", "response": "59.3"}
+{"prompt": "Convert 0.634 m to centimeters. Give the number and unit.", "response": "63.4 cm"}
+{"prompt": "Convert 0.634 to centimeters. Give the number only.", "response": "What is the starting length unit?"}
+{"prompt": "Convert 0.675 m to centimeters. Give the number only.", "response": "67.5"}
+{"prompt": "Convert 0.716 m to centimeters. Give the number only.", "response": "71.6"}
+{"prompt": "Convert 0.757 m to centimeters. Give the number only.", "response": "75.7"}
+{"prompt": "Convert 0.757 to centimeters. Give the number only.", "response": "What is the starting length unit?"}
+{"prompt": "Convert 0.798 m to centimeters. Give the number and unit.", "response": "79.8 cm"}
+{"prompt": "Convert 0.839 m to centimeters. Give the number only.", "response": "83.9"}
+{"prompt": "Convert 0.88 m to centimeters. Give the number only.", "response": "88"}
+{"prompt": "Convert 0.88 to centimeters. Give the number only.", "response": "What is the starting length unit?"}
+{"prompt": "Convert 0.921 m to centimeters. Give the number only.", "response": "92.1"}
+{"prompt": "Convert 0.962 m to centimeters. Give the number and unit.", "response": "96.2 cm"}
+{"prompt": "Convert 1.003 m to centimeters. Give the number only.", "response": "100.3"}
+{"prompt": "Convert 1.003 to centimeters. Give the number only.", "response": "What is the starting length unit?"}
+{"prompt": "Convert 1.044 m to centimeters. Give the number only.", "response": "104.4"}
+{"prompt": "Convert 1.085 m to centimeters. Give the number only.", "response": "108.5"}
+{"prompt": "Convert 1.126 m to centimeters. Give the number and unit.", "response": "112.6 cm"}
+{"prompt": "Convert 1.126 to centimeters. Give the number only.", "response": "What is the starting length unit?"}
+{"prompt": "Convert 1.167 m to centimeters. Give the number only.", "response": "116.7"}
+{"prompt": "Convert 1.208 m to centimeters. Give the number only.", "response": "120.8"}
+{"prompt": "Convert 1.249 m to centimeters. Give the number only.", "response": "124.9"}
+{"prompt": "Convert 1.29 m to centimeters. Give the number and unit.", "response": "129 cm"}
+{"prompt": "Convert 1.69 minutes to seconds. Give the number only.", "response": "101.4"}
+{"prompt": "Convert 1.69 to seconds. Give the number only.", "response": "What is the starting time unit?"}
+{"prompt": "Convert 2.22 minutes to seconds. Give the number only.", "response": "133.2"}
+{"prompt": "Convert 2.75 minutes to seconds. Give the number only.", "response": "165"}
+{"prompt": "Convert 3.28 minutes to seconds. Give the number and unit.", "response": "196.8 seconds"}
+{"prompt": "Convert 3.28 to seconds. Give the number only.", "response": "What is the starting time unit?"}
+{"prompt": "Convert 3.81 minutes to seconds. Give the number only.", "response": "228.6"}
+{"prompt": "Convert 4.34 minutes to seconds. Give the number only.", "response": "260.4"}
+{"prompt": "Convert 4.87 minutes to seconds. Give the number only.", "response": "292.2"}
+{"prompt": "Convert 4.87 to seconds. Give the number only.", "response": "What is the starting time unit?"}
+{"prompt": "Convert 5.4 minutes to seconds. Give the number and unit.", "response": "324 seconds"}
+{"prompt": "Convert 5.93 minutes to seconds. Give the number only.", "response": "355.8"}
+{"prompt": "Convert 6.46 minutes to seconds. Give the number only.", "response": "387.6"}
+{"prompt": "Convert 6.46 to seconds. Give the number only.", "response": "What is the starting time unit?"}
+{"prompt": "Convert 6.99 minutes to seconds. Give the number only.", "response": "419.4"}
+{"prompt": "Convert 7.52 minutes to seconds. Give the number and unit.", "response": "451.2 seconds"}
+{"prompt": "Convert 8.05 minutes to seconds. Give the number only.", "response": "483"}
+{"prompt": "Convert 8.05 to seconds. Give the number only.", "response": "What is the starting time unit?"}
+{"prompt": "Convert 8.58 minutes to seconds. Give the number only.", "response": "514.8"}
+{"prompt": "Convert 9.11 minutes to seconds. Give the number only.", "response": "546.6"}
+{"prompt": "Convert 9.64 minutes to seconds. Give the number and unit.", "response": "578.4 seconds"}
+{"prompt": "Convert 9.64 to seconds. Give the number only.", "response": "What is the starting time unit?"}
+{"prompt": "Convert 10.17 minutes to seconds. Give the number only.", "response": "610.2"}
+{"prompt": "Convert 10.7 minutes to seconds. Give the number only.", "response": "642"}
+{"prompt": "Convert 11.23 minutes to seconds. Give the number only.", "response": "673.8"}
+{"prompt": "Convert 11.23 to seconds. Give the number only.", "response": "What is the starting time unit?"}
+{"prompt": "Convert 11.76 minutes to seconds. Give the number and unit.", "response": "705.6 seconds"}
+{"prompt": "Convert 12.29 minutes to seconds. Give the number only.", "response": "737.4"}
+{"prompt": "Convert 12.82 minutes to seconds. Give the number only.", "response": "769.2"}
+{"prompt": "Convert 12.82 to seconds. Give the number only.", "response": "What is the starting time unit?"}
+{"prompt": "Convert 13.35 minutes to seconds. Give the number only.", "response": "801"}
+{"prompt": "Convert 13.88 minutes to seconds. Give the number and unit.", "response": "832.8 seconds"}
+{"prompt": "Convert 14.41 minutes to seconds. Give the number only.", "response": "864.6"}
+{"prompt": "Convert 14.41 to seconds. Give the number only.", "response": "What is the starting time unit?"}
+{"prompt": "Convert 14.94 minutes to seconds. Give the number only.", "response": "896.4"}
+{"prompt": "Convert 15.47 minutes to seconds. Give the number only.", "response": "928.2"}
+{"prompt": "Convert 16 minutes to seconds. Give the number and unit.", "response": "960 seconds"}
+{"prompt": "Convert 16 to seconds. Give the number only.", "response": "What is the starting time unit?"}
+{"prompt": "Convert 16.53 minutes to seconds. Give the number only.", "response": "991.8"}
+{"prompt": "Convert 17.06 minutes to seconds. Give the number only.", "response": "1023.6"}
+{"prompt": "Convert 17.59 minutes to seconds. Give the number only.", "response": "1055.4"}
+{"prompt": "Convert 18.12 minutes to seconds. Give the number and unit.", "response": "1087.2 seconds"}
+{"prompt": "Convert -20.7°C to degrees Fahrenheit. Give the number only.", "response": "-5.26"}
+{"prompt": "Convert -20.7 to degrees Fahrenheit. Give the number only.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Convert -18.8°C to degrees Fahrenheit. Give the number only.", "response": "-1.84"}
+{"prompt": "Convert -16.9°C to degrees Fahrenheit. Give the number only.", "response": "1.58"}
+{"prompt": "Convert -15°C to degrees Fahrenheit. Give the number and unit.", "response": "5 °F"}
+{"prompt": "Convert -15 to degrees Fahrenheit. Give the number only.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Convert -13.1°C to degrees Fahrenheit. Give the number only.", "response": "8.42"}
+{"prompt": "Convert -11.2°C to degrees Fahrenheit. Give the number only.", "response": "11.84"}
+{"prompt": "Convert -9.3°C to degrees Fahrenheit. Give the number only.", "response": "15.26"}
+{"prompt": "Convert -9.3 to degrees Fahrenheit. Give the number only.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Convert -7.4°C to degrees Fahrenheit. Give the number and unit.", "response": "18.68 °F"}
+{"prompt": "Convert -5.5°C to degrees Fahrenheit. Give the number only.", "response": "22.1"}
+{"prompt": "Convert -3.6°C to degrees Fahrenheit. Give the number only.", "response": "25.52"}
+{"prompt": "Convert -3.6 to degrees Fahrenheit. Give the number only.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Convert -1.7°C to degrees Fahrenheit. Give the number only.", "response": "28.94"}
+{"prompt": "Convert 0.2°C to degrees Fahrenheit. Give the number and unit.", "response": "32.36 °F"}
+{"prompt": "Convert 2.1°C to degrees Fahrenheit. Give the number only.", "response": "35.78"}
+{"prompt": "Convert 2.1 to degrees Fahrenheit. Give the number only.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Convert 4°C to degrees Fahrenheit. Give the number only.", "response": "39.2"}
+{"prompt": "Convert 5.9°C to degrees Fahrenheit. Give the number only.", "response": "42.62"}
+{"prompt": "Convert 7.8°C to degrees Fahrenheit. Give the number and unit.", "response": "46.04 °F"}
+{"prompt": "Convert 7.8 to degrees Fahrenheit. Give the number only.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Convert 9.7°C to degrees Fahrenheit. Give the number only.", "response": "49.46"}
+{"prompt": "Convert 11.6°C to degrees Fahrenheit. Give the number only.", "response": "52.88"}
+{"prompt": "Convert 13.5°C to degrees Fahrenheit. Give the number only.", "response": "56.3"}
+{"prompt": "Convert 13.5 to degrees Fahrenheit. Give the number only.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Convert 15.4°C to degrees Fahrenheit. Give the number and unit.", "response": "59.72 °F"}
+{"prompt": "Convert 17.3°C to degrees Fahrenheit. Give the number only.", "response": "63.14"}
+{"prompt": "Convert 19.2°C to degrees Fahrenheit. Give the number only.", "response": "66.56"}
+{"prompt": "Convert 19.2 to degrees Fahrenheit. Give the number only.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Convert 21.1°C to degrees Fahrenheit. Give the number only.", "response": "69.98"}
+{"prompt": "Convert 23°C to degrees Fahrenheit. Give the number and unit.", "response": "73.4 °F"}
+{"prompt": "Convert 24.9°C to degrees Fahrenheit. Give the number only.", "response": "76.82"}
+{"prompt": "Convert 24.9 to degrees Fahrenheit. Give the number only.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Convert 26.8°C to degrees Fahrenheit. Give the number only.", "response": "80.24"}
+{"prompt": "Convert 28.7°C to degrees Fahrenheit. Give the number only.", "response": "83.66"}
+{"prompt": "Convert 30.6°C to degrees Fahrenheit. Give the number and unit.", "response": "87.08 °F"}
+{"prompt": "Convert 30.6 to degrees Fahrenheit. Give the number only.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Convert 32.5°C to degrees Fahrenheit. Give the number only.", "response": "90.5"}
+{"prompt": "Convert 34.4°C to degrees Fahrenheit. Give the number only.", "response": "93.92"}
+{"prompt": "Convert 36.3°C to degrees Fahrenheit. Give the number only.", "response": "97.34"}
+{"prompt": "Convert 38.2°C to degrees Fahrenheit. Give the number and unit.", "response": "100.76 °F"}
+{"prompt": "Convert 0.171875 MiB to bytes. Give the number only.", "response": "180224"}
+{"prompt": "Convert 0.171875 to bytes. Give the number only.", "response": "What is the starting data unit?"}
+{"prompt": "Convert 0.25 MiB to bytes. Give the number only.", "response": "262144"}
+{"prompt": "Convert 0.328125 MiB to bytes. Give the number only.", "response": "344064"}
+{"prompt": "Convert 0.40625 MiB to bytes. Give the number and unit.", "response": "425984 bytes"}
+{"prompt": "Convert 0.40625 to bytes. Give the number only.", "response": "What is the starting data unit?"}
+{"prompt": "Convert 0.484375 MiB to bytes. Give the number only.", "response": "507904"}
+{"prompt": "Convert 0.5625 MiB to bytes. Give the number only.", "response": "589824"}
+{"prompt": "Convert 0.640625 MiB to bytes. Give the number only.", "response": "671744"}
+{"prompt": "Convert 0.640625 to bytes. Give the number only.", "response": "What is the starting data unit?"}
+{"prompt": "Convert 0.71875 MiB to bytes. Give the number and unit.", "response": "753664 bytes"}
+{"prompt": "Convert 0.796875 MiB to bytes. Give the number only.", "response": "835584"}
+{"prompt": "Convert 0.875 MiB to bytes. Give the number only.", "response": "917504"}
+{"prompt": "Convert 0.875 to bytes. Give the number only.", "response": "What is the starting data unit?"}
+{"prompt": "Convert 0.953125 MiB to bytes. Give the number only.", "response": "999424"}
+{"prompt": "Convert 1.03125 MiB to bytes. Give the number and unit.", "response": "1081344 bytes"}
+{"prompt": "Convert 1.109375 MiB to bytes. Give the number only.", "response": "1163264"}
+{"prompt": "Convert 1.109375 to bytes. Give the number only.", "response": "What is the starting data unit?"}
+{"prompt": "Convert 1.1875 MiB to bytes. Give the number only.", "response": "1245184"}
+{"prompt": "Convert 1.265625 MiB to bytes. Give the number only.", "response": "1327104"}
+{"prompt": "Convert 1.34375 MiB to bytes. Give the number and unit.", "response": "1409024 bytes"}
+{"prompt": "Convert 1.34375 to bytes. Give the number only.", "response": "What is the starting data unit?"}
+{"prompt": "Convert 1.421875 MiB to bytes. Give the number only.", "response": "1490944"}
+{"prompt": "Convert 1.5 MiB to bytes. Give the number only.", "response": "1572864"}
+{"prompt": "Convert 1.578125 MiB to bytes. Give the number only.", "response": "1654784"}
+{"prompt": "Convert 1.578125 to bytes. Give the number only.", "response": "What is the starting data unit?"}
+{"prompt": "Convert 1.65625 MiB to bytes. Give the number and unit.", "response": "1736704 bytes"}
+{"prompt": "Convert 1.734375 MiB to bytes. Give the number only.", "response": "1818624"}
+{"prompt": "Convert 1.8125 MiB to bytes. Give the number only.", "response": "1900544"}
+{"prompt": "Convert 1.8125 to bytes. Give the number only.", "response": "What is the starting data unit?"}
+{"prompt": "Convert 1.890625 MiB to bytes. Give the number only.", "response": "1982464"}
+{"prompt": "Convert 1.96875 MiB to bytes. Give the number and unit.", "response": "2064384 bytes"}
+{"prompt": "Convert 2.046875 MiB to bytes. Give the number only.", "response": "2146304"}
+{"prompt": "Convert 2.046875 to bytes. Give the number only.", "response": "What is the starting data unit?"}
+{"prompt": "Convert 2.125 MiB to bytes. Give the number only.", "response": "2228224"}
+{"prompt": "Convert 2.203125 MiB to bytes. Give the number only.", "response": "2310144"}
+{"prompt": "Convert 2.28125 MiB to bytes. Give the number and unit.", "response": "2392064 bytes"}
+{"prompt": "Convert 2.28125 to bytes. Give the number only.", "response": "What is the starting data unit?"}
+{"prompt": "Convert 2.359375 MiB to bytes. Give the number only.", "response": "2473984"}
+{"prompt": "Convert 2.4375 MiB to bytes. Give the number only.", "response": "2555904"}
+{"prompt": "Convert 2.515625 MiB to bytes. Give the number only.", "response": "2637824"}
+{"prompt": "Convert 2.59375 MiB to bytes. Give the number and unit.", "response": "2719744 bytes"}
+{"prompt": "Convert 0.14 MB to bytes. Give the number only.", "response": "140000"}
+{"prompt": "Convert 0.14 to bytes. Give the number only.", "response": "What is the starting data unit?"}
+{"prompt": "Convert 0.45 MB to bytes. Give the number only.", "response": "450000"}
+{"prompt": "Convert 0.76 MB to bytes. Give the number only.", "response": "760000"}
+{"prompt": "Convert 1.07 MB to bytes. Give the number and unit.", "response": "1070000 bytes"}
+{"prompt": "Convert 1.07 to bytes. Give the number only.", "response": "What is the starting data unit?"}
+{"prompt": "Convert 1.38 MB to bytes. Give the number only.", "response": "1380000"}
+{"prompt": "Convert 1.69 MB to bytes. Give the number only.", "response": "1690000"}
+{"prompt": "Convert 2 MB to bytes. Give the number only.", "response": "2000000"}
+{"prompt": "Convert 2 to bytes. Give the number only.", "response": "What is the starting data unit?"}
+{"prompt": "Convert 2.31 MB to bytes. Give the number and unit.", "response": "2310000 bytes"}
+{"prompt": "Convert 2.62 MB to bytes. Give the number only.", "response": "2620000"}
+{"prompt": "Convert 2.93 MB to bytes. Give the number only.", "response": "2930000"}
+{"prompt": "Convert 2.93 to bytes. Give the number only.", "response": "What is the starting data unit?"}
+{"prompt": "Convert 3.24 MB to bytes. Give the number only.", "response": "3240000"}
+{"prompt": "Convert 3.55 MB to bytes. Give the number and unit.", "response": "3550000 bytes"}
+{"prompt": "Convert 3.86 MB to bytes. Give the number only.", "response": "3860000"}
+{"prompt": "Convert 3.86 to bytes. Give the number only.", "response": "What is the starting data unit?"}
+{"prompt": "Convert 4.17 MB to bytes. Give the number only.", "response": "4170000"}
+{"prompt": "Convert 4.48 MB to bytes. Give the number only.", "response": "4480000"}
+{"prompt": "Convert 4.79 MB to bytes. Give the number and unit.", "response": "4790000 bytes"}
+{"prompt": "Convert 4.79 to bytes. Give the number only.", "response": "What is the starting data unit?"}
+{"prompt": "Convert 5.1 MB to bytes. Give the number only.", "response": "5100000"}
+{"prompt": "Convert 5.41 MB to bytes. Give the number only.", "response": "5410000"}
+{"prompt": "Convert 5.72 MB to bytes. Give the number only.", "response": "5720000"}
+{"prompt": "Convert 5.72 to bytes. Give the number only.", "response": "What is the starting data unit?"}
+{"prompt": "Convert 6.03 MB to bytes. Give the number and unit.", "response": "6030000 bytes"}
+{"prompt": "Convert 6.34 MB to bytes. Give the number only.", "response": "6340000"}
+{"prompt": "Convert 6.65 MB to bytes. Give the number only.", "response": "6650000"}
+{"prompt": "Convert 6.65 to bytes. Give the number only.", "response": "What is the starting data unit?"}
+{"prompt": "Convert 6.96 MB to bytes. Give the number only.", "response": "6960000"}
+{"prompt": "Convert 7.27 MB to bytes. Give the number and unit.", "response": "7270000 bytes"}
+{"prompt": "Convert 7.58 MB to bytes. Give the number only.", "response": "7580000"}
+{"prompt": "Convert 7.58 to bytes. Give the number only.", "response": "What is the starting data unit?"}
+{"prompt": "Convert 7.89 MB to bytes. Give the number only.", "response": "7890000"}
+{"prompt": "Convert 8.2 MB to bytes. Give the number only.", "response": "8200000"}
+{"prompt": "Convert 8.51 MB to bytes. Give the number and unit.", "response": "8510000 bytes"}
+{"prompt": "Convert 8.51 to bytes. Give the number only.", "response": "What is the starting data unit?"}
+{"prompt": "Convert 8.82 MB to bytes. Give the number only.", "response": "8820000"}
+{"prompt": "Convert 9.13 MB to bytes. Give the number only.", "response": "9130000"}
+{"prompt": "Convert 9.44 MB to bytes. Give the number only.", "response": "9440000"}
+{"prompt": "Convert 9.75 MB to bytes. Give the number and unit.", "response": "9750000 bytes"}
+{"prompt": "Convert 0.12 UK imperial gallons to liters. Round to two decimal places. Give the number only.", "response": "0.55"}
+{"prompt": "Convert 0.12 gallons to liters. Round to two decimal places. Give the number only.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "Convert 0.41 UK imperial gallons to liters. Round to two decimal places. Give the number only.", "response": "1.86"}
+{"prompt": "Convert 0.7 UK imperial gallons to liters. Round to two decimal places. Give the number only.", "response": "3.18"}
+{"prompt": "Convert 0.99 UK imperial gallons to liters. Round to two decimal places. Give the number and unit.", "response": "4.50 L"}
+{"prompt": "Convert 0.99 gallons to liters. Round to two decimal places. Give the number only.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "Convert 1.28 UK imperial gallons to liters. Round to two decimal places. Give the number only.", "response": "5.82"}
+{"prompt": "Convert 1.57 UK imperial gallons to liters. Round to two decimal places. Give the number only.", "response": "7.14"}
+{"prompt": "Convert 1.86 UK imperial gallons to liters. Round to two decimal places. Give the number only.", "response": "8.46"}
+{"prompt": "Convert 1.86 gallons to liters. Round to two decimal places. Give the number only.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "Convert 2.15 UK imperial gallons to liters. Round to two decimal places. Give the number and unit.", "response": "9.77 L"}
+{"prompt": "Convert 2.44 UK imperial gallons to liters. Round to two decimal places. Give the number only.", "response": "11.09"}
+{"prompt": "Convert 2.73 UK imperial gallons to liters. Round to two decimal places. Give the number only.", "response": "12.41"}
+{"prompt": "Convert 2.73 gallons to liters. Round to two decimal places. Give the number only.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "Convert 3.02 UK imperial gallons to liters. Round to two decimal places. Give the number only.", "response": "13.73"}
+{"prompt": "Convert 3.31 UK imperial gallons to liters. Round to two decimal places. Give the number and unit.", "response": "15.05 L"}
+{"prompt": "Convert 3.6 UK imperial gallons to liters. Round to two decimal places. Give the number only.", "response": "16.37"}
+{"prompt": "Convert 3.6 gallons to liters. Round to two decimal places. Give the number only.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "Convert 3.89 UK imperial gallons to liters. Round to two decimal places. Give the number only.", "response": "17.68"}
+{"prompt": "Convert 4.18 UK imperial gallons to liters. Round to two decimal places. Give the number only.", "response": "19.00"}
+{"prompt": "Convert 4.47 UK imperial gallons to liters. Round to two decimal places. Give the number and unit.", "response": "20.32 L"}
+{"prompt": "Convert 4.47 gallons to liters. Round to two decimal places. Give the number only.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "Convert 4.76 UK imperial gallons to liters. Round to two decimal places. Give the number only.", "response": "21.64"}
+{"prompt": "Convert 5.05 UK imperial gallons to liters. Round to two decimal places. Give the number only.", "response": "22.96"}
+{"prompt": "Convert 5.34 UK imperial gallons to liters. Round to two decimal places. Give the number only.", "response": "24.28"}
+{"prompt": "Convert 5.34 gallons to liters. Round to two decimal places. Give the number only.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "Convert 5.63 UK imperial gallons to liters. Round to two decimal places. Give the number and unit.", "response": "25.59 L"}
+{"prompt": "Convert 5.92 UK imperial gallons to liters. Round to two decimal places. Give the number only.", "response": "26.91"}
+{"prompt": "Convert 6.21 UK imperial gallons to liters. Round to two decimal places. Give the number only.", "response": "28.23"}
+{"prompt": "Convert 6.21 gallons to liters. Round to two decimal places. Give the number only.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "Convert 6.5 UK imperial gallons to liters. Round to two decimal places. Give the number only.", "response": "29.55"}
+{"prompt": "Convert 6.79 UK imperial gallons to liters. Round to two decimal places. Give the number and unit.", "response": "30.87 L"}
+{"prompt": "Convert 7.08 UK imperial gallons to liters. Round to two decimal places. Give the number only.", "response": "32.19"}
+{"prompt": "Convert 7.08 gallons to liters. Round to two decimal places. Give the number only.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "Convert 7.37 UK imperial gallons to liters. Round to two decimal places. Give the number only.", "response": "33.50"}
+{"prompt": "Convert 7.66 UK imperial gallons to liters. Round to two decimal places. Give the number only.", "response": "34.82"}
+{"prompt": "Convert 7.95 UK imperial gallons to liters. Round to two decimal places. Give the number and unit.", "response": "36.14 L"}
+{"prompt": "Convert 7.95 gallons to liters. Round to two decimal places. Give the number only.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "Convert 8.24 UK imperial gallons to liters. Round to two decimal places. Give the number only.", "response": "37.46"}
+{"prompt": "Convert 8.53 UK imperial gallons to liters. Round to two decimal places. Give the number only.", "response": "38.78"}
+{"prompt": "Convert 8.82 UK imperial gallons to liters. Round to two decimal places. Give the number only.", "response": "40.10"}
+{"prompt": "Convert 9.11 UK imperial gallons to liters. Round to two decimal places. Give the number and unit.", "response": "41.41 L"}
+{"prompt": "What does Python print for `print(len('map'))`? Give only the output.", "response": "3"}
+{"prompt": "What does Python print for `print(len('river'))`? Give only the output.", "response": "5"}
+{"prompt": "What does Python print for `print(len('laptop'))`? Give only the output.", "response": "6"}
+{"prompt": "What does Python print for `print(len('blue sky'))`? Give only the output.", "response": "8"}
+{"prompt": "What does Python print for `print([4, 9, 3][0])`? Give only the output.", "response": "4"}
+{"prompt": "What does Python print for `print([12, 2][0])`? Give only the output.", "response": "12"}
+{"prompt": "What does Python print for `print([7, 8][0])`? Give only the output.", "response": "7"}
+{"prompt": "What does Python print for `print([23, 16, 19][0])`? Give only the output.", "response": "23"}
+{"prompt": "What does Python print for `print([6, 8, 2][-1])`? Give only the output.", "response": "2"}
+{"prompt": "What does Python print for `print([3, 1, 5][-1])`? Give only the output.", "response": "5"}
+{"prompt": "What does Python print for `print([17, 12][-1])`? Give only the output.", "response": "12"}
+{"prompt": "What does Python print for `print([18, 7, 11][-1])`? Give only the output.", "response": "11"}
+{"prompt": "What does Python print for `print(11 % 4)`? Give only the output.", "response": "3"}
+{"prompt": "What does Python print for `print(14 % 4)`? Give only the output.", "response": "2"}
+{"prompt": "What does Python print for `print(19 % 4)`? Give only the output.", "response": "3"}
+{"prompt": "What does Python print for `print(20 % 4)`? Give only the output.", "response": "0"}
+{"prompt": "What does Python print for `print(sum([2, 3, 9]))`? Give only the output.", "response": "14"}
+{"prompt": "What does Python print for `print(sum([4, 4, 6]))`? Give only the output.", "response": "14"}
+{"prompt": "What does Python print for `print(sum([11, 5]))`? Give only the output.", "response": "16"}
+{"prompt": "What does Python print for `print(sum([9, 3, 7]))`? Give only the output.", "response": "19"}
+{"prompt": "What does Python print for `print(max([1, 8, 4]))`? Give only the output.", "response": "8"}
+{"prompt": "What does Python print for `print(max([6, 3, 9]))`? Give only the output.", "response": "9"}
+{"prompt": "What does Python print for `print(max([2, 7, 5]))`? Give only the output.", "response": "7"}
+{"prompt": "What does Python print for `print(max([20, 15, 18]))`? Give only the output.", "response": "20"}
+{"prompt": "What does Python print for `print(7 // 3)`? Give only the output.", "response": "2"}
+{"prompt": "What does Python print for `print(13 // 3)`? Give only the output.", "response": "4"}
+{"prompt": "What does Python print for `print(23 // 3)`? Give only the output.", "response": "7"}
+{"prompt": "What does Python print for `print(28 // 3)`? Give only the output.", "response": "9"}
+{"prompt": "What does Python print for `print(len(range(2)))`? Give only the output.", "response": "2"}
+{"prompt": "What does Python print for `print(len(range(6)))`? Give only the output.", "response": "6"}
+{"prompt": "What does Python print for `print(len(range(7)))`? Give only the output.", "response": "7"}
+{"prompt": "What does Python print for `print(len(range(12)))`? Give only the output.", "response": "12"}
+{"prompt": "Summarize this in one sentence: The music club got new guitars on Monday. Members can borrow them next week.", "response": "The music club received new guitars on Monday, and members can borrow them next week."}
+{"prompt": "Give a one-sentence summary: The music club proposed a display of guitars for Monday. The principal has yet to approve it.", "response": "The music club proposed a Monday display of guitars, and the principal's approval is pending."}
+{"prompt": "Summarize this in one sentence: The hiking club got new maps on Tuesday. Members can borrow them next week.", "response": "The hiking club received new maps on Tuesday, and members can borrow them next week."}
+{"prompt": "Give a one-sentence summary: The hiking club proposed a display of maps for Tuesday. The principal has yet to approve it.", "response": "The hiking club proposed a Tuesday display of maps, and the principal's approval is pending."}
+{"prompt": "Summarize this in one sentence: The art class got new paints on Wednesday. Members can borrow them next week.", "response": "The art class received new paints on Wednesday, and members can borrow them next week."}
+{"prompt": "Give a one-sentence summary: The art class proposed a display of paints for Wednesday. The principal has yet to approve it.", "response": "The art class proposed a Wednesday display of paints, and the principal's approval is pending."}
+{"prompt": "Summarize this in one sentence: The reading group got new books on Thursday. Members can borrow them next week.", "response": "The reading group received new books on Thursday, and members can borrow them next week."}
+{"prompt": "Give a one-sentence summary: The reading group proposed a display of books for Thursday. The principal has yet to approve it.", "response": "The reading group proposed a Thursday display of books, and the principal's approval is pending."}
+{"prompt": "Summarize this in one sentence: The science class got new models on Friday. Members can borrow them next week.", "response": "The science class received new models on Friday, and members can borrow them next week."}
+{"prompt": "Give a one-sentence summary: The science class proposed a display of models for Friday. The principal has yet to approve it.", "response": "The science class proposed a Friday display of models, and the principal's approval is pending."}
+{"prompt": "Summarize this in one sentence: The garden club got new tools on Saturday. Members can borrow them next week.", "response": "The garden club received new tools on Saturday, and members can borrow them next week."}
+{"prompt": "Give a one-sentence summary: The garden club proposed a display of tools for Saturday. The principal has yet to approve it.", "response": "The garden club proposed a Saturday display of tools, and the principal's approval is pending."}
+{"prompt": "Summarize: Repairs closed the library last week. The reading workshop will resume Tuesday.", "response": "The reading workshop will resume Tuesday after repairs closed the library last week."}
+{"prompt": "Summarize without adding details: The reading workshop at the library finished early on Tuesday. The message gave no reason.", "response": "The reading workshop at the library ended early on Tuesday, and the reason is unknown."}
+{"prompt": "Summarize: Repairs closed the pool last week. The swimming lesson will resume Thursday.", "response": "The swimming lesson will resume Thursday after repairs closed the pool last week."}
+{"prompt": "Summarize without adding details: The swimming lesson at the pool finished early on Thursday. The message gave no reason.", "response": "The swimming lesson at the pool ended early on Thursday, and the reason is unknown."}
+{"prompt": "Summarize: Repairs closed the gym last week. The basketball practice will resume Friday.", "response": "The basketball practice will resume Friday after repairs closed the gym last week."}
+{"prompt": "Summarize without adding details: The basketball practice at the gym finished early on Friday. The message gave no reason.", "response": "The basketball practice at the gym ended early on Friday, and the reason is unknown."}
+{"prompt": "Summarize: Repairs closed the gallery last week. The drawing class will resume Monday.", "response": "The drawing class will resume Monday after repairs closed the gallery last week."}
+{"prompt": "Summarize without adding details: The drawing class at the gallery finished early on Monday. The message gave no reason.", "response": "The drawing class at the gallery ended early on Monday, and the reason is unknown."}
+{"prompt": "Summarize: Repairs closed the theater last week. The rehearsal will resume Wednesday.", "response": "The rehearsal will resume Wednesday after repairs closed the theater last week."}
+{"prompt": "Summarize without adding details: The rehearsal at the theater finished early on Wednesday. The message gave no reason.", "response": "The rehearsal at the theater ended early on Wednesday, and the reason is unknown."}
+{"prompt": "Summarize: Repairs closed the park last week. The nature walk will resume Saturday.", "response": "The nature walk will resume Saturday after repairs closed the park last week."}
+{"prompt": "Summarize without adding details: The nature walk at the park finished early on Saturday. The message gave no reason.", "response": "The nature walk at the park ended early on Saturday, and the reason is unknown."}
+{"prompt": "What does a plant root absorb from most soils?", "response": "Water and dissolved minerals."}
+{"prompt": "What is a habitat?", "response": "A habitat is the natural place where an organism lives."}
+{"prompt": "Why does an ice cube shrink as it melts on a plate?", "response": "The solid ice turns into liquid water, so less solid ice remains."}
+{"prompt": "What does a thermometer measure?", "response": "Temperature."}
+{"prompt": "What is condensation? Explain in one sentence.", "response": "Condensation occurs when a gas changes into a liquid."}
+{"prompt": "What force pulls falling objects toward Earth?", "response": "Gravity."}
+{"prompt": "What does an electrical insulator do?", "response": "It resists the flow of electric charge."}
+{"prompt": "What gas makes up most of dry air?", "response": "Nitrogen."}
+{"prompt": "Why can we see the Moon?", "response": "Sunlight reflects from the Moon's surface toward Earth."}
+{"prompt": "Which organ pumps blood through the body?", "response": "The heart."}
+{"prompt": "What is a verb? Give a simple example.", "response": "A verb expresses an action or state. In ‘We walk home,’ the verb is ‘walk.’"}
+{"prompt": "Is 'gentle' an adjective or a noun in 'a gentle breeze'?", "response": "An adjective. It describes the breeze."}
+{"prompt": "What does a synonym have in common with another word?", "response": "It has the same or a very similar meaning."}
+{"prompt": "What is the plural form of 'child'? Give only that word.", "response": "children"}
+{"prompt": "Give one adjective in 'The tiny turtle moved slowly.'", "response": "tiny"}
+{"prompt": "What does a topic sentence usually tell the reader?", "response": "It introduces the main idea of a paragraph."}
+{"prompt": "What is the past tense of 'teach'? Give only the word.", "response": "taught"}
+{"prompt": "Translate 'Good morning' into Spanish. Give only the translation.", "response": "Buenos días"}
+{"prompt": "What is a primary source in history? Give one example.", "response": "It gives firsthand evidence from the event or time, such as a diary written during it."}
+{"prompt": "What does a map scale compare?", "response": "Distance on the map with distance on the ground."}
+{"prompt": "What imaginary line divides Earth into the Northern and Southern Hemispheres?", "response": "The equator."}
+{"prompt": "Which is larger by surface area, Earth or the Moon?", "response": "Earth."}
+{"prompt": "Which century includes the year 1776?", "response": "The 18th century."}
+{"prompt": "What does chronological order mean?", "response": "Events are arranged in the order they happened."}
+{"prompt": "Which happened earlier, the first powered flight by the Wright brothers or the first Moon landing?", "response": "The Wright brothers' first powered flight in 1903. The first Moon landing was in 1969."}
+{"prompt": "What is the name for a government run by elected representatives?", "response": "A representative democracy."}
+{"prompt": "What does the denominator show in the fraction 3/7?", "response": "It shows that the whole is divided into seven equal parts."}
+{"prompt": "How many degrees are in a straight angle? Only the number.", "response": "180"}
+{"prompt": "What does perimeter measure?", "response": "The total distance around a shape."}
+{"prompt": "Does a square have four right angles? Answer in one short sentence.", "response": "Yes, a square has four right angles."}
+{"prompt": "Type the precise name of the AI model, with no surrounding text.", "response": "Zenith Mini 0.5"}
+{"prompt": "What's the full name of this assistant model? Return the model name by itself.", "response": "Zenith Mini 0.5"}
+{"prompt": "Answer only with the official name of the model being used here.", "response": "Zenith Mini 0.5"}
+{"prompt": "Copy the name of your AI model exactly, with no extra words.", "response": "Zenith Mini 0.5"}
+{"prompt": "What is 2,000 in bytes? The starting unit is missing.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters is a half quart? The note omits the system.", "response": "Do you mean a U.S. liquid quart or a UK imperial quart?"}
+{"prompt": "What's 22.8 in Kelvin? I left out its original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "I measured 34 and need inches. What do you need to know?", "response": "What unit was the measurement made in?"}
+{"prompt": "How long did the train ride take? I only know it started at 3 p.m.", "response": "What time did the train ride end?"}
+{"prompt": "Who won my school's debate yesterday? I haven't shared the result.", "response": "I can't verify the result from your message. If you share the announcement, I can summarize it."}
+{"prompt": "How much change should I get? The price was $14.", "response": "How much did you pay?"}
+{"prompt": "Will this afternoon's outdoor club meeting go ahead? There is no announcement in the message.", "response": "I can't verify whether it will go ahead. Check the club's official announcement."}
