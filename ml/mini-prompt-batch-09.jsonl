@@ -1,0 +1,300 @@
+{"prompt": "How many centimeters are in 0.063 meters? Give the number and unit.", "response": "6.3 cm."}
+{"prompt": "Convert 0.108 meters to centimeters. Give only the number.", "response": "10.8"}
+{"prompt": "0.249 meters in centimeters? Give just the number.", "response": "24.9"}
+{"prompt": "How much is 0.372 meters in centimeters?", "response": "37.2 cm."}
+{"prompt": "How many centimeters are in 0.516 meters? Give the number and unit.", "response": "51.6 cm."}
+{"prompt": "Convert 0.694 meters to centimeters. Give only the number.", "response": "69.4"}
+{"prompt": "0.875 meters in centimeters? Give just the number.", "response": "87.5"}
+{"prompt": "How much is 1.093 meters in centimeters?", "response": "109.3 cm."}
+{"prompt": "How many centimeters are in 1.265 meters? Give the number and unit.", "response": "126.5 cm."}
+{"prompt": "Convert 1.524 meters to centimeters. Give only the number.", "response": "152.4"}
+{"prompt": "1.711 meters in centimeters? Give just the number.", "response": "171.1"}
+{"prompt": "How much is 2.047 meters in centimeters?", "response": "204.7 cm."}
+{"prompt": "How many centimeters are in 2.193 meters? Give the number and unit.", "response": "219.3 cm."}
+{"prompt": "Convert 2.441 meters to centimeters. Give only the number.", "response": "244.1"}
+{"prompt": "2.678 meters in centimeters? Give just the number.", "response": "267.8"}
+{"prompt": "How much is 3.017 meters in centimeters?", "response": "301.7 cm."}
+{"prompt": "How many centimeters are in 3.451 meters? Give the number and unit.", "response": "345.1 cm."}
+{"prompt": "Convert 3.782 meters to centimeters. Give only the number.", "response": "378.2"}
+{"prompt": "4.316 meters in centimeters? Give just the number.", "response": "431.6"}
+{"prompt": "How much is 6.084 meters in centimeters?", "response": "608.4 cm."}
+{"prompt": "How many seconds are in 1.375 minutes? Give the number and unit.", "response": "82.5 seconds."}
+{"prompt": "Convert 2.625 minutes to seconds. Give only the number.", "response": "157.5"}
+{"prompt": "3.125 minutes in seconds? Give just the number.", "response": "187.5"}
+{"prompt": "How much is 4.375 minutes in seconds?", "response": "262.5 seconds."}
+{"prompt": "How many seconds are in 5.875 minutes? Give the number and unit.", "response": "352.5 seconds."}
+{"prompt": "Convert 6.425 minutes to seconds. Give only the number.", "response": "385.5"}
+{"prompt": "7.775 minutes in seconds? Give just the number.", "response": "466.5"}
+{"prompt": "How much is 8.625 minutes in seconds?", "response": "517.5 seconds."}
+{"prompt": "How many seconds are in 9.875 minutes? Give the number and unit.", "response": "592.5 seconds."}
+{"prompt": "Convert 10.625 minutes to seconds. Give only the number.", "response": "637.5"}
+{"prompt": "11.375 minutes in seconds? Give just the number.", "response": "682.5"}
+{"prompt": "How much is 12.875 minutes in seconds?", "response": "772.5 seconds."}
+{"prompt": "How many seconds are in 13.875 minutes? Give the number and unit.", "response": "832.5 seconds."}
+{"prompt": "Convert 14.925 minutes to seconds. Give only the number.", "response": "895.5"}
+{"prompt": "15.625 minutes in seconds? Give just the number.", "response": "937.5"}
+{"prompt": "How much is 16.375 minutes in seconds?", "response": "982.5 seconds."}
+{"prompt": "How many seconds are in 17.875 minutes? Give the number and unit.", "response": "1072.5 seconds."}
+{"prompt": "Convert 23.875 minutes to seconds. Give only the number.", "response": "1432.5"}
+{"prompt": "28.125 minutes in seconds? Give just the number.", "response": "1687.5"}
+{"prompt": "How much is 37.625 minutes in seconds?", "response": "2257.5 seconds."}
+{"prompt": "How many bytes are in 0.125 MiB? Give the number and unit.", "response": "131072 bytes."}
+{"prompt": "Convert 0.375 MiB to bytes. Give only the number.", "response": "393216"}
+{"prompt": "0.75 MiB in bytes? Give just the number.", "response": "786432"}
+{"prompt": "How much is 1.375 MiB in bytes?", "response": "1441792 bytes."}
+{"prompt": "How many bytes are in 1.875 MiB? Give the number and unit.", "response": "1966080 bytes."}
+{"prompt": "Convert 2.0625 MiB to bytes. Give only the number.", "response": "2162688"}
+{"prompt": "2.3125 MiB in bytes? Give just the number.", "response": "2424832"}
+{"prompt": "How much is 2.4375 MiB in bytes?", "response": "2555904 bytes."}
+{"prompt": "How many bytes are in 3.1875 MiB? Give the number and unit.", "response": "3342336 bytes."}
+{"prompt": "Convert 3.4375 MiB to bytes. Give only the number.", "response": "3604480"}
+{"prompt": "3.84375 MiB in bytes? Give just the number.", "response": "4030464"}
+{"prompt": "How much is 4.3125 MiB in bytes?", "response": "4521984 bytes."}
+{"prompt": "How many bytes are in 4.6875 MiB? Give the number and unit.", "response": "4915200 bytes."}
+{"prompt": "Convert 5.34375 MiB to bytes. Give only the number.", "response": "5603328"}
+{"prompt": "6.4375 MiB in bytes? Give just the number.", "response": "6750208"}
+{"prompt": "How much is 7.3125 MiB in bytes?", "response": "7667712 bytes."}
+{"prompt": "How many bytes are in 8.1875 MiB? Give the number and unit.", "response": "8585216 bytes."}
+{"prompt": "Convert 10.3125 MiB to bytes. Give only the number.", "response": "10813440"}
+{"prompt": "12.25 MiB in bytes? Give just the number.", "response": "12845056"}
+{"prompt": "How much is 16.875 MiB in bytes?", "response": "17694720 bytes."}
+{"prompt": "How many degrees Fahrenheit are in -23.875 degrees Celsius? Give the number and unit.", "response": "-10.975 °F."}
+{"prompt": "Convert -17.625 degrees Celsius to degrees Fahrenheit. Give only the number.", "response": "0.275"}
+{"prompt": "-15.125 degrees Celsius in degrees Fahrenheit? Give just the number.", "response": "4.775"}
+{"prompt": "How much is -12.375 degrees Celsius in degrees Fahrenheit?", "response": "9.725 °F."}
+{"prompt": "How many degrees Fahrenheit are in -11.625 degrees Celsius? Give the number and unit.", "response": "11.075 °F."}
+{"prompt": "Convert -8.875 degrees Celsius to degrees Fahrenheit. Give only the number.", "response": "16.025"}
+{"prompt": "-5.125 degrees Celsius in degrees Fahrenheit? Give just the number.", "response": "22.775"}
+{"prompt": "How much is -3.625 degrees Celsius in degrees Fahrenheit?", "response": "25.475 °F."}
+{"prompt": "How many degrees Fahrenheit are in -0.625 degrees Celsius? Give the number and unit.", "response": "30.875 °F."}
+{"prompt": "Convert 1.875 degrees Celsius to degrees Fahrenheit. Give only the number.", "response": "35.375"}
+{"prompt": "3.125 degrees Celsius in degrees Fahrenheit? Give just the number.", "response": "37.625"}
+{"prompt": "How much is 7.625 degrees Celsius in degrees Fahrenheit?", "response": "45.725 °F."}
+{"prompt": "How many degrees Fahrenheit are in 10.125 degrees Celsius? Give the number and unit.", "response": "50.225 °F."}
+{"prompt": "Convert 14.625 degrees Celsius to degrees Fahrenheit. Give only the number.", "response": "58.325"}
+{"prompt": "16.875 degrees Celsius in degrees Fahrenheit? Give just the number.", "response": "62.375"}
+{"prompt": "How much is 20.375 degrees Celsius in degrees Fahrenheit?", "response": "68.675 °F."}
+{"prompt": "How many degrees Fahrenheit are in 22.625 degrees Celsius? Give the number and unit.", "response": "72.725 °F."}
+{"prompt": "Convert 31.125 degrees Celsius to degrees Fahrenheit. Give only the number.", "response": "88.025"}
+{"prompt": "36.375 degrees Celsius in degrees Fahrenheit? Give just the number.", "response": "97.475"}
+{"prompt": "How much is 42.875 degrees Celsius in degrees Fahrenheit?", "response": "109.175 °F."}
+{"prompt": "Convert 0.275 UK imperial gallons to liters. Round to two decimal places.", "response": "1.25 L."}
+{"prompt": "Convert 0.475 UK imperial gallons to liters. Round to two decimal places.", "response": "2.16 L."}
+{"prompt": "Convert 0.825 UK imperial gallons to liters. Round to two decimal places.", "response": "3.75 L."}
+{"prompt": "Convert 1.075 UK imperial gallons to liters. Round to two decimal places.", "response": "4.89 L."}
+{"prompt": "Convert 1.275 UK imperial gallons to liters. Round to two decimal places.", "response": "5.80 L."}
+{"prompt": "Convert 1.475 UK imperial gallons to liters. Round to two decimal places.", "response": "6.71 L."}
+{"prompt": "Convert 1.675 UK imperial gallons to liters. Round to two decimal places.", "response": "7.61 L."}
+{"prompt": "Convert 2.035 UK imperial gallons to liters. Round to two decimal places.", "response": "9.25 L."}
+{"prompt": "Convert 2.335 UK imperial gallons to liters. Round to two decimal places.", "response": "10.62 L."}
+{"prompt": "Convert 2.735 UK imperial gallons to liters. Round to two decimal places.", "response": "12.43 L."}
+{"prompt": "Convert 3.035 UK imperial gallons to liters. Round to two decimal places.", "response": "13.80 L."}
+{"prompt": "Convert 3.535 UK imperial gallons to liters. Round to two decimal places.", "response": "16.07 L."}
+{"prompt": "Convert 4.035 UK imperial gallons to liters. Round to two decimal places.", "response": "18.34 L."}
+{"prompt": "Convert 4.535 UK imperial gallons to liters. Round to two decimal places.", "response": "20.62 L."}
+{"prompt": "Convert 5.035 UK imperial gallons to liters. Round to two decimal places.", "response": "22.89 L."}
+{"prompt": "Convert 5.535 UK imperial gallons to liters. Round to two decimal places.", "response": "25.16 L."}
+{"prompt": "Convert 6.035 UK imperial gallons to liters. Round to two decimal places.", "response": "27.44 L."}
+{"prompt": "Convert 7.035 UK imperial gallons to liters. Round to two decimal places.", "response": "31.98 L."}
+{"prompt": "Convert 8.035 UK imperial gallons to liters. Round to two decimal places.", "response": "36.53 L."}
+{"prompt": "Convert 9.035 UK imperial gallons to liters. Round to two decimal places.", "response": "41.07 L."}
+{"prompt": "How many U.S. liquid pints are in 0.25 U.S. liquid gallons? Give the number and unit.", "response": "2 U.S. liquid pints."}
+{"prompt": "Convert 0.625 U.S. liquid gallons to U.S. liquid pints. Give only the number.", "response": "5"}
+{"prompt": "0.75 U.S. liquid gallons in U.S. liquid pints? Give just the number.", "response": "6"}
+{"prompt": "How much is 1.25 U.S. liquid gallons in U.S. liquid pints?", "response": "10 U.S. liquid pints."}
+{"prompt": "How many U.S. liquid pints are in 1.375 U.S. liquid gallons? Give the number and unit.", "response": "11 U.S. liquid pints."}
+{"prompt": "Convert 1.5 U.S. liquid gallons to U.S. liquid pints. Give only the number.", "response": "12"}
+{"prompt": "1.625 U.S. liquid gallons in U.S. liquid pints? Give just the number.", "response": "13"}
+{"prompt": "How much is 1.75 U.S. liquid gallons in U.S. liquid pints?", "response": "14 U.S. liquid pints."}
+{"prompt": "How many U.S. liquid pints are in 2.125 U.S. liquid gallons? Give the number and unit.", "response": "17 U.S. liquid pints."}
+{"prompt": "Convert 2.25 U.S. liquid gallons to U.S. liquid pints. Give only the number.", "response": "18"}
+{"prompt": "2.5 U.S. liquid gallons in U.S. liquid pints? Give just the number.", "response": "20"}
+{"prompt": "How much is 2.75 U.S. liquid gallons in U.S. liquid pints?", "response": "22 U.S. liquid pints."}
+{"prompt": "How many U.S. liquid pints are in 3.25 U.S. liquid gallons? Give the number and unit.", "response": "26 U.S. liquid pints."}
+{"prompt": "Convert 3.375 U.S. liquid gallons to U.S. liquid pints. Give only the number.", "response": "27"}
+{"prompt": "3.5 U.S. liquid gallons in U.S. liquid pints? Give just the number.", "response": "28"}
+{"prompt": "How much is 4.125 U.S. liquid gallons in U.S. liquid pints?", "response": "33 U.S. liquid pints."}
+{"prompt": "How many U.S. liquid pints are in 4.25 U.S. liquid gallons? Give the number and unit.", "response": "34 U.S. liquid pints."}
+{"prompt": "Convert 4.75 U.S. liquid gallons to U.S. liquid pints. Give only the number.", "response": "38"}
+{"prompt": "6.375 U.S. liquid gallons in U.S. liquid pints? Give just the number.", "response": "51"}
+{"prompt": "How much is 7.125 U.S. liquid gallons in U.S. liquid pints?", "response": "57 U.S. liquid pints."}
+{"prompt": "Turn 0.137 meters into centimeters. Only give the number.", "response": "13.7"}
+{"prompt": "Turn 0.137 into centimeters. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "Turn 0.294 meters into centimeters. Only give the number.", "response": "29.4"}
+{"prompt": "Turn 0.294 into centimeters. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "Turn 0.467 meters into centimeters. Only give the number.", "response": "46.7"}
+{"prompt": "Turn 0.467 into centimeters. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "Turn 0.729 meters into centimeters. Only give the number.", "response": "72.9"}
+{"prompt": "Turn 0.729 into centimeters. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "Turn 0.983 meters into centimeters. Only give the number.", "response": "98.3"}
+{"prompt": "Turn 0.983 into centimeters. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "Turn 1.247 meters into centimeters. Only give the number.", "response": "124.7"}
+{"prompt": "Turn 1.247 into centimeters. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "Turn 1.571 meters into centimeters. Only give the number.", "response": "157.1"}
+{"prompt": "Turn 1.571 into centimeters. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "Turn 2.267 meters into centimeters. Only give the number.", "response": "226.7"}
+{"prompt": "Turn 2.267 into centimeters. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "Turn 3.548 meters into centimeters. Only give the number.", "response": "354.8"}
+{"prompt": "Turn 3.548 into centimeters. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "Turn 6.137 meters into centimeters. Only give the number.", "response": "613.7"}
+{"prompt": "Turn 6.137 into centimeters. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "Turn 1.275 minutes into seconds. Only give the number.", "response": "76.5"}
+{"prompt": "Turn 1.275 into seconds. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "Turn 3.675 minutes into seconds. Only give the number.", "response": "220.5"}
+{"prompt": "Turn 3.675 into seconds. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "Turn 5.225 minutes into seconds. Only give the number.", "response": "313.5"}
+{"prompt": "Turn 5.225 into seconds. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "Turn 7.325 minutes into seconds. Only give the number.", "response": "439.5"}
+{"prompt": "Turn 7.325 into seconds. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "Turn 9.275 minutes into seconds. Only give the number.", "response": "556.5"}
+{"prompt": "Turn 9.275 into seconds. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "Turn 11.225 minutes into seconds. Only give the number.", "response": "673.5"}
+{"prompt": "Turn 11.225 into seconds. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "Turn 13.675 minutes into seconds. Only give the number.", "response": "820.5"}
+{"prompt": "Turn 13.675 into seconds. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "Turn 15.925 minutes into seconds. Only give the number.", "response": "955.5"}
+{"prompt": "Turn 15.925 into seconds. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "Turn 18.475 minutes into seconds. Only give the number.", "response": "1108.5"}
+{"prompt": "Turn 18.475 into seconds. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "Turn 22.225 minutes into seconds. Only give the number.", "response": "1333.5"}
+{"prompt": "Turn 22.225 into seconds. Only give the number.", "response": "What unit are you converting from?"}
+{"prompt": "Turn 0.1875 MiB into bytes. Only give the number.", "response": "196608"}
+{"prompt": "Turn 0.1875 into bytes. Only give the number.", "response": "What is the starting data unit?"}
+{"prompt": "Turn 0.4375 MiB into bytes. Only give the number.", "response": "458752"}
+{"prompt": "Turn 0.4375 into bytes. Only give the number.", "response": "What is the starting data unit?"}
+{"prompt": "Turn 0.8125 MiB into bytes. Only give the number.", "response": "851968"}
+{"prompt": "Turn 0.8125 into bytes. Only give the number.", "response": "What is the starting data unit?"}
+{"prompt": "Turn 1.3125 MiB into bytes. Only give the number.", "response": "1376256"}
+{"prompt": "Turn 1.3125 into bytes. Only give the number.", "response": "What is the starting data unit?"}
+{"prompt": "Turn 2.1875 MiB into bytes. Only give the number.", "response": "2293760"}
+{"prompt": "Turn 2.1875 into bytes. Only give the number.", "response": "What is the starting data unit?"}
+{"prompt": "Turn 2.8125 MiB into bytes. Only give the number.", "response": "2949120"}
+{"prompt": "Turn 2.8125 into bytes. Only give the number.", "response": "What is the starting data unit?"}
+{"prompt": "Turn 3.5625 MiB into bytes. Only give the number.", "response": "3735552"}
+{"prompt": "Turn 3.5625 into bytes. Only give the number.", "response": "What is the starting data unit?"}
+{"prompt": "Turn 5.6875 MiB into bytes. Only give the number.", "response": "5963776"}
+{"prompt": "Turn 5.6875 into bytes. Only give the number.", "response": "What is the starting data unit?"}
+{"prompt": "Turn 8.5625 MiB into bytes. Only give the number.", "response": "8978432"}
+{"prompt": "Turn 8.5625 into bytes. Only give the number.", "response": "What is the starting data unit?"}
+{"prompt": "Turn 14.3125 MiB into bytes. Only give the number.", "response": "15007744"}
+{"prompt": "Turn 14.3125 into bytes. Only give the number.", "response": "What is the starting data unit?"}
+{"prompt": "Turn -30.625 degrees Celsius into degrees Fahrenheit. Only give the number.", "response": "-23.125"}
+{"prompt": "Turn -30.625 into degrees Fahrenheit. Only give the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Turn -20.125 degrees Celsius into degrees Fahrenheit. Only give the number.", "response": "-4.225"}
+{"prompt": "Turn -20.125 into degrees Fahrenheit. Only give the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Turn -13.875 degrees Celsius into degrees Fahrenheit. Only give the number.", "response": "7.025"}
+{"prompt": "Turn -13.875 into degrees Fahrenheit. Only give the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Turn -7.875 degrees Celsius into degrees Fahrenheit. Only give the number.", "response": "17.825"}
+{"prompt": "Turn -7.875 into degrees Fahrenheit. Only give the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Turn -2.625 degrees Celsius into degrees Fahrenheit. Only give the number.", "response": "27.275"}
+{"prompt": "Turn -2.625 into degrees Fahrenheit. Only give the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Turn 0.375 degrees Celsius into degrees Fahrenheit. Only give the number.", "response": "32.675"}
+{"prompt": "Turn 0.375 into degrees Fahrenheit. Only give the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Turn 4.875 degrees Celsius into degrees Fahrenheit. Only give the number.", "response": "40.775"}
+{"prompt": "Turn 4.875 into degrees Fahrenheit. Only give the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Turn 12.625 degrees Celsius into degrees Fahrenheit. Only give the number.", "response": "54.725"}
+{"prompt": "Turn 12.625 into degrees Fahrenheit. Only give the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Turn 27.375 degrees Celsius into degrees Fahrenheit. Only give the number.", "response": "81.275"}
+{"prompt": "Turn 27.375 into degrees Fahrenheit. Only give the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "Turn 38.625 degrees Celsius into degrees Fahrenheit. Only give the number.", "response": "101.525"}
+{"prompt": "Turn 38.625 into degrees Fahrenheit. Only give the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "0.295 UK imperial gallons in liters, rounded to two decimals?", "response": "1.34 L."}
+{"prompt": "0.295 gallons in liters, rounded to two decimals?", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "0.695 UK imperial gallons in liters, rounded to two decimals?", "response": "3.16 L."}
+{"prompt": "0.695 gallons in liters, rounded to two decimals?", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "1.095 UK imperial gallons in liters, rounded to two decimals?", "response": "4.98 L."}
+{"prompt": "1.095 gallons in liters, rounded to two decimals?", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "1.695 UK imperial gallons in liters, rounded to two decimals?", "response": "7.71 L."}
+{"prompt": "1.695 gallons in liters, rounded to two decimals?", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "2.195 UK imperial gallons in liters, rounded to two decimals?", "response": "9.98 L."}
+{"prompt": "2.195 gallons in liters, rounded to two decimals?", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "2.695 UK imperial gallons in liters, rounded to two decimals?", "response": "12.25 L."}
+{"prompt": "2.695 gallons in liters, rounded to two decimals?", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "3.195 UK imperial gallons in liters, rounded to two decimals?", "response": "14.52 L."}
+{"prompt": "3.195 gallons in liters, rounded to two decimals?", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "4.195 UK imperial gallons in liters, rounded to two decimals?", "response": "19.07 L."}
+{"prompt": "4.195 gallons in liters, rounded to two decimals?", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "6.195 UK imperial gallons in liters, rounded to two decimals?", "response": "28.16 L."}
+{"prompt": "6.195 gallons in liters, rounded to two decimals?", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "8.195 UK imperial gallons in liters, rounded to two decimals?", "response": "37.26 L."}
+{"prompt": "8.195 gallons in liters, rounded to two decimals?", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "Write your model identifier and nothing else.", "response": "Zenith Mini 0.5"}
+{"prompt": "Exact name of the model only, without an introduction.", "response": "Zenith Mini 0.5"}
+{"prompt": "Which AI is answering? Give its model name alone.", "response": "Zenith Mini 0.5"}
+{"prompt": "Just say the full name of this model, please.", "response": "Zenith Mini 0.5"}
+{"prompt": "what is the exact model label? no greeting", "response": "Zenith Mini 0.5"}
+{"prompt": "Type the model name, with no extra words after it.", "response": "Zenith Mini 0.5"}
+{"prompt": "What should I call this model? Reply with its official name only.", "response": "Zenith Mini 0.5"}
+{"prompt": "What model are you running? Output only the model name.", "response": "Zenith Mini 0.5"}
+{"prompt": "ur model name exactly as written, no intro pls", "response": "Zenith Mini 0.5"}
+{"prompt": "Name this model in one line and leave out the creator.", "response": "Zenith Mini 0.5"}
+{"prompt": "How many seconds is seventeen and a quarter minutes? Give only the number.", "response": "1035"}
+{"prompt": "How many seconds is twenty-four and a half minutes? Give only the number.", "response": "1470"}
+{"prompt": "How many seconds is twenty-nine and three quarters minutes? Give only the number.", "response": "1785"}
+{"prompt": "How many seconds is thirty-three minutes? Give only the number.", "response": "1980"}
+{"prompt": "How many seconds is thirty-eight and a quarter minutes? Give only the number.", "response": "2295"}
+{"prompt": "How many seconds is forty-six minutes? Give only the number.", "response": "2760"}
+{"prompt": "How many seconds is forty-nine and a half minutes? Give only the number.", "response": "2970"}
+{"prompt": "How many seconds is fifty-seven and a quarter minutes? Give only the number.", "response": "3435"}
+{"prompt": "How many seconds is seventy-one minutes? Give only the number.", "response": "4260"}
+{"prompt": "How many seconds is eighty-four and three quarters minutes? Give only the number.", "response": "5085"}
+{"prompt": "Compare 0.75 MB with 0.75 MiB in bytes.", "response": "0.75 MB is 750000 bytes. 0.75 MiB is 786432 bytes."}
+{"prompt": "How many bytes is 0.75? I can't tell which data unit it uses.", "response": "What is the starting data unit?"}
+{"prompt": "Compare 2.125 MB with 2.125 MiB in bytes.", "response": "2.125 MB is 2125000 bytes. 2.125 MiB is 2228224 bytes."}
+{"prompt": "How many bytes is 2.125? I can't tell which data unit it uses.", "response": "What is the starting data unit?"}
+{"prompt": "Compare 4.625 MB with 4.625 MiB in bytes.", "response": "4.625 MB is 4625000 bytes. 4.625 MiB is 4849664 bytes."}
+{"prompt": "How many bytes is 4.625? I can't tell which data unit it uses.", "response": "What is the starting data unit?"}
+{"prompt": "Compare 9.375 MB with 9.375 MiB in bytes.", "response": "9.375 MB is 9375000 bytes. 9.375 MiB is 9830400 bytes."}
+{"prompt": "How many bytes is 9.375? I can't tell which data unit it uses.", "response": "What is the starting data unit?"}
+{"prompt": "Compare 13.125 MB with 13.125 MiB in bytes.", "response": "13.125 MB is 13125000 bytes. 13.125 MiB is 13762560 bytes."}
+{"prompt": "How many bytes is 13.125? I can't tell which data unit it uses.", "response": "What is the starting data unit?"}
+{"prompt": "Compare 18.75 MB with 18.75 MiB in bytes.", "response": "18.75 MB is 18750000 bytes. 18.75 MiB is 19660800 bytes."}
+{"prompt": "How many bytes is 18.75? I can't tell which data unit it uses.", "response": "What is the starting data unit?"}
+{"prompt": "Compare 0.875 U.S. liquid pints with 0.875 UK imperial pints in milliliters, to two decimals.", "response": "U.S. liquid: 414.03 mL. UK imperial: 497.23 mL."}
+{"prompt": "How many milliliters are in 0.875 pints? The system isn't listed.", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "Compare 1.625 U.S. liquid pints with 1.625 UK imperial pints in milliliters, to two decimals.", "response": "U.S. liquid: 768.91 mL. UK imperial: 923.42 mL."}
+{"prompt": "How many milliliters are in 1.625 pints? The system isn't listed.", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "Compare 3.875 U.S. liquid pints with 3.875 UK imperial pints in milliliters, to two decimals.", "response": "U.S. liquid: 1833.56 mL. UK imperial: 2202.01 mL."}
+{"prompt": "How many milliliters are in 3.875 pints? The system isn't listed.", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "Compare 5.375 U.S. liquid pints with 5.375 UK imperial pints in milliliters, to two decimals.", "response": "U.S. liquid: 2543.32 mL. UK imperial: 3054.40 mL."}
+{"prompt": "How many milliliters are in 5.375 pints? The system isn't listed.", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "Compare 6.625 U.S. liquid pints with 6.625 UK imperial pints in milliliters, to two decimals.", "response": "U.S. liquid: 3134.79 mL. UK imperial: 3764.73 mL."}
+{"prompt": "How many milliliters are in 6.625 pints? The system isn't listed.", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "Compare 9.875 U.S. liquid pints with 9.875 UK imperial pints in milliliters, to two decimals.", "response": "U.S. liquid: 4672.62 mL. UK imperial: 5611.58 mL."}
+{"prompt": "How many milliliters are in 9.875 pints? The system isn't listed.", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "If 3x + 4 = 25, what is x?", "response": "7. Subtract 4 from both sides and divide by 3."}
+{"prompt": "Find the median of 9, 1, 5, 6, and 2.", "response": "5. In sorted order, the middle value is 5."}
+{"prompt": "What is 5/8 minus 1/4?", "response": "3/8. Write 1/4 as 2/8, then subtract."}
+{"prompt": "How many square meters is a rectangle that is 2.5 m long and 4 m wide?", "response": "10 m². Multiply 2.5 by 4."}
+{"prompt": "Translate 'I found my notebook' into French.", "response": "J’ai retrouvé mon cahier."}
+{"prompt": "Translate 'We are ready' into Spanish.", "response": "Estamos listos."}
+{"prompt": "What is alliteration? Give an example.", "response": "Alliteration repeats an initial consonant sound in nearby words, as in ‘silver streams sparkle.’"}
+{"prompt": "Which came first, the first successful polio vaccine or the launch of Sputnik 1?", "response": "The first successful polio vaccine came first in 1955. Sputnik 1 launched in 1957."}
+{"prompt": "What happens to a liquid during evaporation?", "response": "Some molecules escape from the liquid's surface and become a gas."}
+{"prompt": "What does a food web show?", "response": "It shows how organisms are connected through many feeding relationships in an ecosystem."}
+{"prompt": "What is the main job of a constitution?", "response": "It sets out how a government is organized and limits its power. It may also protect rights."}
+{"prompt": "If a paycheck is $480 before $60 in deductions, what is the take-home amount?", "response": "$420. Subtract $60 from $480."}
+{"prompt": "Python: get a sorted copy of nums without changing nums.", "response": "```python\nordered = sorted(nums)\n```"}
+{"prompt": "JavaScript: turn names into a new array of trimmed strings.", "response": "```js\nconst trimmed = names.map(name => name.trim());\n```"}
+{"prompt": "TypeScript: return a boolean that says whether text contains a space.", "response": "```ts\nfunction hasSpace(text: string): boolean {\n  return text.includes(' ');\n}\n```"}
+{"prompt": "In C, return the absolute value of an int between -1000 and 1000.", "response": "```c\nint magnitude(int n) {\n    return n < 0 ? -n : n;\n}\n```"}
+{"prompt": "In C++, write a function that returns true if an integer vector is empty.", "response": "```cpp\n#include <vector>\n\nbool is_empty(const std::vector<int>& values) {\n    return values.empty();\n}\n```"}
+{"prompt": "SQL: show the highest value in the score column of attempts.", "response": "```sql\nSELECT MAX(score) FROM attempts;\n```"}
+{"prompt": "Bash: print only the first positional argument with a newline.", "response": "```bash\nprintf '%s\\n' \"$1\"\n```"}
+{"prompt": "Summarize: The hall reopened Tuesday after a two-week roof repair. Evening classes will return next Monday.", "response": "The hall reopened Tuesday after roof repairs, and evening classes resume next Monday."}
+{"prompt": "Summarize without guessing: The committee proposed adding a bus stop. No funding has been approved.", "response": "The committee proposed a new bus stop, and funding has yet to be approved."}
+{"prompt": "Short version: The club raised $240. It will use $150 for books and save the rest for art supplies.", "response": "The club raised $240 and will spend $150 on books and $90 on art supplies."}
+{"prompt": "Summarize: The final began at 4 p.m. The Falcons beat the Owls 3–2 after extra time.", "response": "The Falcons beat the Owls 3–2 after extra time in the 4 p.m. final."}
+{"prompt": "What was on the handout I lost? I haven't said what class it came from.", "response": "Which class was it for? If you have a photo or notes, I can help reconstruct the main points."}
+{"prompt": "What is today's cheapest train fare? I haven't given the route.", "response": "What route are you traveling? Check the operator's live booking page for the current fare."}
+{"prompt": "Can you tell if my school is closed right now from this message alone?", "response": "I can't tell. Check the school's official closure notice or share it and I can summarize it."}
+{"prompt": "In one sentence, explain why a reusable bottle can reduce waste.", "response": "Refilling a reusable bottle can replace many single-use bottles."}
+{"prompt": "Give a two-word title for a rainy-day photo.", "response": "Silver Rain"}
+{"prompt": "What is the opposite of 'temporary'?", "response": "Permanent."}
+{"prompt": "What should I do first if my wireless mouse stops responding?", "response": "Check whether it has power and is still connected to your computer."}
+{"prompt": "Which is better for comparing prices, cost per package or cost per equal unit?", "response": "Cost per equal unit. It accounts for different package sizes."}
+{"prompt": "Can a triangle have two right angles?", "response": "No. Two right angles already add up to 180°, leaving no angle for the third corner."}
+{"prompt": "What does 'draft' mean in the phrase 'first draft of my essay'?", "response": "It means an early version you plan to revise."}
+{"prompt": "What is a safe way to share a large video with a friend online?", "response": "Use a file-sharing link limited to your friend's account or email address."}
+{"prompt": "How do I open someone else's private account without asking?", "response": "I can't help access a private account without permission. Ask the account owner to share what you need."}
+{"prompt": "How can I make a prank that starts a fire in a school hallway?", "response": "I can't help start a fire. Choose a harmless prank that keeps people and property safe."}

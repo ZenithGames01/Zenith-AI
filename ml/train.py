@@ -36,6 +36,7 @@ def main():
     start.add_argument("--start-from", type=Path, help="An existing adapter to keep training")
     start.add_argument("--resume", type=Path, help="A previous output directory with optimizer state")
     parser.add_argument("--minutes", type=float, help="Approximate wall-clock budget for this session")
+    parser.add_argument("--snapshot-every", type=int, help="Save an evaluation adapter every N completed steps")
     parser.add_argument("--learning-rate", type=float, default=3e-4)
     parser.add_argument("--bf16", action="store_true", help="Use bfloat16 base weights on CPUs that support them")
     parser.add_argument("--mini-prompt", action="store_true", help="Use the Zenith Mini 0.5 training persona")
@@ -44,6 +45,8 @@ def main():
         parser.error("--epochs and --learning-rate must be positive")
     if args.minutes is not None and not 0 < args.minutes < float("inf"):
         parser.error("--minutes must be a finite positive number")
+    if args.snapshot_every is not None and args.snapshot_every < 1:
+        parser.error("--snapshot-every must be positive")
     if args.output.exists() and (not args.output.is_dir() or any(args.output.iterdir())):
         parser.error("choose an empty output directory")
 
@@ -72,6 +75,10 @@ def main():
             task_type=TaskType.CAUSAL_LM, r=8, lora_alpha=16, lora_dropout=0.05,
             target_modules=["q_proj", "v_proj"],
         ))
+    if Path(args.base).is_dir():
+        model.peft_config["default"].base_model_name_or_path = BASE_MODEL
+    if model.peft_config["default"].base_model_name_or_path == BASE_MODEL:
+        model.peft_config["default"].revision = BASE_REVISION
     model.train()
     optimizer = torch.optim.AdamW(
         [param for param in model.parameters() if param.requires_grad], lr=args.learning_rate,
@@ -98,6 +105,10 @@ def main():
         loss.backward()
         optimizer.step()
         step += 1
+        if args.snapshot_every and step % args.snapshot_every == 0 and step < len(plan):
+            snapshot = args.output / f"step-{step}"
+            model.save_pretrained(snapshot, save_embedding_layers=False)
+            print(f"Saved evaluation snapshot at step {step} to {snapshot}.", flush=True)
         recent_losses.append(loss.item())
         longest_step = max(longest_step, monotonic() - step_started)
         if step % 10 == 0 or step == len(plan):
@@ -106,10 +117,6 @@ def main():
 
     if step == first_step:
         raise RuntimeError("The session budget expired before a training step completed.")
-    if Path(args.base).is_dir():
-        model.peft_config["default"].base_model_name_or_path = BASE_MODEL
-    if model.peft_config["default"].base_model_name_or_path == BASE_MODEL:
-        model.peft_config["default"].revision = BASE_REVISION
     model.save_pretrained(args.output, save_embedding_layers=False)
     if args.minutes is not None or args.resume:
         torch.save({

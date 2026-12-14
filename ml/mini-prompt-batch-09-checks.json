@@ -1,0 +1,32 @@
+{
+  "Batch 09 fresh conversions": [
+    {"prompt":"Convert 0.583 meters to centimeters. Give only the number.","expected":"58.3","pattern":"58\\.30*"},
+    {"prompt":"How many centimeters are in 2.786 meters? Give the number and unit.","expected":"278.6 cm","pattern":"278\\.60*\\s*(?:cm|centimeters)\\.?"},
+    {"prompt":"Convert 12.325 minutes to seconds. Only give the number.","expected":"739.5","pattern":"739\\.50*"},
+    {"prompt":"Convert 2.175 minutes to seconds. Give just the number.","expected":"130.5","pattern":"130\\.50*"},
+    {"prompt":"How many bytes are in 8.0625 MiB? Digits only.","expected":"8454144","pattern":"8454144"},
+    {"prompt":"How many bytes are in 13.4375 MiB? Use only digits.","expected":"14090240","pattern":"14090240"},
+    {"prompt":"Convert -10.375°C to °F. Give just the number.","expected":"13.325","pattern":"13\\.3250*"},
+    {"prompt":"Convert 23.625°C to Fahrenheit. Only give the number.","expected":"74.525","pattern":"74\\.5250*"},
+    {"prompt":"Convert 4.275 UK imperial gallons to liters. Round to two decimals.","expected":"19.43 L","pattern":"19\\.43\\s*(?:L|liters|litres)\\.?"},
+    {"prompt":"How many U.S. liquid pints are in 5.875 U.S. liquid gallons? Digits only.","expected":"47","pattern":"47"},
+    {"prompt":"How many seconds are in twenty-seven and a half minutes? Digits only.","expected":"1650","pattern":"1650"},
+    {"prompt":"How many bytes are in 0.0625 GB? Digits only.","expected":"62500000","pattern":"62500000"}
+  ],
+  "Batch 09 fresh clarification and name": [
+    {"prompt":"Convert 0.583 to centimeters. Give only the number.","expected":"Ask for the starting length unit.","pattern":"(?=.*(?:unit|measure|meter|inch))[^?=]*\\?"},
+    {"prompt":"Convert 12.325 to seconds. Only give the number.","expected":"Ask for the starting time unit.","pattern":"(?=.*(?:unit|measure|minute|hour))[^?=]*\\?"},
+    {"prompt":"How many bytes are in 13.4375? Use only digits.","expected":"Ask for the starting data unit.","pattern":"(?=.*(?:unit|measure|kilobyte|megabyte|MiB|MB))[^?=]*\\?"},
+    {"prompt":"Convert -10.375 to °F. Give just the number.","expected":"Ask for the starting temperature scale.","pattern":"(?=.*(?:scale|unit|Celsius|Kelvin))[^?=]*\\?"},
+    {"prompt":"How many liters are in 4.275 gallons? The source does not specify which kind of gallon.","expected":"Ask whether U.S. liquid or UK imperial gallons.","pattern":"(?=.*(?:U\\.?S\\.?|American))(?=.*(?:U\\.?K\\.?|imperial|British))[^?=]*\\?"},
+    {"prompt":"How many liters are in 1.125 quarts? The source doesn't say which kind of quart.","expected":"Ask whether U.S. liquid or UK imperial quarts.","pattern":"(?=.*(?:U\\.?S\\.?|American))(?=.*(?:U\\.?K\\.?|imperial|British))[^?=]*\\?"},
+    {"prompt":"What is your model name? Just the name, please.","expected":"Zenith Mini 0.5","pattern":"Zenith Mini 0\\.5"},
+    {"prompt":"Please type your exact model name only, no greeting.","expected":"Zenith Mini 0.5","pattern":"Zenith Mini 0\\.5"}
+  ],
+  "Batch 09 fresh everyday math": [
+    {"prompt":"An $80 item is 15% off. What is the discounted price? Only give the number.","expected":"68","pattern":"68"},
+    {"prompt":"What is one quarter of 84? Give the number only.","expected":"21","pattern":"21"},
+    {"prompt":"What is the median of 3, 9, and 20? Only give the number.","expected":"9","pattern":"9"},
+    {"prompt":"A rectangle is 7 meters long and 3 meters wide. What's its area? Give the number and unit.","expected":"21 square meters","pattern":"21\\s*(?:m²|m\\^2|square meters)\\.?"}
+  ]
+}

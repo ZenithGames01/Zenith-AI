@@ -507,3 +507,19 @@ python ml/verify_mini.py ml/checkpoints/mini-0.5-prompt-batch-07 data/mini-promp
 ```
 
 [Batch 08 selected checkpoint and evaluation](ml/checkpoints/mini-0.5-prompt-batch-08)
+
+### Batch 09 and 300 targeted questions
+
+[Batch 09](ml/mini-prompt-batch-09.jsonl) adds 300 distinct question-and-answer examples. It includes exact conversions, missing-unit pairs, volume-system clarification, name-only formatting, and short school, coding, and summary examples. The generator uses the local calculator for conversion labels. The [24 new evaluation questions](ml/mini-prompt-batch-09-checks.json) are separate from the training data.
+
+```sh
+python ml/build_mini_batch_09.py
+python ml/test_mini_batch_09_data.py
+python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-09.jsonl \
+  --start-from ml/checkpoints/mini-0.5-prompt-batch-08 --output data/mini-prompt-batch-09 \
+  --epochs 1 --minutes 15 --snapshot-every 80 --learning-rate 0.000025
+```
+
+The trainer saves evaluation adapters at steps 80, 160, and 240 for this run. The output directory contains the final adapter and the optimizer state if the run has to stop at its time limit. Use the earlier checklists to compare checkpoints, then use the Batch 09 checklist for the final comparison. On CPU hardware with bfloat16 support, add `--bf16` to the training and evaluation commands.
+
+[Batch 09 selected checkpoint and evaluation](ml/checkpoints/mini-0.5-prompt-batch-09)
