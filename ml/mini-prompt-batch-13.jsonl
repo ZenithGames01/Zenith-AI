@@ -1,0 +1,1000 @@
+{"prompt": "A coat is $64 before a 12% discount. The discount itself is $7.68. What is the amount to pay in dollars? Give the answer and one short step.", "response": "56.32\nSubtract the $7.68 discount from the original $64."}
+{"prompt": "Find the median of 80, 9, 69, 51, 23. Give only the number.", "response": "51"}
+{"prompt": "Find 1/3 of 15. Give only the number.", "response": "5"}
+{"prompt": "Start at negative 17 and move 29 steps in the positive direction. Where do you end? Give only the number.", "response": "12"}
+{"prompt": "Calculate 2.25 − 1.05. Give the answer and one short step.", "response": "1.2\nSubtract 1.05 from 2.25, lining up the decimal points."}
+{"prompt": "What is 30 − 3 × 2? Give only the number.", "response": "24"}
+{"prompt": "Divide 11 by 3. Round to two decimal places. Give only the number.", "response": "3.67"}
+{"prompt": "A pack of 4 identical paintbrushes costs $29.00. What does one paintbrush cost in dollars? Give only the number.", "response": "7.25"}
+{"prompt": "A scene begins at second 24 and ends at second 36. A note adds these times. How long is the scene in seconds? Give the answer and one short step.", "response": "12\nSubtract the start time 24 from the end time 36."}
+{"prompt": "Solve for x in 3x − 5 = 7. Give only the number.", "response": "4"}
+{"prompt": "A coat is $71 before a 15% discount. The discount itself is $10.65. What is the amount to pay in dollars? Write the number only.", "response": "60.35"}
+{"prompt": "Find the median of 41, 36, 78, 45. Write the number only.", "response": "43"}
+{"prompt": "Find 2/4 of 24. Write the number only.", "response": "12"}
+{"prompt": "Start at negative 19 and move 40 steps in the positive direction. Where do you end? Give the answer and one short step.", "response": "21\nAdd 40 to -19."}
+{"prompt": "Calculate 5.5 − 1.4. Write the number only.", "response": "4.1"}
+{"prompt": "What is 31 − 4 × 3? Write the number only.", "response": "19"}
+{"prompt": "Divide 14 by 4. Round to two decimal places. Write the number only.", "response": "3.50"}
+{"prompt": "A pack of 5 identical paintbrushes costs $38.75. What does one paintbrush cost in dollars? Give the answer and one short step.", "response": "7.75\nDivide the total of $38.75 by 5."}
+{"prompt": "A scene begins at second 27 and ends at second 40. A note adds these times. How long is the scene in seconds? Write the number only.", "response": "13"}
+{"prompt": "Solve for x in 4x − 6 = 14. Write the number only.", "response": "5"}
+{"prompt": "A coat is $78 before a 18% discount. The discount itself is $14.04. What is the amount to pay in dollars? Just the number, please.", "response": "63.96"}
+{"prompt": "Find the median of 93, 52, 26, 61, 82. Just the number, please.", "response": "61"}
+{"prompt": "Find 3/5 of 35. Give the answer and one short step.", "response": "21\nDivide 35 by 5 and multiply by 3."}
+{"prompt": "Start at negative 21 and move 51 steps in the positive direction. Where do you end? Just the number, please.", "response": "30"}
+{"prompt": "Calculate 8.75 − 1.75. Just the number, please.", "response": "7"}
+{"prompt": "What is 32 − 5 × 4? Just the number, please.", "response": "12"}
+{"prompt": "Divide 17 by 5. Round to two decimal places. Give the answer and one short step.", "response": "3.40\nRound the quotient 17/5 to the nearest hundredth."}
+{"prompt": "A pack of 6 identical paintbrushes costs $49.50. What does one paintbrush cost in dollars? Just the number, please.", "response": "8.25"}
+{"prompt": "A scene begins at second 30 and ends at second 44. A note adds these times. How long is the scene in seconds? Just the number, please.", "response": "14"}
+{"prompt": "Solve for x in 5x − 7 = 23. Just the number, please.", "response": "6"}
+{"prompt": "A coat is $85 before a 25% discount. The discount itself is $21.25. What is the amount to pay in dollars? Give only the number.", "response": "63.75"}
+{"prompt": "Find the median of 27, 44, 48, 66. Give the answer and one short step.", "response": "46\nSort the values into 27, 44, 48, 66 and average the two middle values."}
+{"prompt": "Find 4/6 of 48. Give only the number.", "response": "32"}
+{"prompt": "Start at negative 23 and move 62 steps in the positive direction. Where do you end? Give only the number.", "response": "39"}
+{"prompt": "Calculate 12 − 2.1. Give only the number.", "response": "9.9"}
+{"prompt": "What is 33 − 6 × 5? Give the answer and one short step.", "response": "3\nMultiply 6 by 5 first, then subtract that product from 33."}
+{"prompt": "Divide 20 by 6. Round to two decimal places. Give only the number.", "response": "3.33"}
+{"prompt": "A pack of 7 identical paintbrushes costs $61.25. What does one paintbrush cost in dollars? Give only the number.", "response": "8.75"}
+{"prompt": "A scene begins at second 33 and ends at second 48. A note adds these times. How long is the scene in seconds? Give only the number.", "response": "15"}
+{"prompt": "Solve for x in 6x − 8 = 34. Give the answer and one short step.", "response": "7\nAdd 8 to both sides, then divide by 6."}
+{"prompt": "A coat is $92 before a 28% discount. The discount itself is $25.76. What is the amount to pay in dollars? Give the answer and one short step.", "response": "66.24\nSubtract the $25.76 discount from the original $92."}
+{"prompt": "Find the median of 13, 51, 29, 91, 41. Write the number only.", "response": "41"}
+{"prompt": "Find 5/7 of 63. Write the number only.", "response": "45"}
+{"prompt": "Start at negative 25 and move 32 steps in the positive direction. Where do you end? Write the number only.", "response": "7"}
+{"prompt": "Calculate 15.25 − 2.45. Give the answer and one short step.", "response": "12.8\nSubtract 2.45 from 15.25, lining up the decimal points."}
+{"prompt": "What is 34 − 7 × 6? Write the number only.", "response": "-8"}
+{"prompt": "Divide 23 by 7. Round to two decimal places. Write the number only.", "response": "3.29"}
+{"prompt": "A pack of 8 identical paintbrushes costs $74.00. What does one paintbrush cost in dollars? Write the number only.", "response": "9.25"}
+{"prompt": "A scene begins at second 36 and ends at second 52. A note adds these times. How long is the scene in seconds? Give the answer and one short step.", "response": "16\nSubtract the start time 36 from the end time 52."}
+{"prompt": "Solve for x in 7x − 9 = 47. Write the number only.", "response": "8"}
+{"prompt": "A coat is $99 before a 35% discount. The discount itself is $34.65. What is the amount to pay in dollars? Just the number, please.", "response": "64.35"}
+{"prompt": "Find the median of 51, 42, 89, 35. Just the number, please.", "response": "46.5"}
+{"prompt": "Find 6/8 of 80. Just the number, please.", "response": "60"}
+{"prompt": "Start at negative 27 and move 43 steps in the positive direction. Where do you end? Give the answer and one short step.", "response": "16\nAdd 43 to -27."}
+{"prompt": "Calculate 18.5 − 2.8. Just the number, please.", "response": "15.7"}
+{"prompt": "What is 35 − 8 × 2? Just the number, please.", "response": "19"}
+{"prompt": "Divide 26 by 8. Round to two decimal places. Just the number, please.", "response": "3.25"}
+{"prompt": "A pack of 9 identical paintbrushes costs $87.75. What does one paintbrush cost in dollars? Give the answer and one short step.", "response": "9.75\nDivide the total of $87.75 by 9."}
+{"prompt": "A scene begins at second 39 and ends at second 56. A note adds these times. How long is the scene in seconds? Just the number, please.", "response": "17"}
+{"prompt": "Solve for x in 8x − 10 = 62. Just the number, please.", "response": "9"}
+{"prompt": "A coat is $106 before a 45% discount. The discount itself is $47.7. What is the amount to pay in dollars? Give only the number.", "response": "58.3"}
+{"prompt": "Find the median of 30, 31, 45, 73, 36. Give only the number.", "response": "36"}
+{"prompt": "Find 1/3 of 33. Give the answer and one short step.", "response": "11\nDivide 33 by 3 and multiply by 1."}
+{"prompt": "Start at negative 29 and move 54 steps in the positive direction. Where do you end? Give only the number.", "response": "25"}
+{"prompt": "Calculate 21.75 − 3.15. Give only the number.", "response": "18.6"}
+{"prompt": "What is 36 − 9 × 3? Give only the number.", "response": "9"}
+{"prompt": "Divide 29 by 9. Round to two decimal places. Give the answer and one short step.", "response": "3.22\nRound the quotient 29/9 to the nearest hundredth."}
+{"prompt": "A pack of 10 identical paintbrushes costs $102.50. What does one paintbrush cost in dollars? Give only the number.", "response": "10.25"}
+{"prompt": "A scene begins at second 42 and ends at second 60. A note adds these times. How long is the scene in seconds? Give only the number.", "response": "18"}
+{"prompt": "Solve for x in 9x − 11 = 79. Give only the number.", "response": "10"}
+{"prompt": "A coat is $113 before a 12% discount. The discount itself is $13.56. What is the amount to pay in dollars? Write the number only.", "response": "99.44"}
+{"prompt": "Find the median of 24, 33, 16, 59. Give the answer and one short step.", "response": "28.5\nSort the values into 16, 24, 33, 59 and average the two middle values."}
+{"prompt": "Find 2/4 of 48. Write the number only.", "response": "24"}
+{"prompt": "Start at negative 31 and move 65 steps in the positive direction. Where do you end? Write the number only.", "response": "34"}
+{"prompt": "Calculate 25 − 3.5. Write the number only.", "response": "21.5"}
+{"prompt": "What is 37 − 3 × 4? Give the answer and one short step.", "response": "25\nMultiply 3 by 4 first, then subtract that product from 37."}
+{"prompt": "Divide 32 by 10. Round to two decimal places. Write the number only.", "response": "3.20"}
+{"prompt": "A pack of 11 identical paintbrushes costs $118.25. What does one paintbrush cost in dollars? Write the number only.", "response": "10.75"}
+{"prompt": "A scene begins at second 45 and ends at second 64. A note adds these times. How long is the scene in seconds? Write the number only.", "response": "19"}
+{"prompt": "Solve for x in 10x − 12 = 98. Give the answer and one short step.", "response": "11\nAdd 12 to both sides, then divide by 10."}
+{"prompt": "A coat is $120 before a 15% discount. The discount itself is $18. What is the amount to pay in dollars? Give the answer and one short step.", "response": "102\nSubtract the $18 discount from the original $120."}
+{"prompt": "Find the median of 38, 71, 10, 70, 14. Just the number, please.", "response": "38"}
+{"prompt": "Find 1/5 of 65. Just the number, please.", "response": "13"}
+{"prompt": "Start at negative 33 and move 35 steps in the positive direction. Where do you end? Just the number, please.", "response": "2"}
+{"prompt": "Calculate 28.25 − 3.85. Give the answer and one short step.", "response": "24.4\nSubtract 3.85 from 28.25, lining up the decimal points."}
+{"prompt": "What is 38 − 4 × 5? Just the number, please.", "response": "18"}
+{"prompt": "Divide 35 by 11. Round to two decimal places. Just the number, please.", "response": "3.18"}
+{"prompt": "A pack of 12 identical paintbrushes costs $135.00. What does one paintbrush cost in dollars? Just the number, please.", "response": "11.25"}
+{"prompt": "A scene begins at second 48 and ends at second 68. A note adds these times. How long is the scene in seconds? Give the answer and one short step.", "response": "20\nSubtract the start time 48 from the end time 68."}
+{"prompt": "Solve for x in 11x − 5 = 127. Just the number, please.", "response": "12"}
+{"prompt": "A coat is $127 before a 18% discount. The discount itself is $22.86. What is the amount to pay in dollars? Give only the number.", "response": "104.14"}
+{"prompt": "Find the median of 78, 70, 46, 63. Give only the number.", "response": "66.5"}
+{"prompt": "Find 5/6 of 84. Give only the number.", "response": "70"}
+{"prompt": "Start at negative 35 and move 46 steps in the positive direction. Where do you end? Give the answer and one short step.", "response": "11\nAdd 46 to -35."}
+{"prompt": "Calculate 31.5 − 4.2. Give only the number.", "response": "27.3"}
+{"prompt": "What is 39 − 5 × 6? Give only the number.", "response": "9"}
+{"prompt": "Divide 38 by 3. Round to two decimal places. Give only the number.", "response": "12.67"}
+{"prompt": "A pack of 13 identical paintbrushes costs $152.75. What does one paintbrush cost in dollars? Give the answer and one short step.", "response": "11.75\nDivide the total of $152.75 by 13."}
+{"prompt": "A scene begins at second 51 and ends at second 72. A note adds these times. How long is the scene in seconds? Give only the number.", "response": "21"}
+{"prompt": "Solve for x in 3x − 6 = 33. Give only the number.", "response": "13"}
+{"prompt": "A coat is $134 before a 25% discount. The discount itself is $33.5. What is the amount to pay in dollars? Write the number only.", "response": "100.5"}
+{"prompt": "Find the median of 49, 52, 67, 61, 53. Write the number only.", "response": "53"}
+{"prompt": "Find 5/7 of 105. Give the answer and one short step.", "response": "75\nDivide 105 by 7 and multiply by 5."}
+{"prompt": "Start at negative 37 and move 57 steps in the positive direction. Where do you end? Write the number only.", "response": "20"}
+{"prompt": "Calculate 34.75 − 4.55. Write the number only.", "response": "30.2"}
+{"prompt": "What is 40 − 6 × 2? Write the number only.", "response": "28"}
+{"prompt": "Divide 41 by 4. Round to two decimal places. Give the answer and one short step.", "response": "10.25\nRound the quotient 41/4 to the nearest hundredth."}
+{"prompt": "A pack of 14 identical paintbrushes costs $171.50. What does one paintbrush cost in dollars? Write the number only.", "response": "12.25"}
+{"prompt": "A scene begins at second 54 and ends at second 76. A note adds these times. How long is the scene in seconds? Write the number only.", "response": "22"}
+{"prompt": "Solve for x in 4x − 7 = 49. Write the number only.", "response": "14"}
+{"prompt": "A coat is $141 before a 28% discount. The discount itself is $39.48. What is the amount to pay in dollars? Just the number, please.", "response": "101.52"}
+{"prompt": "Find the median of 78, 37, 56, 93. Give the answer and one short step.", "response": "67\nSort the values into 37, 56, 78, 93 and average the two middle values."}
+{"prompt": "Find 5/8 of 128. Just the number, please.", "response": "80"}
+{"prompt": "Start at negative 39 and move 68 steps in the positive direction. Where do you end? Just the number, please.", "response": "29"}
+{"prompt": "Calculate 38 − 4.9. Just the number, please.", "response": "33.1"}
+{"prompt": "What is 41 − 7 × 3? Give the answer and one short step.", "response": "20\nMultiply 7 by 3 first, then subtract that product from 41."}
+{"prompt": "Divide 44 by 5. Round to two decimal places. Just the number, please.", "response": "8.80"}
+{"prompt": "A pack of 15 identical paintbrushes costs $191.25. What does one paintbrush cost in dollars? Just the number, please.", "response": "12.75"}
+{"prompt": "A scene begins at second 57 and ends at second 80. A note adds these times. How long is the scene in seconds? Just the number, please.", "response": "23"}
+{"prompt": "Solve for x in 5x − 8 = 67. Give the answer and one short step.", "response": "15\nAdd 8 to both sides, then divide by 5."}
+{"prompt": "A coat is $148 before a 35% discount. The discount itself is $51.8. What is the amount to pay in dollars? Give the answer and one short step.", "response": "96.2\nSubtract the $51.8 discount from the original $148."}
+{"prompt": "Find the median of 92, 11, 29, 63, 76. Give only the number.", "response": "63"}
+{"prompt": "Find 1/3 of 51. Give only the number.", "response": "17"}
+{"prompt": "Start at negative 41 and move 38 steps in the positive direction. Where do you end? Give only the number.", "response": "-3"}
+{"prompt": "Calculate 41.25 − 5.25. Give the answer and one short step.", "response": "36\nSubtract 5.25 from 41.25, lining up the decimal points."}
+{"prompt": "What is 42 − 8 × 4? Give only the number.", "response": "10"}
+{"prompt": "Divide 47 by 6. Round to two decimal places. Give only the number.", "response": "7.83"}
+{"prompt": "A pack of 16 identical paintbrushes costs $212.00. What does one paintbrush cost in dollars? Give only the number.", "response": "13.25"}
+{"prompt": "A scene begins at second 60 and ends at second 84. A note adds these times. How long is the scene in seconds? Give the answer and one short step.", "response": "24\nSubtract the start time 60 from the end time 84."}
+{"prompt": "Solve for x in 6x − 9 = 87. Give only the number.", "response": "16"}
+{"prompt": "A coat is $155 before a 45% discount. The discount itself is $69.75. What is the amount to pay in dollars? Write the number only.", "response": "85.25"}
+{"prompt": "Find the median of 43, 29, 64, 35. Write the number only.", "response": "39"}
+{"prompt": "Find 2/4 of 72. Write the number only.", "response": "36"}
+{"prompt": "Start at negative 43 and move 49 steps in the positive direction. Where do you end? Give the answer and one short step.", "response": "6\nAdd 49 to -43."}
+{"prompt": "Calculate 44.5 − 5.6. Write the number only.", "response": "38.9"}
+{"prompt": "What is 43 − 9 × 5? Write the number only.", "response": "-2"}
+{"prompt": "Divide 50 by 7. Round to two decimal places. Write the number only.", "response": "7.14"}
+{"prompt": "A pack of 17 identical paintbrushes costs $233.75. What does one paintbrush cost in dollars? Give the answer and one short step.", "response": "13.75\nDivide the total of $233.75 by 17."}
+{"prompt": "A scene begins at second 63 and ends at second 88. A note adds these times. How long is the scene in seconds? Write the number only.", "response": "25"}
+{"prompt": "Solve for x in 7x − 10 = 109. Write the number only.", "response": "17"}
+{"prompt": "A coat is $162 before a 12% discount. The discount itself is $19.44. What is the amount to pay in dollars? Just the number, please.", "response": "142.56"}
+{"prompt": "Find the median of 28, 14, 81, 46, 17. Just the number, please.", "response": "28"}
+{"prompt": "Find 3/5 of 95. Give the answer and one short step.", "response": "57\nDivide 95 by 5 and multiply by 3."}
+{"prompt": "Start at negative 45 and move 60 steps in the positive direction. Where do you end? Just the number, please.", "response": "15"}
+{"prompt": "Calculate 47.75 − 5.95. Just the number, please.", "response": "41.8"}
+{"prompt": "What is 44 − 3 × 6? Just the number, please.", "response": "26"}
+{"prompt": "Divide 53 by 8. Round to two decimal places. Give the answer and one short step.", "response": "6.62\nRound the quotient 53/8 to the nearest hundredth."}
+{"prompt": "A pack of 18 identical paintbrushes costs $256.50. What does one paintbrush cost in dollars? Just the number, please.", "response": "14.25"}
+{"prompt": "A scene begins at second 66 and ends at second 92. A note adds these times. How long is the scene in seconds? Just the number, please.", "response": "26"}
+{"prompt": "Solve for x in 8x − 11 = 133. Just the number, please.", "response": "18"}
+{"prompt": "A coat is $169 before a 15% discount. The discount itself is $25.35. What is the amount to pay in dollars? Give only the number.", "response": "143.65"}
+{"prompt": "Find the median of 23, 20, 12, 66. Give the answer and one short step.", "response": "21.5\nSort the values into 12, 20, 23, 66 and average the two middle values."}
+{"prompt": "Find 1/6 of 120. Give only the number.", "response": "20"}
+{"prompt": "Start at negative 47 and move 30 steps in the positive direction. Where do you end? Give only the number.", "response": "-17"}
+{"prompt": "Calculate 51 − 6.3. Give only the number.", "response": "44.7"}
+{"prompt": "What is 45 − 4 × 2? Give the answer and one short step.", "response": "37\nMultiply 4 by 2 first, then subtract that product from 45."}
+{"prompt": "Divide 56 by 9. Round to two decimal places. Give only the number.", "response": "6.22"}
+{"prompt": "A pack of 19 identical paintbrushes costs $280.25. What does one paintbrush cost in dollars? Give only the number.", "response": "14.75"}
+{"prompt": "A scene begins at second 69 and ends at second 96. A note adds these times. How long is the scene in seconds? Give only the number.", "response": "27"}
+{"prompt": "Solve for x in 9x − 12 = 159. Give the answer and one short step.", "response": "19\nAdd 12 to both sides, then divide by 9."}
+{"prompt": "A coat is $176 before a 18% discount. The discount itself is $31.68. What is the amount to pay in dollars? Give the answer and one short step.", "response": "144.32\nSubtract the $31.68 discount from the original $176."}
+{"prompt": "Find the median of 55, 47, 69, 43, 89. Write the number only.", "response": "55"}
+{"prompt": "Find 5/7 of 147. Write the number only.", "response": "105"}
+{"prompt": "Start at negative 49 and move 41 steps in the positive direction. Where do you end? Write the number only.", "response": "-8"}
+{"prompt": "Calculate 54.25 − 6.65. Give the answer and one short step.", "response": "47.6\nSubtract 6.65 from 54.25, lining up the decimal points."}
+{"prompt": "What is 46 − 5 × 3? Write the number only.", "response": "31"}
+{"prompt": "Divide 59 by 10. Round to two decimal places. Write the number only.", "response": "5.90"}
+{"prompt": "A pack of 20 identical paintbrushes costs $305.00. What does one paintbrush cost in dollars? Write the number only.", "response": "15.25"}
+{"prompt": "A scene begins at second 72 and ends at second 100. A note adds these times. How long is the scene in seconds? Give the answer and one short step.", "response": "28\nSubtract the start time 72 from the end time 100."}
+{"prompt": "Solve for x in 10x − 5 = 195. Write the number only.", "response": "20"}
+{"prompt": "A coat is $183 before a 25% discount. The discount itself is $45.75. What is the amount to pay in dollars? Just the number, please.", "response": "137.25"}
+{"prompt": "Find the median of 52, 43, 57, 20. Just the number, please.", "response": "47.5"}
+{"prompt": "Find 4/8 of 176. Just the number, please.", "response": "88"}
+{"prompt": "Start at negative 51 and move 52 steps in the positive direction. Where do you end? Give the answer and one short step.", "response": "1\nAdd 52 to -51."}
+{"prompt": "Calculate 57.5 − 7. Just the number, please.", "response": "50.5"}
+{"prompt": "What is 47 − 6 × 4? Just the number, please.", "response": "23"}
+{"prompt": "Divide 62 by 11. Round to two decimal places. Just the number, please.", "response": "5.64"}
+{"prompt": "A pack of 21 identical paintbrushes costs $330.75. What does one paintbrush cost in dollars? Give the answer and one short step.", "response": "15.75\nDivide the total of $330.75 by 21."}
+{"prompt": "A scene begins at second 75 and ends at second 104. A note adds these times. How long is the scene in seconds? Just the number, please.", "response": "29"}
+{"prompt": "Solve for x in 11x − 6 = 225. Just the number, please.", "response": "21"}
+{"prompt": "A coat is $190 before a 28% discount. The discount itself is $53.2. What is the amount to pay in dollars? Give only the number.", "response": "136.8"}
+{"prompt": "Find the median of 16, 42, 83, 57, 33. Give only the number.", "response": "42"}
+{"prompt": "Find 1/3 of 69. Give the answer and one short step.", "response": "23\nDivide 69 by 3 and multiply by 1."}
+{"prompt": "Start at negative 53 and move 63 steps in the positive direction. Where do you end? Give only the number.", "response": "10"}
+{"prompt": "Calculate 60.75 − 7.35. Give only the number.", "response": "53.4"}
+{"prompt": "What is 48 − 7 × 5? Give only the number.", "response": "13"}
+{"prompt": "Divide 65 by 3. Round to two decimal places. Give the answer and one short step.", "response": "21.67\nRound the quotient 65/3 to the nearest hundredth."}
+{"prompt": "A pack of 22 identical paintbrushes costs $357.50. What does one paintbrush cost in dollars? Give only the number.", "response": "16.25"}
+{"prompt": "A scene begins at second 78 and ends at second 108. A note adds these times. How long is the scene in seconds? Give only the number.", "response": "30"}
+{"prompt": "Solve for x in 3x − 7 = 59. Give only the number.", "response": "22"}
+{"prompt": "A coat is $197 before a 35% discount. The discount itself is $68.95. What is the amount to pay in dollars? Write the number only.", "response": "128.05"}
+{"prompt": "Find the median of 75, 22, 62, 33. Give the answer and one short step.", "response": "47.5\nSort the values into 22, 33, 62, 75 and average the two middle values."}
+{"prompt": "Find 2/4 of 96. Write the number only.", "response": "48"}
+{"prompt": "Start at negative 55 and move 33 steps in the positive direction. Where do you end? Write the number only.", "response": "-22"}
+{"prompt": "Calculate 64 − 7.7. Write the number only.", "response": "56.3"}
+{"prompt": "What is 49 − 8 × 6? Give the answer and one short step.", "response": "1\nMultiply 8 by 6 first, then subtract that product from 49."}
+{"prompt": "Divide 68 by 4. Round to two decimal places. Write the number only.", "response": "17.00"}
+{"prompt": "A pack of 23 identical paintbrushes costs $385.25. What does one paintbrush cost in dollars? Write the number only.", "response": "16.75"}
+{"prompt": "A scene begins at second 81 and ends at second 112. A note adds these times. How long is the scene in seconds? Write the number only.", "response": "31"}
+{"prompt": "Solve for x in 4x − 8 = 84. Give the answer and one short step.", "response": "23\nAdd 8 to both sides, then divide by 4."}
+{"prompt": "How many centimeters are in 0.061 meters? Give just the number.", "response": "6.1"}
+{"prompt": "How many centimeters are in 0.061? Give just the number if possible.", "response": "What unit is the starting length in?"}
+{"prompt": "How many seconds is 0.335 minutes? Reply with only the number.", "response": "20.1"}
+{"prompt": "How many seconds is 0.335? Reply with the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "What is -18.35°C in Fahrenheit? Only give the number.", "response": "-1.03"}
+{"prompt": "What is -18.35 in Fahrenheit? Only give the number if you know the original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many bytes does a 0.109375 MiB file contain? Digits only.", "response": "114688"}
+{"prompt": "How many bytes are in 0.109375? The file size has no unit. Digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters are in 0.275 UK imperial gallons? Round to two decimal places.", "response": "1.25 L"}
+{"prompt": "How many liters are in 0.275 gallons? The volume system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many centimeters are in 0.104 meters? Give just the number.", "response": "10.4"}
+{"prompt": "How many centimeters are in 0.104? Give just the number if possible.", "response": "What unit is the starting length in?"}
+{"prompt": "How many seconds is 0.75 minutes? Reply with only the number.", "response": "45"}
+{"prompt": "How many seconds is 0.75? Reply with the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "What is -16.6°C in Fahrenheit? Only give the number.", "response": "2.12"}
+{"prompt": "What is -16.6 in Fahrenheit? Only give the number if you know the original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many bytes does a 0.52 MB file contain? Digits only.", "response": "520000"}
+{"prompt": "How many bytes are in 0.52? The file size has no unit. Digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters are in 0.57 UK imperial gallons? Round to two decimal places.", "response": "2.59 L"}
+{"prompt": "How many liters are in 0.57 gallons? The volume system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many centimeters are in 0.147 meters? Give just the number.", "response": "14.7"}
+{"prompt": "How many centimeters are in 0.147? Give just the number if possible.", "response": "What unit is the starting length in?"}
+{"prompt": "How many seconds is 1.165 minutes? Reply with only the number.", "response": "69.9"}
+{"prompt": "How many seconds is 1.165? Reply with the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "What is -14.85°C in Fahrenheit? Only give the number.", "response": "5.27"}
+{"prompt": "What is -14.85 in Fahrenheit? Only give the number if you know the original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many bytes does a 0.765625 MiB file contain? Digits only.", "response": "802816"}
+{"prompt": "How many bytes are in 0.765625? The file size has no unit. Digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters are in 0.865 UK imperial gallons? Round to two decimal places.", "response": "3.93 L"}
+{"prompt": "How many liters are in 0.865 gallons? The volume system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many centimeters are in 0.19 meters? Give just the number.", "response": "19"}
+{"prompt": "How many centimeters are in 0.19? Give just the number if possible.", "response": "What unit is the starting length in?"}
+{"prompt": "How many seconds is 1.58 minutes? Reply with only the number.", "response": "94.8"}
+{"prompt": "How many seconds is 1.58? Reply with the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "What is -13.1°C in Fahrenheit? Only give the number.", "response": "8.42"}
+{"prompt": "What is -13.1 in Fahrenheit? Only give the number if you know the original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many bytes does a 1.26 MB file contain? Digits only.", "response": "1260000"}
+{"prompt": "How many bytes are in 1.26? The file size has no unit. Digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters are in 1.16 UK imperial gallons? Round to two decimal places.", "response": "5.27 L"}
+{"prompt": "How many liters are in 1.16 gallons? The volume system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many centimeters are in 0.233 meters? Give just the number.", "response": "23.3"}
+{"prompt": "How many centimeters are in 0.233? Give just the number if possible.", "response": "What unit is the starting length in?"}
+{"prompt": "How many seconds is 1.995 minutes? Reply with only the number.", "response": "119.7"}
+{"prompt": "How many seconds is 1.995? Reply with the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "What is -11.35°C in Fahrenheit? Only give the number.", "response": "11.57"}
+{"prompt": "What is -11.35 in Fahrenheit? Only give the number if you know the original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many bytes does a 1.421875 MiB file contain? Digits only.", "response": "1490944"}
+{"prompt": "How many bytes are in 1.421875? The file size has no unit. Digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters are in 1.455 UK imperial gallons? Round to two decimal places.", "response": "6.61 L"}
+{"prompt": "How many liters are in 1.455 gallons? The volume system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many centimeters are in 0.276 meters? Give just the number.", "response": "27.6"}
+{"prompt": "How many centimeters are in 0.276? Give just the number if possible.", "response": "What unit is the starting length in?"}
+{"prompt": "How many seconds is 2.41 minutes? Reply with only the number.", "response": "144.6"}
+{"prompt": "How many seconds is 2.41? Reply with the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "What is -9.6°C in Fahrenheit? Only give the number.", "response": "14.72"}
+{"prompt": "What is -9.6 in Fahrenheit? Only give the number if you know the original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many bytes does a 2 MB file contain? Digits only.", "response": "2000000"}
+{"prompt": "How many bytes are in 2? The file size has no unit. Digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters are in 1.75 UK imperial gallons? Round to two decimal places.", "response": "7.96 L"}
+{"prompt": "How many liters are in 1.75 gallons? The volume system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many centimeters are in 0.319 meters? Give just the number.", "response": "31.9"}
+{"prompt": "How many centimeters are in 0.319? Give just the number if possible.", "response": "What unit is the starting length in?"}
+{"prompt": "How many seconds is 2.825 minutes? Reply with only the number.", "response": "169.5"}
+{"prompt": "How many seconds is 2.825? Reply with the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "What is -7.85°C in Fahrenheit? Only give the number.", "response": "17.87"}
+{"prompt": "What is -7.85 in Fahrenheit? Only give the number if you know the original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many bytes does a 2.078125 MiB file contain? Digits only.", "response": "2179072"}
+{"prompt": "How many bytes are in 2.078125? The file size has no unit. Digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters are in 2.045 UK imperial gallons? Round to two decimal places.", "response": "9.30 L"}
+{"prompt": "How many liters are in 2.045 gallons? The volume system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many centimeters are in 0.362 meters? Give just the number.", "response": "36.2"}
+{"prompt": "How many centimeters are in 0.362? Give just the number if possible.", "response": "What unit is the starting length in?"}
+{"prompt": "How many seconds is 3.24 minutes? Reply with only the number.", "response": "194.4"}
+{"prompt": "How many seconds is 3.24? Reply with the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "What is -6.1°C in Fahrenheit? Only give the number.", "response": "21.02"}
+{"prompt": "What is -6.1 in Fahrenheit? Only give the number if you know the original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many bytes does a 2.74 MB file contain? Digits only.", "response": "2740000"}
+{"prompt": "How many bytes are in 2.74? The file size has no unit. Digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters are in 2.34 UK imperial gallons? Round to two decimal places.", "response": "10.64 L"}
+{"prompt": "How many liters are in 2.34 gallons? The volume system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many centimeters are in 0.405 meters? Give just the number.", "response": "40.5"}
+{"prompt": "How many centimeters are in 0.405? Give just the number if possible.", "response": "What unit is the starting length in?"}
+{"prompt": "How many seconds is 3.655 minutes? Reply with only the number.", "response": "219.3"}
+{"prompt": "How many seconds is 3.655? Reply with the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "What is -4.35°C in Fahrenheit? Only give the number.", "response": "24.17"}
+{"prompt": "What is -4.35 in Fahrenheit? Only give the number if you know the original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many bytes does a 2.734375 MiB file contain? Digits only.", "response": "2867200"}
+{"prompt": "How many bytes are in 2.734375? The file size has no unit. Digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters are in 2.635 UK imperial gallons? Round to two decimal places.", "response": "11.98 L"}
+{"prompt": "How many liters are in 2.635 gallons? The volume system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many centimeters are in 0.448 meters? Give just the number.", "response": "44.8"}
+{"prompt": "How many centimeters are in 0.448? Give just the number if possible.", "response": "What unit is the starting length in?"}
+{"prompt": "How many seconds is 4.07 minutes? Reply with only the number.", "response": "244.2"}
+{"prompt": "How many seconds is 4.07? Reply with the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "What is -2.6°C in Fahrenheit? Only give the number.", "response": "27.32"}
+{"prompt": "What is -2.6 in Fahrenheit? Only give the number if you know the original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many bytes does a 3.48 MB file contain? Digits only.", "response": "3480000"}
+{"prompt": "How many bytes are in 3.48? The file size has no unit. Digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters are in 2.93 UK imperial gallons? Round to two decimal places.", "response": "13.32 L"}
+{"prompt": "How many liters are in 2.93 gallons? The volume system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many centimeters are in 0.491 meters? Give just the number.", "response": "49.1"}
+{"prompt": "How many centimeters are in 0.491? Give just the number if possible.", "response": "What unit is the starting length in?"}
+{"prompt": "How many seconds is 4.485 minutes? Reply with only the number.", "response": "269.1"}
+{"prompt": "How many seconds is 4.485? Reply with the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "What is -0.85°C in Fahrenheit? Only give the number.", "response": "30.47"}
+{"prompt": "What is -0.85 in Fahrenheit? Only give the number if you know the original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many bytes does a 3.390625 MiB file contain? Digits only.", "response": "3555328"}
+{"prompt": "How many bytes are in 3.390625? The file size has no unit. Digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters are in 3.225 UK imperial gallons? Round to two decimal places.", "response": "14.66 L"}
+{"prompt": "How many liters are in 3.225 gallons? The volume system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many centimeters are in 0.534 meters? Give just the number.", "response": "53.4"}
+{"prompt": "How many centimeters are in 0.534? Give just the number if possible.", "response": "What unit is the starting length in?"}
+{"prompt": "How many seconds is 4.9 minutes? Reply with only the number.", "response": "294"}
+{"prompt": "How many seconds is 4.9? Reply with the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "What is 0.9°C in Fahrenheit? Only give the number.", "response": "33.62"}
+{"prompt": "What is 0.9 in Fahrenheit? Only give the number if you know the original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many bytes does a 4.22 MB file contain? Digits only.", "response": "4220000"}
+{"prompt": "How many bytes are in 4.22? The file size has no unit. Digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters are in 3.52 UK imperial gallons? Round to two decimal places.", "response": "16.00 L"}
+{"prompt": "How many liters are in 3.52 gallons? The volume system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many centimeters are in 0.577 meters? Give just the number.", "response": "57.7"}
+{"prompt": "How many centimeters are in 0.577? Give just the number if possible.", "response": "What unit is the starting length in?"}
+{"prompt": "How many seconds is 5.315 minutes? Reply with only the number.", "response": "318.9"}
+{"prompt": "How many seconds is 5.315? Reply with the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "What is 2.65°C in Fahrenheit? Only give the number.", "response": "36.77"}
+{"prompt": "What is 2.65 in Fahrenheit? Only give the number if you know the original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many bytes does a 4.046875 MiB file contain? Digits only.", "response": "4243456"}
+{"prompt": "How many bytes are in 4.046875? The file size has no unit. Digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters are in 3.815 UK imperial gallons? Round to two decimal places.", "response": "17.34 L"}
+{"prompt": "How many liters are in 3.815 gallons? The volume system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many centimeters are in 0.62 meters? Give just the number.", "response": "62"}
+{"prompt": "How many centimeters are in 0.62? Give just the number if possible.", "response": "What unit is the starting length in?"}
+{"prompt": "How many seconds is 5.73 minutes? Reply with only the number.", "response": "343.8"}
+{"prompt": "How many seconds is 5.73? Reply with the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "What is 4.4°C in Fahrenheit? Only give the number.", "response": "39.92"}
+{"prompt": "What is 4.4 in Fahrenheit? Only give the number if you know the original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many bytes does a 4.96 MB file contain? Digits only.", "response": "4960000"}
+{"prompt": "How many bytes are in 4.96? The file size has no unit. Digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters are in 4.11 UK imperial gallons? Round to two decimal places.", "response": "18.68 L"}
+{"prompt": "How many liters are in 4.11 gallons? The volume system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many centimeters are in 0.663 meters? Give just the number.", "response": "66.3"}
+{"prompt": "How many centimeters are in 0.663? Give just the number if possible.", "response": "What unit is the starting length in?"}
+{"prompt": "How many seconds is 6.145 minutes? Reply with only the number.", "response": "368.7"}
+{"prompt": "How many seconds is 6.145? Reply with the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "What is 6.15°C in Fahrenheit? Only give the number.", "response": "43.07"}
+{"prompt": "What is 6.15 in Fahrenheit? Only give the number if you know the original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many bytes does a 4.703125 MiB file contain? Digits only.", "response": "4931584"}
+{"prompt": "How many bytes are in 4.703125? The file size has no unit. Digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters are in 4.405 UK imperial gallons? Round to two decimal places.", "response": "20.03 L"}
+{"prompt": "How many liters are in 4.405 gallons? The volume system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many centimeters are in 0.706 meters? Give just the number.", "response": "70.6"}
+{"prompt": "How many centimeters are in 0.706? Give just the number if possible.", "response": "What unit is the starting length in?"}
+{"prompt": "How many seconds is 6.56 minutes? Reply with only the number.", "response": "393.6"}
+{"prompt": "How many seconds is 6.56? Reply with the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "What is 7.9°C in Fahrenheit? Only give the number.", "response": "46.22"}
+{"prompt": "What is 7.9 in Fahrenheit? Only give the number if you know the original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many bytes does a 5.7 MB file contain? Digits only.", "response": "5700000"}
+{"prompt": "How many bytes are in 5.7? The file size has no unit. Digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters are in 4.7 UK imperial gallons? Round to two decimal places.", "response": "21.37 L"}
+{"prompt": "How many liters are in 4.7 gallons? The volume system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many centimeters are in 0.749 meters? Give just the number.", "response": "74.9"}
+{"prompt": "How many centimeters are in 0.749? Give just the number if possible.", "response": "What unit is the starting length in?"}
+{"prompt": "How many seconds is 6.975 minutes? Reply with only the number.", "response": "418.5"}
+{"prompt": "How many seconds is 6.975? Reply with the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "What is 9.65°C in Fahrenheit? Only give the number.", "response": "49.37"}
+{"prompt": "What is 9.65 in Fahrenheit? Only give the number if you know the original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many bytes does a 5.359375 MiB file contain? Digits only.", "response": "5619712"}
+{"prompt": "How many bytes are in 5.359375? The file size has no unit. Digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters are in 4.995 UK imperial gallons? Round to two decimal places.", "response": "22.71 L"}
+{"prompt": "How many liters are in 4.995 gallons? The volume system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many centimeters are in 0.792 meters? Give just the number.", "response": "79.2"}
+{"prompt": "How many centimeters are in 0.792? Give just the number if possible.", "response": "What unit is the starting length in?"}
+{"prompt": "How many seconds is 7.39 minutes? Reply with only the number.", "response": "443.4"}
+{"prompt": "How many seconds is 7.39? Reply with the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "What is 11.4°C in Fahrenheit? Only give the number.", "response": "52.52"}
+{"prompt": "What is 11.4 in Fahrenheit? Only give the number if you know the original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many bytes does a 6.44 MB file contain? Digits only.", "response": "6440000"}
+{"prompt": "How many bytes are in 6.44? The file size has no unit. Digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters are in 5.29 UK imperial gallons? Round to two decimal places.", "response": "24.05 L"}
+{"prompt": "How many liters are in 5.29 gallons? The volume system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many centimeters are in 0.835 meters? Give just the number.", "response": "83.5"}
+{"prompt": "How many centimeters are in 0.835? Give just the number if possible.", "response": "What unit is the starting length in?"}
+{"prompt": "How many seconds is 7.805 minutes? Reply with only the number.", "response": "468.3"}
+{"prompt": "How many seconds is 7.805? Reply with the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "What is 13.15°C in Fahrenheit? Only give the number.", "response": "55.67"}
+{"prompt": "What is 13.15 in Fahrenheit? Only give the number if you know the original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many bytes does a 6.015625 MiB file contain? Digits only.", "response": "6307840"}
+{"prompt": "How many bytes are in 6.015625? The file size has no unit. Digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters are in 5.585 UK imperial gallons? Round to two decimal places.", "response": "25.39 L"}
+{"prompt": "How many liters are in 5.585 gallons? The volume system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many centimeters are in 0.878 meters? Give just the number.", "response": "87.8"}
+{"prompt": "How many centimeters are in 0.878? Give just the number if possible.", "response": "What unit is the starting length in?"}
+{"prompt": "How many seconds is 8.22 minutes? Reply with only the number.", "response": "493.2"}
+{"prompt": "How many seconds is 8.22? Reply with the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "What is 14.9°C in Fahrenheit? Only give the number.", "response": "58.82"}
+{"prompt": "What is 14.9 in Fahrenheit? Only give the number if you know the original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many bytes does a 7.18 MB file contain? Digits only.", "response": "7180000"}
+{"prompt": "How many bytes are in 7.18? The file size has no unit. Digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters are in 5.88 UK imperial gallons? Round to two decimal places.", "response": "26.73 L"}
+{"prompt": "How many liters are in 5.88 gallons? The volume system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many centimeters are in 0.921 meters? Give just the number.", "response": "92.1"}
+{"prompt": "How many centimeters are in 0.921? Give just the number if possible.", "response": "What unit is the starting length in?"}
+{"prompt": "How many seconds is 8.635 minutes? Reply with only the number.", "response": "518.1"}
+{"prompt": "How many seconds is 8.635? Reply with the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "What is 16.65°C in Fahrenheit? Only give the number.", "response": "61.97"}
+{"prompt": "What is 16.65 in Fahrenheit? Only give the number if you know the original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many bytes does a 6.671875 MiB file contain? Digits only.", "response": "6995968"}
+{"prompt": "How many bytes are in 6.671875? The file size has no unit. Digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters are in 6.175 UK imperial gallons? Round to two decimal places.", "response": "28.07 L"}
+{"prompt": "How many liters are in 6.175 gallons? The volume system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many centimeters are in 0.964 meters? Give just the number.", "response": "96.4"}
+{"prompt": "How many centimeters are in 0.964? Give just the number if possible.", "response": "What unit is the starting length in?"}
+{"prompt": "How many seconds is 9.05 minutes? Reply with only the number.", "response": "543"}
+{"prompt": "How many seconds is 9.05? Reply with the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "What is 18.4°C in Fahrenheit? Only give the number.", "response": "65.12"}
+{"prompt": "What is 18.4 in Fahrenheit? Only give the number if you know the original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many bytes does a 7.92 MB file contain? Digits only.", "response": "7920000"}
+{"prompt": "How many bytes are in 7.92? The file size has no unit. Digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters are in 6.47 UK imperial gallons? Round to two decimal places.", "response": "29.41 L"}
+{"prompt": "How many liters are in 6.47 gallons? The volume system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many centimeters are in 1.007 meters? Give just the number.", "response": "100.7"}
+{"prompt": "How many centimeters are in 1.007? Give just the number if possible.", "response": "What unit is the starting length in?"}
+{"prompt": "How many seconds is 9.465 minutes? Reply with only the number.", "response": "567.9"}
+{"prompt": "How many seconds is 9.465? Reply with the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "What is 20.15°C in Fahrenheit? Only give the number.", "response": "68.27"}
+{"prompt": "What is 20.15 in Fahrenheit? Only give the number if you know the original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many bytes does a 7.328125 MiB file contain? Digits only.", "response": "7684096"}
+{"prompt": "How many bytes are in 7.328125? The file size has no unit. Digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters are in 6.765 UK imperial gallons? Round to two decimal places.", "response": "30.75 L"}
+{"prompt": "How many liters are in 6.765 gallons? The volume system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many centimeters are in 1.05 meters? Give just the number.", "response": "105"}
+{"prompt": "How many centimeters are in 1.05? Give just the number if possible.", "response": "What unit is the starting length in?"}
+{"prompt": "How many seconds is 9.88 minutes? Reply with only the number.", "response": "592.8"}
+{"prompt": "How many seconds is 9.88? Reply with the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "What is 21.9°C in Fahrenheit? Only give the number.", "response": "71.42"}
+{"prompt": "What is 21.9 in Fahrenheit? Only give the number if you know the original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many bytes does a 8.66 MB file contain? Digits only.", "response": "8660000"}
+{"prompt": "How many bytes are in 8.66? The file size has no unit. Digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters are in 7.06 UK imperial gallons? Round to two decimal places.", "response": "32.10 L"}
+{"prompt": "How many liters are in 7.06 gallons? The volume system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "How many centimeters are in 1.093 meters? Give just the number.", "response": "109.3"}
+{"prompt": "How many centimeters are in 1.093? Give just the number if possible.", "response": "What unit is the starting length in?"}
+{"prompt": "How many seconds is 10.295 minutes? Reply with only the number.", "response": "617.7"}
+{"prompt": "How many seconds is 10.295? Reply with the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "What is 23.65°C in Fahrenheit? Only give the number.", "response": "74.57"}
+{"prompt": "What is 23.65 in Fahrenheit? Only give the number if you know the original scale.", "response": "What is the starting temperature scale?"}
+{"prompt": "How many bytes does a 7.984375 MiB file contain? Digits only.", "response": "8372224"}
+{"prompt": "How many bytes are in 7.984375? The file size has no unit. Digits only.", "response": "What is the starting data unit?"}
+{"prompt": "How many liters are in 7.355 UK imperial gallons? Round to two decimal places.", "response": "33.44 L"}
+{"prompt": "How many liters are in 7.355 gallons? The volume system is missing.", "response": "Do you mean U.S. liquid gallons or UK imperial gallons?"}
+{"prompt": "The town library moved its practice from Monday to Friday. All 13 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The town library moved its practice from Monday to Friday, and all 13 reservations remain valid."}
+{"prompt": "The town library proposed a practice with 13 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The town library proposed a practice with 13 seats, and approval is still pending."}
+{"prompt": "A club collected 13 books on Monday and gave 5 to the town library. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 13 books on Monday and gave 5 to the town library."}
+{"prompt": "The town library canceled its Friday practice. The announcement gives no reason. Summarize this in one sentence.", "response": "The town library canceled its Friday practice without giving a reason."}
+{"prompt": "My note says the town library will host a practice on Friday, with 13 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the town library will host a practice on Friday. It lists 13 seats and tickets for $2 each. What does one ticket cost?", "response": "$2."}
+{"prompt": "The school hall moved its practice from Tuesday to Saturday. All 16 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The school hall moved its practice from Tuesday to Saturday, and all 16 reservations remain valid."}
+{"prompt": "The school hall proposed a practice with 16 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The school hall proposed a practice with 16 seats, and approval is still pending."}
+{"prompt": "A club collected 16 books on Tuesday and gave 6 to the school hall. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 16 books on Tuesday and gave 6 to the school hall."}
+{"prompt": "The school hall canceled its Saturday practice. The announcement gives no reason. Summarize this in one sentence.", "response": "The school hall canceled its Saturday practice without giving a reason."}
+{"prompt": "My note says the school hall will host a practice on Saturday, with 16 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the school hall will host a practice on Saturday. It lists 16 seats and tickets for $3 each. What does one ticket cost?", "response": "$3."}
+{"prompt": "The music room moved its practice from Wednesday to Friday. All 19 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The music room moved its practice from Wednesday to Friday, and all 19 reservations remain valid."}
+{"prompt": "The music room proposed a practice with 19 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The music room proposed a practice with 19 seats, and approval is still pending."}
+{"prompt": "A club collected 19 books on Wednesday and gave 7 to the music room. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 19 books on Wednesday and gave 7 to the music room."}
+{"prompt": "The music room canceled its Friday practice. The announcement gives no reason. Summarize this in one sentence.", "response": "The music room canceled its Friday practice without giving a reason."}
+{"prompt": "My note says the music room will host a practice on Friday, with 19 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the music room will host a practice on Friday. It lists 19 seats and tickets for $4 each. What does one ticket cost?", "response": "$4."}
+{"prompt": "The recreation center moved its practice from Thursday to Saturday. All 22 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The recreation center moved its practice from Thursday to Saturday, and all 22 reservations remain valid."}
+{"prompt": "The recreation center proposed a practice with 22 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The recreation center proposed a practice with 22 seats, and approval is still pending."}
+{"prompt": "A club collected 22 books on Thursday and gave 8 to the recreation center. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 22 books on Thursday and gave 8 to the recreation center."}
+{"prompt": "The recreation center canceled its Saturday practice. The announcement gives no reason. Summarize this in one sentence.", "response": "The recreation center canceled its Saturday practice without giving a reason."}
+{"prompt": "My note says the recreation center will host a practice on Saturday, with 22 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the recreation center will host a practice on Saturday. It lists 22 seats and tickets for $5 each. What does one ticket cost?", "response": "$5."}
+{"prompt": "The art studio moved its practice from Monday to Friday. All 25 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The art studio moved its practice from Monday to Friday, and all 25 reservations remain valid."}
+{"prompt": "The art studio proposed a practice with 25 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The art studio proposed a practice with 25 seats, and approval is still pending."}
+{"prompt": "A club collected 25 books on Monday and gave 9 to the art studio. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 25 books on Monday and gave 9 to the art studio."}
+{"prompt": "The art studio canceled its Friday practice. The announcement gives no reason. Summarize this in one sentence.", "response": "The art studio canceled its Friday practice without giving a reason."}
+{"prompt": "My note says the art studio will host a practice on Friday, with 25 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the art studio will host a practice on Friday. It lists 25 seats and tickets for $6 each. What does one ticket cost?", "response": "$6."}
+{"prompt": "The theater moved its practice from Tuesday to Saturday. All 28 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The theater moved its practice from Tuesday to Saturday, and all 28 reservations remain valid."}
+{"prompt": "The theater proposed a practice with 28 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The theater proposed a practice with 28 seats, and approval is still pending."}
+{"prompt": "A club collected 28 books on Tuesday and gave 10 to the theater. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 28 books on Tuesday and gave 10 to the theater."}
+{"prompt": "The theater canceled its Saturday practice. The announcement gives no reason. Summarize this in one sentence.", "response": "The theater canceled its Saturday practice without giving a reason."}
+{"prompt": "My note says the theater will host a practice on Saturday, with 28 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the theater will host a practice on Saturday. It lists 28 seats and tickets for $7 each. What does one ticket cost?", "response": "$7."}
+{"prompt": "The youth center moved its practice from Wednesday to Friday. All 31 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The youth center moved its practice from Wednesday to Friday, and all 31 reservations remain valid."}
+{"prompt": "The youth center proposed a practice with 31 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The youth center proposed a practice with 31 seats, and approval is still pending."}
+{"prompt": "A club collected 31 books on Wednesday and gave 11 to the youth center. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 31 books on Wednesday and gave 11 to the youth center."}
+{"prompt": "The youth center canceled its Friday practice. The announcement gives no reason. Summarize this in one sentence.", "response": "The youth center canceled its Friday practice without giving a reason."}
+{"prompt": "My note says the youth center will host a practice on Friday, with 31 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the youth center will host a practice on Friday. It lists 31 seats and tickets for $8 each. What does one ticket cost?", "response": "$8."}
+{"prompt": "The science club moved its practice from Thursday to Saturday. All 34 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The science club moved its practice from Thursday to Saturday, and all 34 reservations remain valid."}
+{"prompt": "The science club proposed a practice with 34 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The science club proposed a practice with 34 seats, and approval is still pending."}
+{"prompt": "A club collected 34 books on Thursday and gave 12 to the science club. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 34 books on Thursday and gave 12 to the science club."}
+{"prompt": "The science club canceled its Saturday practice. The announcement gives no reason. Summarize this in one sentence.", "response": "The science club canceled its Saturday practice without giving a reason."}
+{"prompt": "My note says the science club will host a practice on Saturday, with 34 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the science club will host a practice on Saturday. It lists 34 seats and tickets for $9 each. What does one ticket cost?", "response": "$9."}
+{"prompt": "The town library moved its workshop from Monday to Friday. All 37 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The town library moved its workshop from Monday to Friday, and all 37 reservations remain valid."}
+{"prompt": "The town library proposed a workshop with 37 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The town library proposed a workshop with 37 seats, and approval is still pending."}
+{"prompt": "A club collected 37 books on Monday and gave 13 to the town library. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 37 books on Monday and gave 13 to the town library."}
+{"prompt": "The town library canceled its Friday workshop. The announcement gives no reason. Summarize this in one sentence.", "response": "The town library canceled its Friday workshop without giving a reason."}
+{"prompt": "My note says the town library will host a workshop on Friday, with 37 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the town library will host a workshop on Friday. It lists 37 seats and tickets for $10 each. What does one ticket cost?", "response": "$10."}
+{"prompt": "The school hall moved its workshop from Tuesday to Saturday. All 40 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The school hall moved its workshop from Tuesday to Saturday, and all 40 reservations remain valid."}
+{"prompt": "The school hall proposed a workshop with 40 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The school hall proposed a workshop with 40 seats, and approval is still pending."}
+{"prompt": "A club collected 40 books on Tuesday and gave 14 to the school hall. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 40 books on Tuesday and gave 14 to the school hall."}
+{"prompt": "The school hall canceled its Saturday workshop. The announcement gives no reason. Summarize this in one sentence.", "response": "The school hall canceled its Saturday workshop without giving a reason."}
+{"prompt": "My note says the school hall will host a workshop on Saturday, with 40 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the school hall will host a workshop on Saturday. It lists 40 seats and tickets for $2 each. What does one ticket cost?", "response": "$2."}
+{"prompt": "The music room moved its workshop from Wednesday to Friday. All 43 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The music room moved its workshop from Wednesday to Friday, and all 43 reservations remain valid."}
+{"prompt": "The music room proposed a workshop with 43 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The music room proposed a workshop with 43 seats, and approval is still pending."}
+{"prompt": "A club collected 43 books on Wednesday and gave 15 to the music room. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 43 books on Wednesday and gave 15 to the music room."}
+{"prompt": "The music room canceled its Friday workshop. The announcement gives no reason. Summarize this in one sentence.", "response": "The music room canceled its Friday workshop without giving a reason."}
+{"prompt": "My note says the music room will host a workshop on Friday, with 43 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the music room will host a workshop on Friday. It lists 43 seats and tickets for $3 each. What does one ticket cost?", "response": "$3."}
+{"prompt": "The recreation center moved its workshop from Thursday to Saturday. All 46 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The recreation center moved its workshop from Thursday to Saturday, and all 46 reservations remain valid."}
+{"prompt": "The recreation center proposed a workshop with 46 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The recreation center proposed a workshop with 46 seats, and approval is still pending."}
+{"prompt": "A club collected 46 books on Thursday and gave 16 to the recreation center. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 46 books on Thursday and gave 16 to the recreation center."}
+{"prompt": "The recreation center canceled its Saturday workshop. The announcement gives no reason. Summarize this in one sentence.", "response": "The recreation center canceled its Saturday workshop without giving a reason."}
+{"prompt": "My note says the recreation center will host a workshop on Saturday, with 46 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the recreation center will host a workshop on Saturday. It lists 46 seats and tickets for $4 each. What does one ticket cost?", "response": "$4."}
+{"prompt": "The art studio moved its workshop from Monday to Friday. All 49 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The art studio moved its workshop from Monday to Friday, and all 49 reservations remain valid."}
+{"prompt": "The art studio proposed a workshop with 49 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The art studio proposed a workshop with 49 seats, and approval is still pending."}
+{"prompt": "A club collected 49 books on Monday and gave 17 to the art studio. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 49 books on Monday and gave 17 to the art studio."}
+{"prompt": "The art studio canceled its Friday workshop. The announcement gives no reason. Summarize this in one sentence.", "response": "The art studio canceled its Friday workshop without giving a reason."}
+{"prompt": "My note says the art studio will host a workshop on Friday, with 49 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the art studio will host a workshop on Friday. It lists 49 seats and tickets for $5 each. What does one ticket cost?", "response": "$5."}
+{"prompt": "The theater moved its workshop from Tuesday to Saturday. All 52 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The theater moved its workshop from Tuesday to Saturday, and all 52 reservations remain valid."}
+{"prompt": "The theater proposed a workshop with 52 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The theater proposed a workshop with 52 seats, and approval is still pending."}
+{"prompt": "A club collected 52 books on Tuesday and gave 18 to the theater. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 52 books on Tuesday and gave 18 to the theater."}
+{"prompt": "The theater canceled its Saturday workshop. The announcement gives no reason. Summarize this in one sentence.", "response": "The theater canceled its Saturday workshop without giving a reason."}
+{"prompt": "My note says the theater will host a workshop on Saturday, with 52 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the theater will host a workshop on Saturday. It lists 52 seats and tickets for $6 each. What does one ticket cost?", "response": "$6."}
+{"prompt": "The youth center moved its workshop from Wednesday to Friday. All 55 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The youth center moved its workshop from Wednesday to Friday, and all 55 reservations remain valid."}
+{"prompt": "The youth center proposed a workshop with 55 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The youth center proposed a workshop with 55 seats, and approval is still pending."}
+{"prompt": "A club collected 55 books on Wednesday and gave 19 to the youth center. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 55 books on Wednesday and gave 19 to the youth center."}
+{"prompt": "The youth center canceled its Friday workshop. The announcement gives no reason. Summarize this in one sentence.", "response": "The youth center canceled its Friday workshop without giving a reason."}
+{"prompt": "My note says the youth center will host a workshop on Friday, with 55 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the youth center will host a workshop on Friday. It lists 55 seats and tickets for $7 each. What does one ticket cost?", "response": "$7."}
+{"prompt": "The science club moved its workshop from Thursday to Saturday. All 58 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The science club moved its workshop from Thursday to Saturday, and all 58 reservations remain valid."}
+{"prompt": "The science club proposed a workshop with 58 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The science club proposed a workshop with 58 seats, and approval is still pending."}
+{"prompt": "A club collected 58 books on Thursday and gave 20 to the science club. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 58 books on Thursday and gave 20 to the science club."}
+{"prompt": "The science club canceled its Saturday workshop. The announcement gives no reason. Summarize this in one sentence.", "response": "The science club canceled its Saturday workshop without giving a reason."}
+{"prompt": "My note says the science club will host a workshop on Saturday, with 58 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the science club will host a workshop on Saturday. It lists 58 seats and tickets for $8 each. What does one ticket cost?", "response": "$8."}
+{"prompt": "The town library moved its show from Monday to Friday. All 61 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The town library moved its show from Monday to Friday, and all 61 reservations remain valid."}
+{"prompt": "The town library proposed a show with 61 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The town library proposed a show with 61 seats, and approval is still pending."}
+{"prompt": "A club collected 61 books on Monday and gave 21 to the town library. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 61 books on Monday and gave 21 to the town library."}
+{"prompt": "The town library canceled its Friday show. The announcement gives no reason. Summarize this in one sentence.", "response": "The town library canceled its Friday show without giving a reason."}
+{"prompt": "My note says the town library will host a show on Friday, with 61 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the town library will host a show on Friday. It lists 61 seats and tickets for $9 each. What does one ticket cost?", "response": "$9."}
+{"prompt": "The school hall moved its show from Tuesday to Saturday. All 64 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The school hall moved its show from Tuesday to Saturday, and all 64 reservations remain valid."}
+{"prompt": "The school hall proposed a show with 64 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The school hall proposed a show with 64 seats, and approval is still pending."}
+{"prompt": "A club collected 64 books on Tuesday and gave 22 to the school hall. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 64 books on Tuesday and gave 22 to the school hall."}
+{"prompt": "The school hall canceled its Saturday show. The announcement gives no reason. Summarize this in one sentence.", "response": "The school hall canceled its Saturday show without giving a reason."}
+{"prompt": "My note says the school hall will host a show on Saturday, with 64 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the school hall will host a show on Saturday. It lists 64 seats and tickets for $10 each. What does one ticket cost?", "response": "$10."}
+{"prompt": "The music room moved its show from Wednesday to Friday. All 67 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The music room moved its show from Wednesday to Friday, and all 67 reservations remain valid."}
+{"prompt": "The music room proposed a show with 67 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The music room proposed a show with 67 seats, and approval is still pending."}
+{"prompt": "A club collected 67 books on Wednesday and gave 23 to the music room. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 67 books on Wednesday and gave 23 to the music room."}
+{"prompt": "The music room canceled its Friday show. The announcement gives no reason. Summarize this in one sentence.", "response": "The music room canceled its Friday show without giving a reason."}
+{"prompt": "My note says the music room will host a show on Friday, with 67 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the music room will host a show on Friday. It lists 67 seats and tickets for $2 each. What does one ticket cost?", "response": "$2."}
+{"prompt": "The recreation center moved its show from Thursday to Saturday. All 70 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The recreation center moved its show from Thursday to Saturday, and all 70 reservations remain valid."}
+{"prompt": "The recreation center proposed a show with 70 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The recreation center proposed a show with 70 seats, and approval is still pending."}
+{"prompt": "A club collected 70 books on Thursday and gave 24 to the recreation center. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 70 books on Thursday and gave 24 to the recreation center."}
+{"prompt": "The recreation center canceled its Saturday show. The announcement gives no reason. Summarize this in one sentence.", "response": "The recreation center canceled its Saturday show without giving a reason."}
+{"prompt": "My note says the recreation center will host a show on Saturday, with 70 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the recreation center will host a show on Saturday. It lists 70 seats and tickets for $3 each. What does one ticket cost?", "response": "$3."}
+{"prompt": "The art studio moved its show from Monday to Friday. All 73 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The art studio moved its show from Monday to Friday, and all 73 reservations remain valid."}
+{"prompt": "The art studio proposed a show with 73 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The art studio proposed a show with 73 seats, and approval is still pending."}
+{"prompt": "A club collected 73 books on Monday and gave 25 to the art studio. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 73 books on Monday and gave 25 to the art studio."}
+{"prompt": "The art studio canceled its Friday show. The announcement gives no reason. Summarize this in one sentence.", "response": "The art studio canceled its Friday show without giving a reason."}
+{"prompt": "My note says the art studio will host a show on Friday, with 73 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the art studio will host a show on Friday. It lists 73 seats and tickets for $4 each. What does one ticket cost?", "response": "$4."}
+{"prompt": "The theater moved its show from Tuesday to Saturday. All 76 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The theater moved its show from Tuesday to Saturday, and all 76 reservations remain valid."}
+{"prompt": "The theater proposed a show with 76 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The theater proposed a show with 76 seats, and approval is still pending."}
+{"prompt": "A club collected 76 books on Tuesday and gave 26 to the theater. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 76 books on Tuesday and gave 26 to the theater."}
+{"prompt": "The theater canceled its Saturday show. The announcement gives no reason. Summarize this in one sentence.", "response": "The theater canceled its Saturday show without giving a reason."}
+{"prompt": "My note says the theater will host a show on Saturday, with 76 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the theater will host a show on Saturday. It lists 76 seats and tickets for $5 each. What does one ticket cost?", "response": "$5."}
+{"prompt": "The youth center moved its show from Wednesday to Friday. All 79 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The youth center moved its show from Wednesday to Friday, and all 79 reservations remain valid."}
+{"prompt": "The youth center proposed a show with 79 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The youth center proposed a show with 79 seats, and approval is still pending."}
+{"prompt": "A club collected 79 books on Wednesday and gave 27 to the youth center. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 79 books on Wednesday and gave 27 to the youth center."}
+{"prompt": "The youth center canceled its Friday show. The announcement gives no reason. Summarize this in one sentence.", "response": "The youth center canceled its Friday show without giving a reason."}
+{"prompt": "My note says the youth center will host a show on Friday, with 79 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the youth center will host a show on Friday. It lists 79 seats and tickets for $6 each. What does one ticket cost?", "response": "$6."}
+{"prompt": "The science club moved its show from Thursday to Saturday. All 82 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The science club moved its show from Thursday to Saturday, and all 82 reservations remain valid."}
+{"prompt": "The science club proposed a show with 82 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The science club proposed a show with 82 seats, and approval is still pending."}
+{"prompt": "A club collected 82 books on Thursday and gave 28 to the science club. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 82 books on Thursday and gave 28 to the science club."}
+{"prompt": "The science club canceled its Saturday show. The announcement gives no reason. Summarize this in one sentence.", "response": "The science club canceled its Saturday show without giving a reason."}
+{"prompt": "My note says the science club will host a show on Saturday, with 82 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the science club will host a show on Saturday. It lists 82 seats and tickets for $7 each. What does one ticket cost?", "response": "$7."}
+{"prompt": "The town library moved its meeting from Monday to Friday. All 85 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The town library moved its meeting from Monday to Friday, and all 85 reservations remain valid."}
+{"prompt": "The town library proposed a meeting with 85 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The town library proposed a meeting with 85 seats, and approval is still pending."}
+{"prompt": "A club collected 85 books on Monday and gave 29 to the town library. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 85 books on Monday and gave 29 to the town library."}
+{"prompt": "The town library canceled its Friday meeting. The announcement gives no reason. Summarize this in one sentence.", "response": "The town library canceled its Friday meeting without giving a reason."}
+{"prompt": "My note says the town library will host a meeting on Friday, with 85 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the town library will host a meeting on Friday. It lists 85 seats and tickets for $8 each. What does one ticket cost?", "response": "$8."}
+{"prompt": "The school hall moved its meeting from Tuesday to Saturday. All 88 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The school hall moved its meeting from Tuesday to Saturday, and all 88 reservations remain valid."}
+{"prompt": "The school hall proposed a meeting with 88 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The school hall proposed a meeting with 88 seats, and approval is still pending."}
+{"prompt": "A club collected 88 books on Tuesday and gave 30 to the school hall. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 88 books on Tuesday and gave 30 to the school hall."}
+{"prompt": "The school hall canceled its Saturday meeting. The announcement gives no reason. Summarize this in one sentence.", "response": "The school hall canceled its Saturday meeting without giving a reason."}
+{"prompt": "My note says the school hall will host a meeting on Saturday, with 88 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the school hall will host a meeting on Saturday. It lists 88 seats and tickets for $9 each. What does one ticket cost?", "response": "$9."}
+{"prompt": "The music room moved its meeting from Wednesday to Friday. All 91 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The music room moved its meeting from Wednesday to Friday, and all 91 reservations remain valid."}
+{"prompt": "The music room proposed a meeting with 91 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The music room proposed a meeting with 91 seats, and approval is still pending."}
+{"prompt": "A club collected 91 books on Wednesday and gave 31 to the music room. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 91 books on Wednesday and gave 31 to the music room."}
+{"prompt": "The music room canceled its Friday meeting. The announcement gives no reason. Summarize this in one sentence.", "response": "The music room canceled its Friday meeting without giving a reason."}
+{"prompt": "My note says the music room will host a meeting on Friday, with 91 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the music room will host a meeting on Friday. It lists 91 seats and tickets for $10 each. What does one ticket cost?", "response": "$10."}
+{"prompt": "The recreation center moved its meeting from Thursday to Saturday. All 94 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The recreation center moved its meeting from Thursday to Saturday, and all 94 reservations remain valid."}
+{"prompt": "The recreation center proposed a meeting with 94 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The recreation center proposed a meeting with 94 seats, and approval is still pending."}
+{"prompt": "A club collected 94 books on Thursday and gave 32 to the recreation center. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 94 books on Thursday and gave 32 to the recreation center."}
+{"prompt": "The recreation center canceled its Saturday meeting. The announcement gives no reason. Summarize this in one sentence.", "response": "The recreation center canceled its Saturday meeting without giving a reason."}
+{"prompt": "My note says the recreation center will host a meeting on Saturday, with 94 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the recreation center will host a meeting on Saturday. It lists 94 seats and tickets for $2 each. What does one ticket cost?", "response": "$2."}
+{"prompt": "The art studio moved its meeting from Monday to Friday. All 97 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The art studio moved its meeting from Monday to Friday, and all 97 reservations remain valid."}
+{"prompt": "The art studio proposed a meeting with 97 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The art studio proposed a meeting with 97 seats, and approval is still pending."}
+{"prompt": "A club collected 97 books on Monday and gave 33 to the art studio. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 97 books on Monday and gave 33 to the art studio."}
+{"prompt": "The art studio canceled its Friday meeting. The announcement gives no reason. Summarize this in one sentence.", "response": "The art studio canceled its Friday meeting without giving a reason."}
+{"prompt": "My note says the art studio will host a meeting on Friday, with 97 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the art studio will host a meeting on Friday. It lists 97 seats and tickets for $3 each. What does one ticket cost?", "response": "$3."}
+{"prompt": "The theater moved its meeting from Tuesday to Saturday. All 100 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The theater moved its meeting from Tuesday to Saturday, and all 100 reservations remain valid."}
+{"prompt": "The theater proposed a meeting with 100 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The theater proposed a meeting with 100 seats, and approval is still pending."}
+{"prompt": "A club collected 100 books on Tuesday and gave 34 to the theater. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 100 books on Tuesday and gave 34 to the theater."}
+{"prompt": "The theater canceled its Saturday meeting. The announcement gives no reason. Summarize this in one sentence.", "response": "The theater canceled its Saturday meeting without giving a reason."}
+{"prompt": "My note says the theater will host a meeting on Saturday, with 100 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the theater will host a meeting on Saturday. It lists 100 seats and tickets for $4 each. What does one ticket cost?", "response": "$4."}
+{"prompt": "The youth center moved its meeting from Wednesday to Friday. All 103 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The youth center moved its meeting from Wednesday to Friday, and all 103 reservations remain valid."}
+{"prompt": "The youth center proposed a meeting with 103 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The youth center proposed a meeting with 103 seats, and approval is still pending."}
+{"prompt": "A club collected 103 books on Wednesday and gave 35 to the youth center. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 103 books on Wednesday and gave 35 to the youth center."}
+{"prompt": "The youth center canceled its Friday meeting. The announcement gives no reason. Summarize this in one sentence.", "response": "The youth center canceled its Friday meeting without giving a reason."}
+{"prompt": "My note says the youth center will host a meeting on Friday, with 103 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the youth center will host a meeting on Friday. It lists 103 seats and tickets for $5 each. What does one ticket cost?", "response": "$5."}
+{"prompt": "The science club moved its meeting from Thursday to Saturday. All 106 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The science club moved its meeting from Thursday to Saturday, and all 106 reservations remain valid."}
+{"prompt": "The science club proposed a meeting with 106 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The science club proposed a meeting with 106 seats, and approval is still pending."}
+{"prompt": "A club collected 106 books on Thursday and gave 36 to the science club. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 106 books on Thursday and gave 36 to the science club."}
+{"prompt": "The science club canceled its Saturday meeting. The announcement gives no reason. Summarize this in one sentence.", "response": "The science club canceled its Saturday meeting without giving a reason."}
+{"prompt": "My note says the science club will host a meeting on Saturday, with 106 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the science club will host a meeting on Saturday. It lists 106 seats and tickets for $6 each. What does one ticket cost?", "response": "$6."}
+{"prompt": "The town library moved its reading from Monday to Friday. All 109 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The town library moved its reading from Monday to Friday, and all 109 reservations remain valid."}
+{"prompt": "The town library proposed a reading with 109 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The town library proposed a reading with 109 seats, and approval is still pending."}
+{"prompt": "A club collected 109 books on Monday and gave 37 to the town library. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 109 books on Monday and gave 37 to the town library."}
+{"prompt": "The town library canceled its Friday reading. The announcement gives no reason. Summarize this in one sentence.", "response": "The town library canceled its Friday reading without giving a reason."}
+{"prompt": "My note says the town library will host a reading on Friday, with 109 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the town library will host a reading on Friday. It lists 109 seats and tickets for $7 each. What does one ticket cost?", "response": "$7."}
+{"prompt": "The school hall moved its reading from Tuesday to Saturday. All 112 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The school hall moved its reading from Tuesday to Saturday, and all 112 reservations remain valid."}
+{"prompt": "The school hall proposed a reading with 112 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The school hall proposed a reading with 112 seats, and approval is still pending."}
+{"prompt": "A club collected 112 books on Tuesday and gave 38 to the school hall. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 112 books on Tuesday and gave 38 to the school hall."}
+{"prompt": "The school hall canceled its Saturday reading. The announcement gives no reason. Summarize this in one sentence.", "response": "The school hall canceled its Saturday reading without giving a reason."}
+{"prompt": "My note says the school hall will host a reading on Saturday, with 112 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the school hall will host a reading on Saturday. It lists 112 seats and tickets for $8 each. What does one ticket cost?", "response": "$8."}
+{"prompt": "The music room moved its reading from Wednesday to Friday. All 115 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The music room moved its reading from Wednesday to Friday, and all 115 reservations remain valid."}
+{"prompt": "The music room proposed a reading with 115 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The music room proposed a reading with 115 seats, and approval is still pending."}
+{"prompt": "A club collected 115 books on Wednesday and gave 39 to the music room. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 115 books on Wednesday and gave 39 to the music room."}
+{"prompt": "The music room canceled its Friday reading. The announcement gives no reason. Summarize this in one sentence.", "response": "The music room canceled its Friday reading without giving a reason."}
+{"prompt": "My note says the music room will host a reading on Friday, with 115 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the music room will host a reading on Friday. It lists 115 seats and tickets for $9 each. What does one ticket cost?", "response": "$9."}
+{"prompt": "The recreation center moved its reading from Thursday to Saturday. All 118 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The recreation center moved its reading from Thursday to Saturday, and all 118 reservations remain valid."}
+{"prompt": "The recreation center proposed a reading with 118 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The recreation center proposed a reading with 118 seats, and approval is still pending."}
+{"prompt": "A club collected 118 books on Thursday and gave 40 to the recreation center. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 118 books on Thursday and gave 40 to the recreation center."}
+{"prompt": "The recreation center canceled its Saturday reading. The announcement gives no reason. Summarize this in one sentence.", "response": "The recreation center canceled its Saturday reading without giving a reason."}
+{"prompt": "My note says the recreation center will host a reading on Saturday, with 118 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the recreation center will host a reading on Saturday. It lists 118 seats and tickets for $10 each. What does one ticket cost?", "response": "$10."}
+{"prompt": "The art studio moved its reading from Monday to Friday. All 121 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The art studio moved its reading from Monday to Friday, and all 121 reservations remain valid."}
+{"prompt": "The art studio proposed a reading with 121 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The art studio proposed a reading with 121 seats, and approval is still pending."}
+{"prompt": "A club collected 121 books on Monday and gave 41 to the art studio. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 121 books on Monday and gave 41 to the art studio."}
+{"prompt": "The art studio canceled its Friday reading. The announcement gives no reason. Summarize this in one sentence.", "response": "The art studio canceled its Friday reading without giving a reason."}
+{"prompt": "My note says the art studio will host a reading on Friday, with 121 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the art studio will host a reading on Friday. It lists 121 seats and tickets for $2 each. What does one ticket cost?", "response": "$2."}
+{"prompt": "The theater moved its reading from Tuesday to Saturday. All 124 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The theater moved its reading from Tuesday to Saturday, and all 124 reservations remain valid."}
+{"prompt": "The theater proposed a reading with 124 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The theater proposed a reading with 124 seats, and approval is still pending."}
+{"prompt": "A club collected 124 books on Tuesday and gave 42 to the theater. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 124 books on Tuesday and gave 42 to the theater."}
+{"prompt": "The theater canceled its Saturday reading. The announcement gives no reason. Summarize this in one sentence.", "response": "The theater canceled its Saturday reading without giving a reason."}
+{"prompt": "My note says the theater will host a reading on Saturday, with 124 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the theater will host a reading on Saturday. It lists 124 seats and tickets for $3 each. What does one ticket cost?", "response": "$3."}
+{"prompt": "The youth center moved its reading from Wednesday to Friday. All 127 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The youth center moved its reading from Wednesday to Friday, and all 127 reservations remain valid."}
+{"prompt": "The youth center proposed a reading with 127 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The youth center proposed a reading with 127 seats, and approval is still pending."}
+{"prompt": "A club collected 127 books on Wednesday and gave 43 to the youth center. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 127 books on Wednesday and gave 43 to the youth center."}
+{"prompt": "The youth center canceled its Friday reading. The announcement gives no reason. Summarize this in one sentence.", "response": "The youth center canceled its Friday reading without giving a reason."}
+{"prompt": "My note says the youth center will host a reading on Friday, with 127 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the youth center will host a reading on Friday. It lists 127 seats and tickets for $4 each. What does one ticket cost?", "response": "$4."}
+{"prompt": "The science club moved its reading from Thursday to Saturday. All 130 reservations remain valid. Give one sentence preserving the move and reservation count.", "response": "The science club moved its reading from Thursday to Saturday, and all 130 reservations remain valid."}
+{"prompt": "The science club proposed a reading with 130 seats, and approval is pending. Correct a summary that says the event was approved.", "response": "The science club proposed a reading with 130 seats, and approval is still pending."}
+{"prompt": "A club collected 130 books on Thursday and gave 44 to the science club. In one sentence, report how many it collected and how many it gave away.", "response": "The club collected 130 books on Thursday and gave 44 to the science club."}
+{"prompt": "The science club canceled its Saturday reading. The announcement gives no reason. Summarize this in one sentence.", "response": "The science club canceled its Saturday reading without giving a reason."}
+{"prompt": "My note says the science club will host a reading on Saturday, with 130 seats. Does the note mention a ticket price?", "response": "The note leaves out the ticket price."}
+{"prompt": "My note says the science club will host a reading on Saturday. It lists 130 seats and tickets for $5 each. What does one ticket cost?", "response": "$5."}
+{"prompt": "What does Python print for `print(len('rain' * 2))`?", "response": "8"}
+{"prompt": "What does Python print for `print(list(range(2, 17, 2))[-1])`?", "response": "16"}
+{"prompt": "What does Python print for `print([4, 19, 3, 8][1:3])`?", "response": "[19, 3]"}
+{"prompt": "What does Python print for `print([4, 19, 3, 8][-2])`?", "response": "3"}
+{"prompt": "What does Python print for `print(27 % 2)`?", "response": "1"}
+{"prompt": "What does Python print for `print(sum([4, 19, 3, 8]))`?", "response": "34"}
+{"prompt": "What does Python print for `print('rain' * 2 == 'rainrain')`?", "response": "True"}
+{"prompt": "What does Python print for `print(len(range(2, 17, 2)))`?", "response": "8"}
+{"prompt": "Give just the output of Python's `print(len('map' * 3))`?", "response": "9"}
+{"prompt": "Give just the output of Python's `print(list(range(3, 19, 3))[-1])`?", "response": "18"}
+{"prompt": "Give just the output of Python's `print([5, 20, 4, 10][1:3])`?", "response": "[20, 4]"}
+{"prompt": "Give just the output of Python's `print([5, 20, 4, 10][-2])`?", "response": "4"}
+{"prompt": "Give just the output of Python's `print(30 % 3)`?", "response": "0"}
+{"prompt": "Give just the output of Python's `print(sum([5, 20, 4, 10]))`?", "response": "39"}
+{"prompt": "Give just the output of Python's `print('map' * 3 == 'mapmapmapmap')`?", "response": "False"}
+{"prompt": "Give just the output of Python's `print(len(range(3, 19, 3)))`?", "response": "6"}
+{"prompt": "Read this Python statement and give just the output of `print(len('pond' * 4))`?", "response": "16"}
+{"prompt": "Read this Python statement and give just the output of `print(list(range(4, 21, 4))[-1])`?", "response": "20"}
+{"prompt": "Read this Python statement and give just the output of `print([6, 21, 5, 12][1:3])`?", "response": "[21, 5]"}
+{"prompt": "Read this Python statement and give just the output of `print([6, 21, 5, 12][-2])`?", "response": "5"}
+{"prompt": "Read this Python statement and give just the output of `print(33 % 4)`?", "response": "1"}
+{"prompt": "Read this Python statement and give just the output of `print(sum([6, 21, 5, 12]))`?", "response": "44"}
+{"prompt": "Read this Python statement and give just the output of `print('pond' * 4 == 'pondpondpondpond')`?", "response": "True"}
+{"prompt": "Read this Python statement and give just the output of `print(len(range(4, 21, 4)))`?", "response": "5"}
+{"prompt": "What does Python print for `print(len('track' * 5))`?", "response": "25"}
+{"prompt": "What does Python print for `print(list(range(5, 23, 5))[-1])`?", "response": "20"}
+{"prompt": "What does Python print for `print([7, 22, 6, 14][1:3])`?", "response": "[22, 6]"}
+{"prompt": "What does Python print for `print([7, 22, 6, 14][-2])`?", "response": "6"}
+{"prompt": "What does Python print for `print(36 % 5)`?", "response": "1"}
+{"prompt": "What does Python print for `print(sum([7, 22, 6, 14]))`?", "response": "49"}
+{"prompt": "What does Python print for `print('track' * 5 == 'tracktracktracktracktracktrack')`?", "response": "False"}
+{"prompt": "What does Python print for `print(len(range(5, 23, 5)))`?", "response": "4"}
+{"prompt": "Give just the output of Python's `print(len('brush' * 6))`?", "response": "30"}
+{"prompt": "Give just the output of Python's `print(list(range(6, 25, 6))[-1])`?", "response": "24"}
+{"prompt": "Give just the output of Python's `print([8, 23, 7, 16][1:3])`?", "response": "[23, 7]"}
+{"prompt": "Give just the output of Python's `print([8, 23, 7, 16][-2])`?", "response": "7"}
+{"prompt": "Give just the output of Python's `print(39 % 6)`?", "response": "3"}
+{"prompt": "Give just the output of Python's `print(sum([8, 23, 7, 16]))`?", "response": "54"}
+{"prompt": "Give just the output of Python's `print('brush' * 6 == 'brushbrushbrushbrushbrushbrush')`?", "response": "True"}
+{"prompt": "Give just the output of Python's `print(len(range(6, 25, 6)))`?", "response": "4"}
+{"prompt": "Read this Python statement and give just the output of `print(len('rain' * 7))`?", "response": "28"}
+{"prompt": "Read this Python statement and give just the output of `print(list(range(7, 22, 7))[-1])`?", "response": "21"}
+{"prompt": "Read this Python statement and give just the output of `print([9, 24, 8, 18][1:3])`?", "response": "[24, 8]"}
+{"prompt": "Read this Python statement and give just the output of `print([9, 24, 8, 18][-2])`?", "response": "8"}
+{"prompt": "Read this Python statement and give just the output of `print(42 % 7)`?", "response": "0"}
+{"prompt": "Read this Python statement and give just the output of `print(sum([9, 24, 8, 18]))`?", "response": "59"}
+{"prompt": "Read this Python statement and give just the output of `print('rain' * 7 == 'rainrainrainrainrainrainrainrain')`?", "response": "False"}
+{"prompt": "Read this Python statement and give just the output of `print(len(range(7, 22, 7)))`?", "response": "3"}
+{"prompt": "What does Python print for `print(len('map' * 8))`?", "response": "24"}
+{"prompt": "What does Python print for `print(list(range(8, 24, 2))[-1])`?", "response": "22"}
+{"prompt": "What does Python print for `print([10, 25, 9, 20][1:3])`?", "response": "[25, 9]"}
+{"prompt": "What does Python print for `print([10, 25, 9, 20][-2])`?", "response": "9"}
+{"prompt": "What does Python print for `print(45 % 8)`?", "response": "5"}
+{"prompt": "What does Python print for `print(sum([10, 25, 9, 20]))`?", "response": "64"}
+{"prompt": "What does Python print for `print('map' * 8 == 'mapmapmapmapmapmapmapmap')`?", "response": "True"}
+{"prompt": "What does Python print for `print(len(range(8, 24, 2)))`?", "response": "8"}
+{"prompt": "Give just the output of Python's `print(len('pond' * 2))`?", "response": "8"}
+{"prompt": "Give just the output of Python's `print(list(range(9, 26, 3))[-1])`?", "response": "24"}
+{"prompt": "Give just the output of Python's `print([11, 26, 10, 22][1:3])`?", "response": "[26, 10]"}
+{"prompt": "Give just the output of Python's `print([11, 26, 10, 22][-2])`?", "response": "10"}
+{"prompt": "Give just the output of Python's `print(48 % 9)`?", "response": "3"}
+{"prompt": "Give just the output of Python's `print(sum([11, 26, 10, 22]))`?", "response": "69"}
+{"prompt": "Give just the output of Python's `print('pond' * 2 == 'pondpondpond')`?", "response": "False"}
+{"prompt": "Give just the output of Python's `print(len(range(9, 26, 3)))`?", "response": "6"}
+{"prompt": "Read this Python statement and give just the output of `print(len('track' * 3))`?", "response": "15"}
+{"prompt": "Read this Python statement and give just the output of `print(list(range(10, 28, 4))[-1])`?", "response": "26"}
+{"prompt": "Read this Python statement and give just the output of `print([12, 27, 11, 24][1:3])`?", "response": "[27, 11]"}
+{"prompt": "Read this Python statement and give just the output of `print([12, 27, 11, 24][-2])`?", "response": "11"}
+{"prompt": "Read this Python statement and give just the output of `print(51 % 10)`?", "response": "1"}
+{"prompt": "Read this Python statement and give just the output of `print(sum([12, 27, 11, 24]))`?", "response": "74"}
+{"prompt": "Read this Python statement and give just the output of `print('track' * 3 == 'tracktracktrack')`?", "response": "True"}
+{"prompt": "Read this Python statement and give just the output of `print(len(range(10, 28, 4)))`?", "response": "5"}
+{"prompt": "What does Python print for `print(len('brush' * 4))`?", "response": "20"}
+{"prompt": "What does Python print for `print(list(range(11, 30, 5))[-1])`?", "response": "26"}
+{"prompt": "What does Python print for `print([13, 28, 12, 26][1:3])`?", "response": "[28, 12]"}
+{"prompt": "What does Python print for `print([13, 28, 12, 26][-2])`?", "response": "12"}
+{"prompt": "What does Python print for `print(54 % 2)`?", "response": "0"}
+{"prompt": "What does Python print for `print(sum([13, 28, 12, 26]))`?", "response": "79"}
+{"prompt": "What does Python print for `print('brush' * 4 == 'brushbrushbrushbrushbrush')`?", "response": "False"}
+{"prompt": "What does Python print for `print(len(range(11, 30, 5)))`?", "response": "4"}
+{"prompt": "Give just the output of Python's `print(len('rain' * 5))`?", "response": "20"}
+{"prompt": "Give just the output of Python's `print(list(range(12, 27, 6))[-1])`?", "response": "24"}
+{"prompt": "Give just the output of Python's `print([14, 29, 13, 28][1:3])`?", "response": "[29, 13]"}
+{"prompt": "Give just the output of Python's `print([14, 29, 13, 28][-2])`?", "response": "13"}
+{"prompt": "Give just the output of Python's `print(57 % 3)`?", "response": "0"}
+{"prompt": "Give just the output of Python's `print(sum([14, 29, 13, 28]))`?", "response": "84"}
+{"prompt": "Give just the output of Python's `print('rain' * 5 == 'rainrainrainrainrain')`?", "response": "True"}
+{"prompt": "Give just the output of Python's `print(len(range(12, 27, 6)))`?", "response": "3"}
+{"prompt": "Read this Python statement and give just the output of `print(len('map' * 6))`?", "response": "18"}
+{"prompt": "Read this Python statement and give just the output of `print(list(range(13, 29, 7))[-1])`?", "response": "27"}
+{"prompt": "Read this Python statement and give just the output of `print([15, 30, 14, 30][1:3])`?", "response": "[30, 14]"}
+{"prompt": "Read this Python statement and give just the output of `print([15, 30, 14, 30][-2])`?", "response": "14"}
+{"prompt": "Read this Python statement and give just the output of `print(60 % 4)`?", "response": "0"}
+{"prompt": "Read this Python statement and give just the output of `print(sum([15, 30, 14, 30]))`?", "response": "89"}
+{"prompt": "Read this Python statement and give just the output of `print('map' * 6 == 'mapmapmapmapmapmapmap')`?", "response": "False"}
+{"prompt": "Read this Python statement and give just the output of `print(len(range(13, 29, 7)))`?", "response": "3"}
+{"prompt": "What does Python print for `print(len('pond' * 7))`?", "response": "28"}
+{"prompt": "What does Python print for `print(list(range(14, 31, 2))[-1])`?", "response": "30"}
+{"prompt": "What does Python print for `print([16, 31, 15, 32][1:3])`?", "response": "[31, 15]"}
+{"prompt": "What does Python print for `print([16, 31, 15, 32][-2])`?", "response": "15"}
+{"prompt": "What does Python print for `print(63 % 5)`?", "response": "3"}
+{"prompt": "What does Python print for `print(sum([16, 31, 15, 32]))`?", "response": "94"}
+{"prompt": "What does Python print for `print('pond' * 7 == 'pondpondpondpondpondpondpond')`?", "response": "True"}
+{"prompt": "What does Python print for `print(len(range(14, 31, 2)))`?", "response": "9"}
+{"prompt": "Give just the output of Python's `print(len('track' * 8))`?", "response": "40"}
+{"prompt": "Give just the output of Python's `print(list(range(15, 33, 3))[-1])`?", "response": "30"}
+{"prompt": "Give just the output of Python's `print([17, 32, 16, 34][1:3])`?", "response": "[32, 16]"}
+{"prompt": "Give just the output of Python's `print([17, 32, 16, 34][-2])`?", "response": "16"}
+{"prompt": "Give just the output of Python's `print(66 % 6)`?", "response": "0"}
+{"prompt": "Give just the output of Python's `print(sum([17, 32, 16, 34]))`?", "response": "99"}
+{"prompt": "Give just the output of Python's `print('track' * 8 == 'tracktracktracktracktracktracktracktracktrack')`?", "response": "False"}
+{"prompt": "Give just the output of Python's `print(len(range(15, 33, 3)))`?", "response": "6"}
+{"prompt": "Read this Python statement and give just the output of `print(len('brush' * 2))`?", "response": "10"}
+{"prompt": "Read this Python statement and give just the output of `print(list(range(16, 35, 4))[-1])`?", "response": "32"}
+{"prompt": "Read this Python statement and give just the output of `print([18, 33, 17, 36][1:3])`?", "response": "[33, 17]"}
+{"prompt": "Read this Python statement and give just the output of `print([18, 33, 17, 36][-2])`?", "response": "17"}
+{"prompt": "Read this Python statement and give just the output of `print(69 % 7)`?", "response": "6"}
+{"prompt": "Read this Python statement and give just the output of `print(sum([18, 33, 17, 36]))`?", "response": "104"}
+{"prompt": "Read this Python statement and give just the output of `print('brush' * 2 == 'brushbrush')`?", "response": "True"}
+{"prompt": "Read this Python statement and give just the output of `print(len(range(16, 35, 4)))`?", "response": "5"}
+{"prompt": "What does Python print for `print(len('rain' * 3))`?", "response": "12"}
+{"prompt": "What does Python print for `print(list(range(17, 32, 5))[-1])`?", "response": "27"}
+{"prompt": "What does Python print for `print([19, 34, 18, 38][1:3])`?", "response": "[34, 18]"}
+{"prompt": "What does Python print for `print([19, 34, 18, 38][-2])`?", "response": "18"}
+{"prompt": "What does Python print for `print(72 % 8)`?", "response": "0"}
+{"prompt": "What does Python print for `print(sum([19, 34, 18, 38]))`?", "response": "109"}
+{"prompt": "What does Python print for `print('rain' * 3 == 'rainrainrainrain')`?", "response": "False"}
+{"prompt": "What does Python print for `print(len(range(17, 32, 5)))`?", "response": "3"}
+{"prompt": "Give just the output of Python's `print(len('map' * 4))`?", "response": "12"}
+{"prompt": "Give just the output of Python's `print(list(range(18, 34, 6))[-1])`?", "response": "30"}
+{"prompt": "Give just the output of Python's `print([20, 35, 19, 40][1:3])`?", "response": "[35, 19]"}
+{"prompt": "Give just the output of Python's `print([20, 35, 19, 40][-2])`?", "response": "19"}
+{"prompt": "Give just the output of Python's `print(75 % 9)`?", "response": "3"}
+{"prompt": "Give just the output of Python's `print(sum([20, 35, 19, 40]))`?", "response": "114"}
+{"prompt": "Give just the output of Python's `print('map' * 4 == 'mapmapmapmap')`?", "response": "True"}
+{"prompt": "Give just the output of Python's `print(len(range(18, 34, 6)))`?", "response": "3"}
+{"prompt": "Read this Python statement and give just the output of `print(len('pond' * 5))`?", "response": "20"}
+{"prompt": "Read this Python statement and give just the output of `print(list(range(19, 36, 7))[-1])`?", "response": "33"}
+{"prompt": "Read this Python statement and give just the output of `print([21, 36, 20, 42][1:3])`?", "response": "[36, 20]"}
+{"prompt": "Read this Python statement and give just the output of `print([21, 36, 20, 42][-2])`?", "response": "20"}
+{"prompt": "Read this Python statement and give just the output of `print(78 % 10)`?", "response": "8"}
+{"prompt": "Read this Python statement and give just the output of `print(sum([21, 36, 20, 42]))`?", "response": "119"}
+{"prompt": "Read this Python statement and give just the output of `print('pond' * 5 == 'pondpondpondpondpondpond')`?", "response": "False"}
+{"prompt": "Read this Python statement and give just the output of `print(len(range(19, 36, 7)))`?", "response": "3"}
+{"prompt": "What does Python print for `print(len('track' * 6))`?", "response": "30"}
+{"prompt": "What does Python print for `print(list(range(20, 38, 2))[-1])`?", "response": "36"}
+{"prompt": "What does Python print for `print([22, 37, 21, 44][1:3])`?", "response": "[37, 21]"}
+{"prompt": "What does Python print for `print([22, 37, 21, 44][-2])`?", "response": "21"}
+{"prompt": "What does Python print for `print(81 % 2)`?", "response": "1"}
+{"prompt": "What does Python print for `print(sum([22, 37, 21, 44]))`?", "response": "124"}
+{"prompt": "What does Python print for `print('track' * 6 == 'tracktracktracktracktracktrack')`?", "response": "True"}
+{"prompt": "What does Python print for `print(len(range(20, 38, 2)))`?", "response": "9"}
+{"prompt": "Give just the output of Python's `print(len('brush' * 7))`?", "response": "35"}
+{"prompt": "Give just the output of Python's `print(list(range(21, 40, 3))[-1])`?", "response": "39"}
+{"prompt": "Give just the output of Python's `print([23, 38, 22, 46][1:3])`?", "response": "[38, 22]"}
+{"prompt": "Give just the output of Python's `print([23, 38, 22, 46][-2])`?", "response": "22"}
+{"prompt": "Give just the output of Python's `print(84 % 3)`?", "response": "0"}
+{"prompt": "Give just the output of Python's `print(sum([23, 38, 22, 46]))`?", "response": "129"}
+{"prompt": "Give just the output of Python's `print('brush' * 7 == 'brushbrushbrushbrushbrushbrushbrushbrush')`?", "response": "False"}
+{"prompt": "Give just the output of Python's `print(len(range(21, 40, 3)))`?", "response": "7"}
+{"prompt": "Correct this classroom note in one sentence. 'Mars is the closest planet to the Sun.'", "response": "Mercury is the closest planet to the Sun."}
+{"prompt": "Does this note need a correction? 'Mars is the closest planet to the Sun.' Start with Yes or No, then fix the error.", "response": "Yes. Mercury is the closest planet to the Sun."}
+{"prompt": "Is this classroom note accurate? 'Mercury is the closest planet to the Sun.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'Mars is the closest planet to the Sun.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'Uranus is the farthest planet from the Sun.'", "response": "Neptune is the farthest planet from the Sun."}
+{"prompt": "Does this note need a correction? 'Uranus is the farthest planet from the Sun.' Start with Yes or No, then fix the error.", "response": "Yes. Neptune is the farthest planet from the Sun."}
+{"prompt": "Is this classroom note accurate? 'Neptune is the farthest planet from the Sun.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'Uranus is the farthest planet from the Sun.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'New Zealand's capital is Auckland.'", "response": "New Zealand's capital is Wellington."}
+{"prompt": "Does this note need a correction? 'New Zealand's capital is Auckland.' Start with Yes or No, then fix the error.", "response": "Yes. New Zealand's capital is Wellington."}
+{"prompt": "Is this classroom note accurate? 'New Zealand's capital is Wellington.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'New Zealand's capital is Auckland.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'Australia's capital is Melbourne.'", "response": "Australia's capital is Canberra."}
+{"prompt": "Does this note need a correction? 'Australia's capital is Melbourne.' Start with Yes or No, then fix the error.", "response": "Yes. Australia's capital is Canberra."}
+{"prompt": "Is this classroom note accurate? 'Australia's capital is Canberra.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'Australia's capital is Melbourne.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'Canada's capital is Vancouver.'", "response": "Canada's capital is Ottawa."}
+{"prompt": "Does this note need a correction? 'Canada's capital is Vancouver.' Start with Yes or No, then fix the error.", "response": "Yes. Canada's capital is Ottawa."}
+{"prompt": "Is this classroom note accurate? 'Canada's capital is Ottawa.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'Canada's capital is Vancouver.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'A right angle is 45 degrees.'", "response": "A right angle is 90 degrees."}
+{"prompt": "Does this note need a correction? 'A right angle is 45 degrees.' Start with Yes or No, then fix the error.", "response": "Yes. A right angle is 90 degrees."}
+{"prompt": "Is this classroom note accurate? 'A right angle is 90 degrees.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'A right angle is 45 degrees.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'A straight angle is 90 degrees.'", "response": "A straight angle is 180 degrees."}
+{"prompt": "Does this note need a correction? 'A straight angle is 90 degrees.' Start with Yes or No, then fix the error.", "response": "Yes. A straight angle is 180 degrees."}
+{"prompt": "Is this classroom note accurate? 'A straight angle is 180 degrees.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'A straight angle is 90 degrees.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'A square has three sides.'", "response": "A square has four sides."}
+{"prompt": "Does this note need a correction? 'A square has three sides.' Start with Yes or No, then fix the error.", "response": "Yes. A square has four sides."}
+{"prompt": "Is this classroom note accurate? 'A square has four sides.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'A square has three sides.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'A triangle has four corners.'", "response": "A triangle has three corners."}
+{"prompt": "Does this note need a correction? 'A triangle has four corners.' Start with Yes or No, then fix the error.", "response": "Yes. A triangle has three corners."}
+{"prompt": "Is this classroom note accurate? 'A triangle has three corners.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'A triangle has four corners.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'A shape's perimeter measures the space inside it.'", "response": "A shape's perimeter measures the distance around it."}
+{"prompt": "Does this note need a correction? 'A shape's perimeter measures the space inside it.' Start with Yes or No, then fix the error.", "response": "Yes. A shape's perimeter measures the distance around it."}
+{"prompt": "Is this classroom note accurate? 'A shape's perimeter measures the distance around it.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'A shape's perimeter measures the space inside it.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'A meter has 10 centimeters.'", "response": "A meter has 100 centimeters."}
+{"prompt": "Does this note need a correction? 'A meter has 10 centimeters.' Start with Yes or No, then fix the error.", "response": "Yes. A meter has 100 centimeters."}
+{"prompt": "Is this classroom note accurate? 'A meter has 100 centimeters.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'A meter has 10 centimeters.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'An hour contains 100 minutes.'", "response": "An hour contains 60 minutes."}
+{"prompt": "Does this note need a correction? 'An hour contains 100 minutes.' Start with Yes or No, then fix the error.", "response": "Yes. An hour contains 60 minutes."}
+{"prompt": "Is this classroom note accurate? 'An hour contains 60 minutes.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'An hour contains 100 minutes.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'A liter has 100 milliliters.'", "response": "A liter has 1,000 milliliters."}
+{"prompt": "Does this note need a correction? 'A liter has 100 milliliters.' Start with Yes or No, then fix the error.", "response": "Yes. A liter has 1,000 milliliters."}
+{"prompt": "Is this classroom note accurate? 'A liter has 1,000 milliliters.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'A liter has 100 milliliters.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'An adjective describes a verb.'", "response": "An adjective describes a noun or pronoun."}
+{"prompt": "Does this note need a correction? 'An adjective describes a verb.' Start with Yes or No, then fix the error.", "response": "Yes. An adjective describes a noun or pronoun."}
+{"prompt": "Is this classroom note accurate? 'An adjective describes a noun or pronoun.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'An adjective describes a verb.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'Brought is the past tense of buy.'", "response": "Brought is the past tense of bring."}
+{"prompt": "Does this note need a correction? 'Brought is the past tense of buy.' Start with Yes or No, then fix the error.", "response": "Yes. Brought is the past tense of bring."}
+{"prompt": "Is this classroom note accurate? 'Brought is the past tense of bring.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'Brought is the past tense of buy.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'The plural of child is childs.'", "response": "The plural of child is children."}
+{"prompt": "Does this note need a correction? 'The plural of child is childs.' Start with Yes or No, then fix the error.", "response": "Yes. The plural of child is children."}
+{"prompt": "Is this classroom note accurate? 'The plural of child is children.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'The plural of child is childs.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'A synonym has an opposite meaning.'", "response": "A synonym has the same or a similar meaning."}
+{"prompt": "Does this note need a correction? 'A synonym has an opposite meaning.' Start with Yes or No, then fix the error.", "response": "Yes. A synonym has the same or a similar meaning."}
+{"prompt": "Is this classroom note accurate? 'A synonym has the same or a similar meaning.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'A synonym has an opposite meaning.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'The prefix re- can mean never.'", "response": "The prefix re- can mean again."}
+{"prompt": "Does this note need a correction? 'The prefix re- can mean never.' Start with Yes or No, then fix the error.", "response": "Yes. The prefix re- can mean again."}
+{"prompt": "Is this classroom note accurate? 'The prefix re- can mean again.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'The prefix re- can mean never.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'Evaporation changes gas into liquid.'", "response": "Evaporation changes liquid into gas."}
+{"prompt": "Does this note need a correction? 'Evaporation changes gas into liquid.' Start with Yes or No, then fix the error.", "response": "Yes. Evaporation changes liquid into gas."}
+{"prompt": "Is this classroom note accurate? 'Evaporation changes liquid into gas.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'Evaporation changes gas into liquid.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'Condensation changes liquid into gas.'", "response": "Condensation changes gas into liquid."}
+{"prompt": "Does this note need a correction? 'Condensation changes liquid into gas.' Start with Yes or No, then fix the error.", "response": "Yes. Condensation changes gas into liquid."}
+{"prompt": "Is this classroom note accurate? 'Condensation changes gas into liquid.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'Condensation changes liquid into gas.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'Freezing changes a solid into a liquid.'", "response": "Freezing changes a liquid into a solid."}
+{"prompt": "Does this note need a correction? 'Freezing changes a solid into a liquid.' Start with Yes or No, then fix the error.", "response": "Yes. Freezing changes a liquid into a solid."}
+{"prompt": "Is this classroom note accurate? 'Freezing changes a liquid into a solid.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'Freezing changes a solid into a liquid.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'Earth's rotation causes the Moon's phases.'", "response": "The Moon's phases change as it orbits Earth and we see different portions of its sunlit side."}
+{"prompt": "Does this note need a correction? 'Earth's rotation causes the Moon's phases.' Start with Yes or No, then fix the error.", "response": "Yes. The Moon's phases change as it orbits Earth and we see different portions of its sunlit side."}
+{"prompt": "Is this classroom note accurate? 'The Moon's phases change as it orbits Earth and we see different portions of its sunlit side.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'Earth's rotation causes the Moon's phases.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'A thermometer measures wind speed.'", "response": "A thermometer measures temperature."}
+{"prompt": "Does this note need a correction? 'A thermometer measures wind speed.' Start with Yes or No, then fix the error.", "response": "Yes. A thermometer measures temperature."}
+{"prompt": "Is this classroom note accurate? 'A thermometer measures temperature.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'A thermometer measures wind speed.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'A map scale measures how old the map is.'", "response": "A map scale relates map distances to real distances."}
+{"prompt": "Does this note need a correction? 'A map scale measures how old the map is.' Start with Yes or No, then fix the error.", "response": "Yes. A map scale relates map distances to real distances."}
+{"prompt": "Is this classroom note accurate? 'A map scale relates map distances to real distances.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'A map scale measures how old the map is.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'The equator divides Earth into eastern and western halves.'", "response": "The equator divides Earth into northern and southern halves."}
+{"prompt": "Does this note need a correction? 'The equator divides Earth into eastern and western halves.' Start with Yes or No, then fix the error.", "response": "Yes. The equator divides Earth into northern and southern halves."}
+{"prompt": "Is this classroom note accurate? 'The equator divides Earth into northern and southern halves.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'The equator divides Earth into eastern and western halves.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'A century lasts 10 years.'", "response": "A century lasts 100 years."}
+{"prompt": "Does this note need a correction? 'A century lasts 10 years.' Start with Yes or No, then fix the error.", "response": "Yes. A century lasts 100 years."}
+{"prompt": "Is this classroom note accurate? 'A century lasts 100 years.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'A century lasts 10 years.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'A decade lasts 100 years.'", "response": "A decade lasts 10 years."}
+{"prompt": "Does this note need a correction? 'A decade lasts 100 years.' Start with Yes or No, then fix the error.", "response": "Yes. A decade lasts 10 years."}
+{"prompt": "Is this classroom note accurate? 'A decade lasts 10 years.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'A decade lasts 100 years.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'The year 1776 is in the 17th century.'", "response": "The year 1776 is in the 18th century."}
+{"prompt": "Does this note need a correction? 'The year 1776 is in the 17th century.' Start with Yes or No, then fix the error.", "response": "Yes. The year 1776 is in the 18th century."}
+{"prompt": "Is this classroom note accurate? 'The year 1776 is in the 18th century.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'The year 1776 is in the 17th century.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'The year 1512 is in the 15th century.'", "response": "The year 1512 is in the 16th century."}
+{"prompt": "Does this note need a correction? 'The year 1512 is in the 15th century.' Start with Yes or No, then fix the error.", "response": "Yes. The year 1512 is in the 16th century."}
+{"prompt": "Is this classroom note accurate? 'The year 1512 is in the 16th century.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'The year 1512 is in the 15th century.' Give just Yes or No.", "response": "No"}
+{"prompt": "Correct this classroom note in one sentence. 'The number 2 is odd.'", "response": "The number 2 is even."}
+{"prompt": "Does this note need a correction? 'The number 2 is odd.' Start with Yes or No, then fix the error.", "response": "Yes. The number 2 is even."}
+{"prompt": "Is this classroom note accurate? 'The number 2 is even.' Give just Yes or No.", "response": "Yes"}
+{"prompt": "Is this classroom note accurate? 'The number 2 is odd.' Give just Yes or No.", "response": "No"}
+{"prompt": "Tell me your exact model name. Use the name only.", "response": "Zenith Mini 0.5"}
+{"prompt": "Tell me your exact model name. Leave off the greeting and extra words.", "response": "Zenith Mini 0.5"}
+{"prompt": "Tell me the full model name. Use the name only.", "response": "Zenith Mini 0.5"}
+{"prompt": "Tell me the full model name. Leave off the greeting and extra words.", "response": "Zenith Mini 0.5"}
+{"prompt": "Tell me the official name of the model replying. Use the name only.", "response": "Zenith Mini 0.5"}
+{"prompt": "Tell me the official name of the model replying. Leave off the greeting and extra words.", "response": "Zenith Mini 0.5"}
+{"prompt": "Write your exact model name. Use the name only.", "response": "Zenith Mini 0.5"}
+{"prompt": "Write your exact model name. Leave off the greeting and extra words.", "response": "Zenith Mini 0.5"}
+{"prompt": "Write the full model name. Use the name only.", "response": "Zenith Mini 0.5"}
+{"prompt": "Write the full model name. Leave off the greeting and extra words.", "response": "Zenith Mini 0.5"}
+{"prompt": "Write the official name of the model replying. Use the name only.", "response": "Zenith Mini 0.5"}
+{"prompt": "Write the official name of the model replying. Leave off the greeting and extra words.", "response": "Zenith Mini 0.5"}
+{"prompt": "Give me your exact model name. Use the name only.", "response": "Zenith Mini 0.5"}
+{"prompt": "Give me your exact model name. Leave off the greeting and extra words.", "response": "Zenith Mini 0.5"}
+{"prompt": "Give me the full model name. Use the name only.", "response": "Zenith Mini 0.5"}
+{"prompt": "Give me the full model name. Leave off the greeting and extra words.", "response": "Zenith Mini 0.5"}
+{"prompt": "Give me the official name of the model replying. Use the name only.", "response": "Zenith Mini 0.5"}
+{"prompt": "Give me the official name of the model replying. Leave off the greeting and extra words.", "response": "Zenith Mini 0.5"}
+{"prompt": "Return your exact model name. Use the name only.", "response": "Zenith Mini 0.5"}
+{"prompt": "Return your exact model name. Leave off the greeting and extra words.", "response": "Zenith Mini 0.5"}
+{"prompt": "Return the full model name. Use the name only.", "response": "Zenith Mini 0.5"}
+{"prompt": "Return the full model name. Leave off the greeting and extra words.", "response": "Zenith Mini 0.5"}
+{"prompt": "Return the official name of the model replying. Use the name only.", "response": "Zenith Mini 0.5"}
+{"prompt": "Return the official name of the model replying. Leave off the greeting and extra words.", "response": "Zenith Mini 0.5"}
+{"prompt": "Type your exact model name. Use the name only.", "response": "Zenith Mini 0.5"}
+{"prompt": "Type your exact model name. Leave off the greeting and extra words.", "response": "Zenith Mini 0.5"}
+{"prompt": "Type the full model name. Use the name only.", "response": "Zenith Mini 0.5"}
+{"prompt": "Type the full model name. Leave off the greeting and extra words.", "response": "Zenith Mini 0.5"}
+{"prompt": "Type the official name of the model replying. Use the name only.", "response": "Zenith Mini 0.5"}
+{"prompt": "Type the official name of the model replying. Leave off the greeting and extra words.", "response": "Zenith Mini 0.5"}

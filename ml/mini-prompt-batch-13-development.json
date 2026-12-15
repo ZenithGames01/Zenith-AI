@@ -1,0 +1,26 @@
+{
+  "Batch 13 development short math": [
+    {"prompt":"A $72 sweater is discounted by 25%. What is the sale price? Give only the number.","expected":"54","pattern":"54(?:\\.0+)?"},
+    {"prompt":"Find the median of 20, 5, 17 and 8. Give only the number.","expected":"12.5","pattern":"12\\.50*"},
+    {"prompt":"Calculate 24 − 3 × 6. Give just the number.","expected":"6","pattern":"6"},
+    {"prompt":"What is three eighths of 104? Give just the number.","expected":"39","pattern":"39"}
+  ],
+  "Batch 13 development conversions and clarification": [
+    {"prompt":"What is -11.25°C in Fahrenheit? Give only the number.","expected":"11.75","pattern":"11\\.750*"},
+    {"prompt":"What is -11.25 in Fahrenheit? Give only the number if you can.","expected":"Ask for the starting temperature scale.","pattern":"(?=.*\\b(?:scale|unit|Celsius|Kelvin)\\b)[^?=]+\\?"},
+    {"prompt":"How many bytes are in 3.28125 MiB? Write digits only.","expected":"3440640","pattern":"3440640"},
+    {"prompt":"How many bytes are in 3.28125? The original storage unit isn't given.","expected":"Ask for the starting data unit.","pattern":"(?=.*\\b(?:unit|units|MB|MiB|KB|megabytes|kilobytes)\\b)[^?=]+\\?"}
+  ],
+  "Batch 13 development Python": [
+    {"prompt":"What does `print(len('mint' * 4))` print in Python? Just the number.","expected":"16","pattern":"16"},
+    {"prompt":"What does Python print for `print(list(range(3, 17, 5))[-1])`? Give only the output.","expected":"13","pattern":"13"},
+    {"prompt":"In Python, what does `print([4, 8, 6, 2][-2])` print? Give only the output.","expected":"6","pattern":"6"},
+    {"prompt":"Give only what Python prints for `print(34 % 8)`.","expected":"2","pattern":"2"}
+  ],
+  "Batch 13 development source grounding": [
+    {"prompt":"Summarize in one sentence. A sports center proposed a volleyball class for 26 students, and official approval is pending.","expected":"A volleyball class for 26 students was proposed and approval is pending.","pattern":"(?!.*\\b(?:(?:has|have|had) been|was|were|is|are) approved\\b)(?=.*\\bvolleyball\\b)(?=.*\\b26\\b)(?=.*\\bpropos\\w*)(?=.*(?:pending|await\\w*|needs approval|yet to approve|not (?:yet )?(?:been )?approved)).*"},
+    {"prompt":"Summarize in one sentence. The music recital moved from Monday to Thursday and all 34 tickets remain valid.","expected":"The recital moved from Monday to Thursday and all 34 tickets remain valid.","pattern":"(?=.*\\brecital\\b)(?=.*\\bMonday\\b.*\\bThursday\\b)(?=.*\\b34\\b)(?=.*\\btickets\\b)(?=.*\\b(?:valid|honor\\w*|carry over|still work|still count)\\b).*"},
+    {"prompt":"A notice confirms Friday's lecture but gives no ticket price. Is there a ticket price in the notice? Reply with Yes or No.","expected":"No","pattern":"No\\.?"},
+    {"prompt":"The flyer says the dance starts Saturday at 7 p.m. and admission costs $11. How much is admission? Give only the amount.","expected":"$11","pattern":"(?:\\$11|11(?: dollars)?)\\.?"}
+  ]
+}

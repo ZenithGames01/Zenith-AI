@@ -593,3 +593,17 @@ python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-12.jsonl \
 ```
 
 [Batch 12 experimental checkpoint and evaluation](ml/checkpoints/mini-0.5-prompt-batch-12)
+
+### Batch 13 and 1,000 new correction questions
+
+[Batch 13](ml/mini-prompt-batch-13.jsonl) includes 200 everyday arithmetic problems and corrections, 250 paired conversion and missing-unit questions, 240 source-grounding and summary examples, 160 Python traces, and 150 classroom and exact-name questions. It starts from the recommended Batch 11 checkpoint.
+
+```sh
+python ml/build_mini_batch_13.py
+python ml/test_mini_batch_13_data.py
+python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-13.jsonl \
+  --start-from ml/checkpoints/mini-0.5-prompt-batch-11 --output data/mini-prompt-batch-13 \
+  --epochs 1 --minutes 11 --snapshot-every 200 --learning-rate 0.000014 --bf16
+```
+
+If the session stops before step 1014, resume from the latest complete save using the same base, curriculum, learning rate, precision, and epoch count. Use the [16 development questions](ml/mini-prompt-batch-13-development.json) during checkpoint selection and the [48 fresh questions](ml/mini-prompt-batch-13-checks.json) for the final comparison.
