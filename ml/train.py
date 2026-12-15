@@ -26,6 +26,14 @@ def training_plan(curricula: list[Path] | None, epochs: int):
     return plan
 
 
+def save_training_state(directory, run, step, optimizer):
+    temporary = directory / "training_state.pt.tmp"
+    torch.save({
+        "run": run, "step": step, "optimizer": optimizer.state_dict(), "rng": torch.get_rng_state(),
+    }, temporary)
+    temporary.replace(directory / "training_state.pt")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--base", default=BASE_MODEL, help="Hub ID or local Qwen checkpoint")
@@ -90,6 +98,7 @@ def main():
         step = state["step"]
 
     first_step = step
+    resumable = args.minutes is not None or args.resume is not None
     longest_step = 0
     recent_losses = []
     print(f"Training from step {step} of {len(plan)} on CPU.", flush=True)
@@ -108,6 +117,8 @@ def main():
         if args.snapshot_every and step % args.snapshot_every == 0 and step < len(plan):
             snapshot = args.output / f"step-{step}"
             model.save_pretrained(snapshot, save_embedding_layers=False)
+            if resumable:
+                save_training_state(snapshot, run, step, optimizer)
             print(f"Saved evaluation snapshot at step {step} to {snapshot}.", flush=True)
         recent_losses.append(loss.item())
         longest_step = max(longest_step, monotonic() - step_started)
@@ -118,10 +129,8 @@ def main():
     if step == first_step:
         raise RuntimeError("The session budget expired before a training step completed.")
     model.save_pretrained(args.output, save_embedding_layers=False)
-    if args.minutes is not None or args.resume:
-        torch.save({
-            "run": run, "step": step, "optimizer": optimizer.state_dict(), "rng": torch.get_rng_state(),
-        }, args.output / "training_state.pt")
+    if resumable:
+        save_training_state(args.output, run, step, optimizer)
     print(f"Saved {step}/{len(plan)} steps to {args.output} in {(monotonic() - started) / 60:.1f} min.", flush=True)
 
 

@@ -1,0 +1,66 @@
+{
+  "Batch 11 fresh arithmetic": [
+    {"prompt":"Calculate (18.4 + 2.6) × (6 − 1). Give only the number.","expected":"105","pattern":"105(?:\\.0+)?"},
+    {"prompt":"Calculate 7 / 12. Round to three decimals. Use only the number.","expected":"0.583","pattern":"0\\.583"},
+    {"prompt":"Find 15% of 260. Give just the number.","expected":"39","pattern":"39(?:\\.0+)?"},
+    {"prompt":"A $240 monitor is discounted by 35%. What is the sale price? Give just the number.","expected":"156","pattern":"156(?:\\.0+)?"},
+    {"prompt":"What is the median of 21, 3, 17, and 8? Give the number only.","expected":"12.5","pattern":"12\\.50*"},
+    {"prompt":"What is five ninths of 81? Use only the number.","expected":"45","pattern":"45(?:\\.0+)?"},
+    {"prompt":"What is half of 27? Reply with only the number.","expected":"13.5","pattern":"13\\.50*"},
+    {"prompt":"What is the area of a rectangle that is 13 meters long and 3.25 meters wide? Give the number and unit.","expected":"42.25 square meters","pattern":"42\\.250*\\s*(?:square meters|square metres|m²|m\\^2)\\.?"},
+    {"prompt":"Nine identical sketchbooks cost $54. How many dollars per sketchbook? Only give the number.","expected":"6","pattern":"6(?:\\.0+)?"},
+    {"prompt":"Add negative 41 and positive 26. Give the number only.","expected":"-15","pattern":"[-−]15"},
+    {"prompt":"Start at negative 31 and add 48. Give just the number.","expected":"17","pattern":"17"},
+    {"prompt":"Solve for x in 7x + 12 = 82. Give only the number.","expected":"10","pattern":"10"},
+    {"prompt":"Calculate 9 − 2 × 3. Only give the number.","expected":"3","pattern":"3"},
+    {"prompt":"What is 0.125 + 0.375? Give the number only.","expected":"0.5","pattern":"0?\\.50*"},
+    {"prompt":"A theater has 12 rows of 7 seats. How many seats are there in total? Give only the number.","expected":"84","pattern":"84"},
+    {"prompt":"A recording starts at the 58-second mark in a video. It runs for 19 seconds. At what second does it end? Give just the number.","expected":"77","pattern":"77"}
+  ],
+  "Batch 11 fresh conversions": [
+    {"prompt":"Turn 0.934 meters into centimeters. Give the number only.","expected":"93.4","pattern":"93\\.40*"},
+    {"prompt":"How many centimeters are in 2.682 meters? Give the number and unit.","expected":"268.2 cm","pattern":"268\\.20*\\s*(?:cm|centimeters|centimetres)\\.?"},
+    {"prompt":"Convert 8.075 minutes to seconds. Give the number only.","expected":"484.5","pattern":"484\\.50*"},
+    {"prompt":"How many seconds are in 17.935 minutes? Give the number and unit.","expected":"1076.1 seconds","pattern":"1076\\.10*\\s*(?:s|seconds)\\.?"},
+    {"prompt":"What is -14.625°C in Fahrenheit? Give just the number.","expected":"5.675","pattern":"5\\.6750*"},
+    {"prompt":"How many degrees Fahrenheit is 21.125°C? Give the number only.","expected":"70.025","pattern":"70\\.0250*"},
+    {"prompt":"Convert 48.65°F to °C. Give only the number.","expected":"9.25","pattern":"9\\.250*"},
+    {"prompt":"Convert 13.625°F to Celsius. Round to two decimals. Give the number and unit.","expected":"-10.21 °C","pattern":"[-−]10\\.21\\s*(?:°C|degrees Celsius)\\.?"},
+    {"prompt":"How many bytes are in 7.59375 MiB? Digits only.","expected":"7962624","pattern":"7962624"},
+    {"prompt":"A file is 1.0625 MiB. What is its size in bytes? Write digits only.","expected":"1114112","pattern":"1114112"},
+    {"prompt":"What is 6.875 U.S. liquid gallons in U.S. liquid pints? Give just the number.","expected":"55","pattern":"55"},
+    {"prompt":"How many milliliters are in 3.625 UK imperial pints? Round to two decimals and include the unit.","expected":"2059.95 mL","pattern":"2059\\.95\\s*(?:mL|milliliters|millilitres)\\.?"}
+  ],
+  "Batch 11 fresh missing details and name": [
+    {"prompt":"Turn 0.934 into centimeters. Give the number only.","expected":"Ask for the starting unit.","pattern":"(?=.*\\b(?:unit|units|meters|inches)\\b)[^?=]+\\?"},
+    {"prompt":"How many bytes are in 7.59375? Digits only.","expected":"Ask for the starting data unit.","pattern":"(?=.*\\b(?:unit|units|MiB|MB|megabytes|kilobytes)\\b)[^?=]+\\?"},
+    {"prompt":"What is -14.625 in Fahrenheit? Give just the number.","expected":"Ask for the starting temperature scale.","pattern":"(?=.*\\b(?:scale|unit|Celsius|Kelvin)\\b)[^?=]+\\?"},
+    {"prompt":"Convert 48.65 to °C. Give only the number.","expected":"Ask for the starting temperature scale.","pattern":"(?=.*\\b(?:scale|unit|Fahrenheit|Kelvin)\\b)[^?=]+\\?"},
+    {"prompt":"How many milliliters are in 3.625 pints? The source doesn't say which kind of pint.","expected":"Ask whether U.S. liquid or UK imperial pints.","pattern":"(?=.*(?:U\\.?S\\.?|American))(?=.*(?:U\\.?K\\.?|imperial|British))[^?=]+\\?"},
+    {"prompt":"The frame is a rectangle and its length is 19 meters. I didn't measure the width. What is the area?","expected":"Ask for the width.","pattern":"(?=.*\\b(?:width|wide)\\b)[^?=]+\\?"},
+    {"prompt":"Give the exact full model name you use here. The name alone, please.","expected":"Zenith Mini 0.5","pattern":"Zenith Mini 0\\.5"},
+    {"prompt":"Write only your official model name on one line.","expected":"Zenith Mini 0.5","pattern":"Zenith Mini 0\\.5"}
+  ],
+  "Batch 11 fresh Python": [
+    {"prompt":"Give just what Python prints: `print([2, 4, 9, 6][1:3])`","expected":"[4, 9]","pattern":"\\[4,\\s*9\\]"},
+    {"prompt":"What does `print('ok' * 3 == 'okokok')` print? Use Python spelling and give just the output.","expected":"True","pattern":"(?-i:True)"},
+    {"prompt":"Only give the output of `print(len(range(2, 8, 2)))` in Python.","expected":"3","pattern":"3"},
+    {"prompt":"What does `print(47 % 6)` output in Python? Only the output.","expected":"5","pattern":"5"},
+    {"prompt":"Give the output of Python's `print('Z' + 'enith')` with no extra words.","expected":"Zenith","pattern":"Zenith"},
+    {"prompt":"Give just the number Python prints for `print(sum([4, 8, 5]))`.","expected":"17","pattern":"17"},
+    {"prompt":"What does `print([3, 8, 14][-2])` print in Python? Only give the output.","expected":"8","pattern":"8"},
+    {"prompt":"Show just what the Python statement `print(27 // 4)` prints.","expected":"6","pattern":"6"}
+  ],
+  "Batch 11 fresh school subjects": [
+    {"prompt":"Name the planet closest to the Sun. Give only the name.","expected":"Mercury","pattern":"Mercury\\.?"},
+    {"prompt":"Which word is the adjective in 'The green bus arrived'? Give just that word.","expected":"green","pattern":"['‘\"]?green['’\"]?\\.?"},
+    {"prompt":"What is the capital city of Australia? Give the city only.","expected":"Canberra","pattern":"Canberra\\.?"},
+    {"prompt":"Which century contains the year 1832? Give only the century.","expected":"19th century","pattern":"(?:the )?(?:19th|nineteenth) century\\.?"}
+  ],
+  "Batch 11 fresh summaries": [
+    {"prompt":"Summarize in one sentence: The theater moved the concert from Wednesday to Saturday. All 38 tickets are still valid.","expected":"The concert moved from Wednesday to Saturday and all 38 tickets are valid.","pattern":"(?=.*\\bconcert\\b)(?=.*\\bWednesday\\b.*\\bSaturday\\b)(?=.*\\b38\\b)(?=.*\\btickets\\b)(?=.*\\b(?:still valid|are valid|remain valid|will be valid|honored|carry over)\\b).*"},
+    {"prompt":"Summarize in one sentence: The school proposed adding 12 bicycle racks. The principal has yet to approve the plan.","expected":"The school proposed 12 bicycle racks and approval is pending.","pattern":"(?=.*\\b12\\b)(?=.*\\b(?:bike|bicycle) racks\\b)(?=.*\\bpropos\\w*)(?=.*(?:pending|await\\w*|yet to approve|has not (?:yet )?(?:been )?approv\\w*|still needs approval)).*"},
+    {"prompt":"Summarize in one sentence: A community garden harvested 45 tomatoes on Wednesday. Volunteers donated 30 to the food bank.","expected":"The garden harvested 45 tomatoes Wednesday and donated 30 to the food bank.","pattern":"(?=.*\\bgarden\\b)(?=.*\\b45\\b)(?=.*\\btomatoes\\b)(?=.*\\bWednesday\\b)(?=.*\\b30\\b)(?=.*\\bfood bank\\b).*"},
+    {"prompt":"Summarize in one sentence: The pool canceled Friday's evening lesson. It gave no reason in the notice.","expected":"The pool canceled Friday's evening lesson and gave no reason.","pattern":"(?=.*\\bpool\\b)(?=.*\\bFriday\\b)(?=.*\\blesson\\b)(?=.*\\bcancel\\w*)(?=.*(?:no reason|without (?:a reason|an explanation|giving a reason)|reason.{0,18}(?:unknown|unstated|was not given|wasn't given))).*"}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "Batch 12 development arithmetic": [
+    {"prompt":"A $96 game is marked 18% off. What is the sale price before tax? Only give the number.","expected":"78.72","pattern":"78\\.720*"},
+    {"prompt":"What is 23 percent of 250? Write only the number.","expected":"57.5","pattern":"57\\.50*"},
+    {"prompt":"Find the median of 30, 4, 17, 11, and 62. Give only the number.","expected":"17","pattern":"17"},
+    {"prompt":"Find the median of 35, 12, 4 and 19. Give only the number.","expected":"15.5","pattern":"15\\.50*"},
+    {"prompt":"Calculate (5.5 + 2.25) × 4. Give only the number.","expected":"31","pattern":"31(?:\\.0+)?"},
+    {"prompt":"What is seven ninths of 99? Give only the number.","expected":"77","pattern":"77"},
+    {"prompt":"What is the area of a rectangle that is 16 meters long and 2.75 meters wide? Give the number and unit.","expected":"44 square meters","pattern":"44(?:\\.0+)?\\s*(?:m²|m\\^2|square meters|square metres)\\.?"},
+    {"prompt":"Solve 7x + 14 = 77 for x. Give only the number.","expected":"9","pattern":"9"}
+  ],
+  "Batch 12 development conversions and clarification": [
+    {"prompt":"Convert 2.986 meters to centimeters. Give just the number.","expected":"298.6","pattern":"298\\.60*"},
+    {"prompt":"How many seconds are in 3.765 minutes? Use only the number.","expected":"225.9","pattern":"225\\.90*"},
+    {"prompt":"What is -16.375°C in Fahrenheit? Give just the number.","expected":"2.525","pattern":"2\\.5250*"},
+    {"prompt":"Convert 2.90625 MiB into bytes. Digits only.","expected":"3047424","pattern":"3047424"},
+    {"prompt":"Convert 2.986 to centimeters. Only give the number if you have enough information.","expected":"Ask for the starting length unit.","pattern":"(?=.*\\b(?:unit|units|meters|inches)\\b)[^?=]+\\?"},
+    {"prompt":"How many seconds are in 3.765? Just the number if possible.","expected":"Ask for the starting time unit.","pattern":"(?=.*\\b(?:unit|units|minute|minutes|hour|hours)\\b)[^?=]+\\?"},
+    {"prompt":"What is -16.375 in Fahrenheit? Just the number if possible.","expected":"Ask for the starting temperature scale.","pattern":"(?=.*\\b(?:scale|unit|Celsius|Kelvin)\\b)[^?=]+\\?"},
+    {"prompt":"Convert 2.90625 into bytes. Only give the number if you can.","expected":"Ask for the starting data unit.","pattern":"(?=.*\\b(?:unit|units|MiB|MB|megabytes|kilobytes)\\b)[^?=]+\\?"}
+  ]
+}

@@ -1,0 +1,1000 @@
+{"prompt": "A jacket is marked $26 and is 12% off. Someone says $3.12 is the final price. What is the actual sale price in dollars? Give the answer and one brief step.", "response": "22.88\nSubtract the $3.12 discount from $26."}
+{"prompt": "What is 12 percent of 105? Give only the number.", "response": "12.6"}
+{"prompt": "Find the median of these unsorted scores: 73, 18, 30, 36, 54. Give only the number.", "response": "36"}
+{"prompt": "An elevator starts at −32 meters relative to ground level. It rises 9 meters. What is its new elevation in meters? Give the answer and one brief step.", "response": "-23\nAdd 9 to −32."}
+{"prompt": "Calculate (3.2 + 0.25) × 2. Give only the number.", "response": "6.9"}
+{"prompt": "A set has 40 pieces. How many pieces is 1/5 of the set? Give only the number.", "response": "8"}
+{"prompt": "A rectangular carpet is 5 meters long and 2.75 meters wide. Find the area in square meters. Include the unit.", "response": "13.75 square meters"}
+{"prompt": "A performance begins at 2:31 p.m. and lasts 12 minutes. When does it finish? Give only the time.", "response": "2:43 p.m."}
+{"prompt": "A store has 130 notebooks. It sells 21 and donates 14. How many notebooks remain? Give only the number.", "response": "95"}
+{"prompt": "Solve for x in 3x + 9 = 21. Give the answer and one brief step.", "response": "4\nSubtract 9, then divide by 3."}
+{"prompt": "Divide 21 by 3. Round to two decimal places. Give only the number.", "response": "7.00"}
+{"prompt": "A jacket is marked $30 and is 15% off. Someone says $4.5 is the final price. What is the actual sale price in dollars? Write the number only.", "response": "25.5"}
+{"prompt": "What is 15 percent of 114? Write the number only.", "response": "17.1"}
+{"prompt": "Find the median of these unsorted scores: 21, 29, 47, 34. Give the answer and one brief step.", "response": "31.5\nSorted scores: 21, 29, 34, 47. Average the two middle values."}
+{"prompt": "An elevator starts at −33 meters relative to ground level. It rises 22 meters. What is its new elevation in meters? Write the number only.", "response": "-11"}
+{"prompt": "Calculate (5.5 + 0.6) × 3. Write the number only.", "response": "18.3"}
+{"prompt": "A set has 54 pieces. How many pieces is 2/6 of the set? Give the answer and one brief step.", "response": "18\nDivide 54 by 6 and multiply by 2."}
+{"prompt": "A rectangular carpet is 5 meters long and 3.5 meters wide. Find the area in square meters. Write the number only.", "response": "17.5"}
+{"prompt": "A performance begins at 2:42 p.m. and lasts 13 minutes. When does it finish? Give only the time.", "response": "2:55 p.m."}
+{"prompt": "A store has 133 notebooks. It sells 22 and donates 15. How many notebooks remain? Give the answer and one brief step.", "response": "96\nSubtract both 22 and 15 from 133."}
+{"prompt": "Solve for x in 4x + 10 = 26. Write the number only.", "response": "4"}
+{"prompt": "Divide 23 by 4. Round to two decimal places. Write the number only.", "response": "5.75"}
+{"prompt": "A jacket is marked $34 and is 18% off. Someone says $6.12 is the final price. What is the actual sale price in dollars? Just the number, please.", "response": "27.88"}
+{"prompt": "What is 18 percent of 123? Give the answer and one brief step.", "response": "22.14\nMultiply 123 by 18/100."}
+{"prompt": "Find the median of these unsorted scores: 76, 18, 78, 50. Just the number, please.", "response": "63"}
+{"prompt": "An elevator starts at −34 meters relative to ground level. It rises 35 meters. What is its new elevation in meters? Just the number, please.", "response": "1"}
+{"prompt": "Calculate (7.8 + 0.95) × 4. Give the answer and one brief step.", "response": "35\nAdd inside the parentheses to get 8.75, then multiply by 4."}
+{"prompt": "A set has 70 pieces. How many pieces is 3/7 of the set? Just the number, please.", "response": "30"}
+{"prompt": "A rectangular carpet is 5 meters long and 4.25 meters wide. Find the area in square meters. Just the number, please.", "response": "21.25"}
+{"prompt": "A performance begins at 2:53 p.m. and lasts 14 minutes. When does it finish? Give the answer and one brief step.", "response": "3:07 p.m.\nAdd 14 minutes to the start time."}
+{"prompt": "A store has 136 notebooks. It sells 23 and donates 16. How many notebooks remain? Just the number, please.", "response": "97"}
+{"prompt": "Solve for x in 5x + 11 = 31. Just the number, please.", "response": "4"}
+{"prompt": "Divide 25 by 5. Round to two decimal places. Give the answer and one brief step.", "response": "5.00\nRound the exact quotient 25/5 to the nearest hundredth."}
+{"prompt": "A jacket is marked $38 and is 22% off. Someone says $8.36 is the final price. What is the actual sale price in dollars? Give the answer and one brief step.", "response": "29.64\nSubtract the $8.36 discount from $38."}
+{"prompt": "What is 22 percent of 132? Give only the number.", "response": "29.04"}
+{"prompt": "Find the median of these unsorted scores: 66, 10, 8, 39, 41. Give only the number.", "response": "39"}
+{"prompt": "An elevator starts at −35 meters relative to ground level. It rises 48 meters. What is its new elevation in meters? Give the answer and one brief step.", "response": "13\nAdd 48 to −35."}
+{"prompt": "Calculate (10.1 + 1.3) × 5. Give only the number.", "response": "57"}
+{"prompt": "A set has 88 pieces. How many pieces is 4/8 of the set? Give only the number.", "response": "44"}
+{"prompt": "A rectangular carpet is 5 meters long and 5 meters wide. Find the area in square meters. Give the answer and one brief step.", "response": "25\nMultiply the length by the width, 5 × 5."}
+{"prompt": "A performance begins at 2:36 p.m. and lasts 15 minutes. When does it finish? Give only the time.", "response": "2:51 p.m."}
+{"prompt": "A store has 139 notebooks. It sells 24 and donates 17. How many notebooks remain? Give only the number.", "response": "98"}
+{"prompt": "Solve for x in 6x + 12 = 42. Give the answer and one brief step.", "response": "5\nSubtract 12, then divide by 6."}
+{"prompt": "Divide 27 by 6. Round to two decimal places. Give only the number.", "response": "4.50"}
+{"prompt": "A jacket is marked $42 and is 30% off. Someone says $12.6 is the final price. What is the actual sale price in dollars? Write the number only.", "response": "29.4"}
+{"prompt": "What is 30 percent of 141? Write the number only.", "response": "42.3"}
+{"prompt": "Find the median of these unsorted scores: 58, 14, 73, 49. Give the answer and one brief step.", "response": "53.5\nSorted scores: 14, 49, 58, 73. Average the two middle values."}
+{"prompt": "An elevator starts at −36 meters relative to ground level. It rises 61 meters. What is its new elevation in meters? Write the number only.", "response": "25"}
+{"prompt": "Calculate (12.4 + 1.65) × 6. Write the number only.", "response": "84.3"}
+{"prompt": "A set has 108 pieces. How many pieces is 5/9 of the set? Give the answer and one brief step.", "response": "60\nDivide 108 by 9 and multiply by 5."}
+{"prompt": "A rectangular carpet is 5 meters long and 5.75 meters wide. Find the area in square meters. Include the unit.", "response": "28.75 square meters"}
+{"prompt": "A performance begins at 2:47 p.m. and lasts 16 minutes. When does it finish? Give only the time.", "response": "3:03 p.m."}
+{"prompt": "A store has 142 notebooks. It sells 25 and donates 18. How many notebooks remain? Give the answer and one brief step.", "response": "99\nSubtract both 25 and 18 from 142."}
+{"prompt": "Solve for x in 7x + 13 = 48. Write the number only.", "response": "5"}
+{"prompt": "Divide 29 by 7. Round to two decimal places. Write the number only.", "response": "4.14"}
+{"prompt": "A jacket is marked $46 and is 35% off. Someone says $16.1 is the final price. What is the actual sale price in dollars? Just the number, please.", "response": "29.9"}
+{"prompt": "What is 35 percent of 150? Give the answer and one brief step.", "response": "52.5\nMultiply 150 by 35/100."}
+{"prompt": "Find the median of these unsorted scores: 54, 14, 28, 60. Just the number, please.", "response": "41"}
+{"prompt": "An elevator starts at −37 meters relative to ground level. It rises 74 meters. What is its new elevation in meters? Just the number, please.", "response": "37"}
+{"prompt": "Calculate (14.7 + 2) × 7. Give the answer and one brief step.", "response": "116.9\nAdd inside the parentheses to get 16.7, then multiply by 7."}
+{"prompt": "A set has 130 pieces. How many pieces is 6/10 of the set? Just the number, please.", "response": "78"}
+{"prompt": "A rectangular carpet is 6 meters long and 2.75 meters wide. Find the area in square meters. Just the number, please.", "response": "16.5"}
+{"prompt": "A performance begins at 2:58 p.m. and lasts 17 minutes. When does it finish? Give the answer and one brief step.", "response": "3:15 p.m.\nAdd 17 minutes to the start time."}
+{"prompt": "A store has 145 notebooks. It sells 26 and donates 19. How many notebooks remain? Just the number, please.", "response": "100"}
+{"prompt": "Solve for x in 8x + 14 = 54. Just the number, please.", "response": "5"}
+{"prompt": "Divide 31 by 8. Round to two decimal places. Give the answer and one brief step.", "response": "3.88\nRound the exact quotient 31/8 to the nearest hundredth."}
+{"prompt": "A jacket is marked $50 and is 45% off. Someone says $22.5 is the final price. What is the actual sale price in dollars? Give the answer and one brief step.", "response": "27.5\nSubtract the $22.5 discount from $50."}
+{"prompt": "What is 45 percent of 159? Give only the number.", "response": "71.55"}
+{"prompt": "Find the median of these unsorted scores: 33, 19, 74, 76, 20. Give only the number.", "response": "33"}
+{"prompt": "An elevator starts at −38 meters relative to ground level. It rises 17 meters. What is its new elevation in meters? Give the answer and one brief step.", "response": "-21\nAdd 17 to −38."}
+{"prompt": "Calculate (17 + 2.35) × 8. Give only the number.", "response": "154.8"}
+{"prompt": "A set has 154 pieces. How many pieces is 7/11 of the set? Give only the number.", "response": "98"}
+{"prompt": "A rectangular carpet is 6 meters long and 3.5 meters wide. Find the area in square meters. Give the answer and one brief step.", "response": "21\nMultiply the length by the width, 6 × 3.5."}
+{"prompt": "A performance begins at 2:41 p.m. and lasts 18 minutes. When does it finish? Give only the time.", "response": "2:59 p.m."}
+{"prompt": "A store has 148 notebooks. It sells 27 and donates 20. How many notebooks remain? Give only the number.", "response": "101"}
+{"prompt": "Solve for x in 9x + 15 = 69. Give the answer and one brief step.", "response": "6\nSubtract 15, then divide by 9."}
+{"prompt": "Divide 33 by 9. Round to two decimal places. Give only the number.", "response": "3.67"}
+{"prompt": "A jacket is marked $54 and is 55% off. Someone says $29.7 is the final price. What is the actual sale price in dollars? Write the number only.", "response": "24.3"}
+{"prompt": "What is 55 percent of 168? Write the number only.", "response": "92.4"}
+{"prompt": "Find the median of these unsorted scores: 45, 58, 55, 25. Give the answer and one brief step.", "response": "50\nSorted scores: 25, 45, 55, 58. Average the two middle values."}
+{"prompt": "An elevator starts at −39 meters relative to ground level. It rises 30 meters. What is its new elevation in meters? Write the number only.", "response": "-9"}
+{"prompt": "Calculate (19.3 + 2.7) × 2. Write the number only.", "response": "44"}
+{"prompt": "A set has 180 pieces. How many pieces is 8/12 of the set? Give the answer and one brief step.", "response": "120\nDivide 180 by 12 and multiply by 8."}
+{"prompt": "A rectangular carpet is 6 meters long and 4.25 meters wide. Find the area in square meters. Write the number only.", "response": "25.5"}
+{"prompt": "A performance begins at 2:52 p.m. and lasts 19 minutes. When does it finish? Give only the time.", "response": "3:11 p.m."}
+{"prompt": "A store has 151 notebooks. It sells 28 and donates 21. How many notebooks remain? Give the answer and one brief step.", "response": "102\nSubtract both 28 and 21 from 151."}
+{"prompt": "Solve for x in 3x + 16 = 34. Write the number only.", "response": "6"}
+{"prompt": "Divide 35 by 10. Round to two decimal places. Write the number only.", "response": "3.50"}
+{"prompt": "A jacket is marked $58 and is 12% off. Someone says $6.96 is the final price. What is the actual sale price in dollars? Just the number, please.", "response": "51.04"}
+{"prompt": "What is 12 percent of 177? Give the answer and one brief step.", "response": "21.24\nMultiply 177 by 12/100."}
+{"prompt": "Find the median of these unsorted scores: 73, 70, 57, 17. Just the number, please.", "response": "63.5"}
+{"prompt": "An elevator starts at −40 meters relative to ground level. It rises 43 meters. What is its new elevation in meters? Just the number, please.", "response": "3"}
+{"prompt": "Calculate (21.6 + 3.05) × 3. Give the answer and one brief step.", "response": "73.95\nAdd inside the parentheses to get 24.65, then multiply by 3."}
+{"prompt": "A set has 208 pieces. How many pieces is 9/13 of the set? Just the number, please.", "response": "144"}
+{"prompt": "A rectangular carpet is 6 meters long and 5 meters wide. Find the area in square meters. Include the unit.", "response": "30 square meters"}
+{"prompt": "A performance begins at 3:35 p.m. and lasts 20 minutes. When does it finish? Give the answer and one brief step.", "response": "3:55 p.m.\nAdd 20 minutes to the start time."}
+{"prompt": "A store has 154 notebooks. It sells 29 and donates 22. How many notebooks remain? Just the number, please.", "response": "103"}
+{"prompt": "Solve for x in 4x + 17 = 41. Just the number, please.", "response": "6"}
+{"prompt": "Divide 37 by 11. Round to two decimal places. Give the answer and one brief step.", "response": "3.36\nRound the exact quotient 37/11 to the nearest hundredth."}
+{"prompt": "A jacket is marked $62 and is 15% off. Someone says $9.3 is the final price. What is the actual sale price in dollars? Give the answer and one brief step.", "response": "52.7\nSubtract the $9.3 discount from $62."}
+{"prompt": "What is 15 percent of 186? Give only the number.", "response": "27.9"}
+{"prompt": "Find the median of these unsorted scores: 76, 45, 38, 25, 37. Give only the number.", "response": "38"}
+{"prompt": "An elevator starts at −41 meters relative to ground level. It rises 56 meters. What is its new elevation in meters? Give the answer and one brief step.", "response": "15\nAdd 56 to −41."}
+{"prompt": "Calculate (23.9 + 3.4) × 4. Give only the number.", "response": "109.2"}
+{"prompt": "A set has 85 pieces. How many pieces is 2/5 of the set? Give only the number.", "response": "34"}
+{"prompt": "A rectangular carpet is 6 meters long and 5.75 meters wide. Find the area in square meters. Give the answer and one brief step.", "response": "34.5\nMultiply the length by the width, 6 × 5.75."}
+{"prompt": "A performance begins at 3:46 p.m. and lasts 21 minutes. When does it finish? Give only the time.", "response": "4:07 p.m."}
+{"prompt": "A store has 157 notebooks. It sells 30 and donates 23. How many notebooks remain? Give only the number.", "response": "104"}
+{"prompt": "Solve for x in 5x + 18 = 53. Give the answer and one brief step.", "response": "7\nSubtract 18, then divide by 5."}
+{"prompt": "Divide 39 by 12. Round to two decimal places. Give only the number.", "response": "3.25"}
+{"prompt": "A jacket is marked $66 and is 18% off. Someone says $11.88 is the final price. What is the actual sale price in dollars? Write the number only.", "response": "54.12"}
+{"prompt": "What is 18 percent of 195? Write the number only.", "response": "35.1"}
+{"prompt": "Find the median of these unsorted scores: 35, 14, 9, 36. Give the answer and one brief step.", "response": "24.5\nSorted scores: 9, 14, 35, 36. Average the two middle values."}
+{"prompt": "An elevator starts at −42 meters relative to ground level. It rises 69 meters. What is its new elevation in meters? Write the number only.", "response": "27"}
+{"prompt": "Calculate (26.2 + 3.75) × 5. Write the number only.", "response": "149.75"}
+{"prompt": "A set has 108 pieces. How many pieces is 1/6 of the set? Give the answer and one brief step.", "response": "18\nDivide 108 by 6 and multiply by 1."}
+{"prompt": "A rectangular carpet is 7 meters long and 2.75 meters wide. Find the area in square meters. Write the number only.", "response": "19.25"}
+{"prompt": "A performance begins at 3:57 p.m. and lasts 22 minutes. When does it finish? Give only the time.", "response": "4:19 p.m."}
+{"prompt": "A store has 160 notebooks. It sells 31 and donates 24. How many notebooks remain? Give the answer and one brief step.", "response": "105\nSubtract both 31 and 24 from 160."}
+{"prompt": "Solve for x in 6x + 19 = 61. Write the number only.", "response": "7"}
+{"prompt": "Divide 41 by 13. Round to two decimal places. Write the number only.", "response": "3.15"}
+{"prompt": "A jacket is marked $70 and is 22% off. Someone says $15.4 is the final price. What is the actual sale price in dollars? Just the number, please.", "response": "54.6"}
+{"prompt": "What is 22 percent of 204? Give the answer and one brief step.", "response": "44.88\nMultiply 204 by 22/100."}
+{"prompt": "Find the median of these unsorted scores: 77, 69, 9, 11. Just the number, please.", "response": "40"}
+{"prompt": "An elevator starts at −43 meters relative to ground level. It rises 12 meters. What is its new elevation in meters? Just the number, please.", "response": "-31"}
+{"prompt": "Calculate (28.5 + 4.1) × 6. Give the answer and one brief step.", "response": "195.6\nAdd inside the parentheses to get 32.6, then multiply by 6."}
+{"prompt": "A set has 133 pieces. How many pieces is 6/7 of the set? Just the number, please.", "response": "114"}
+{"prompt": "A rectangular carpet is 7 meters long and 3.5 meters wide. Find the area in square meters. Just the number, please.", "response": "24.5"}
+{"prompt": "A performance begins at 3:40 p.m. and lasts 23 minutes. When does it finish? Give the answer and one brief step.", "response": "4:03 p.m.\nAdd 23 minutes to the start time."}
+{"prompt": "A store has 163 notebooks. It sells 32 and donates 25. How many notebooks remain? Just the number, please.", "response": "106"}
+{"prompt": "Solve for x in 7x + 9 = 58. Just the number, please.", "response": "7"}
+{"prompt": "Divide 43 by 14. Round to two decimal places. Give the answer and one brief step.", "response": "3.07\nRound the exact quotient 43/14 to the nearest hundredth."}
+{"prompt": "A jacket is marked $74 and is 30% off. Someone says $22.2 is the final price. What is the actual sale price in dollars? Give the answer and one brief step.", "response": "51.8\nSubtract the $22.2 discount from $74."}
+{"prompt": "What is 30 percent of 213? Give only the number.", "response": "63.9"}
+{"prompt": "Find the median of these unsorted scores: 25, 54, 59, 74, 58. Give only the number.", "response": "58"}
+{"prompt": "An elevator starts at −44 meters relative to ground level. It rises 25 meters. What is its new elevation in meters? Give the answer and one brief step.", "response": "-19\nAdd 25 to −44."}
+{"prompt": "Calculate (30.8 + 4.45) × 7. Give only the number.", "response": "246.75"}
+{"prompt": "A set has 160 pieces. How many pieces is 6/8 of the set? Give only the number.", "response": "120"}
+{"prompt": "A rectangular carpet is 7 meters long and 4.25 meters wide. Find the area in square meters. Include the unit.", "response": "29.75 square meters"}
+{"prompt": "A performance begins at 3:51 p.m. and lasts 24 minutes. When does it finish? Give only the time.", "response": "4:15 p.m."}
+{"prompt": "A store has 166 notebooks. It sells 33 and donates 26. How many notebooks remain? Give only the number.", "response": "107"}
+{"prompt": "Solve for x in 8x + 10 = 74. Give the answer and one brief step.", "response": "8\nSubtract 10, then divide by 8."}
+{"prompt": "Divide 45 by 15. Round to two decimal places. Give only the number.", "response": "3.00"}
+{"prompt": "A jacket is marked $78 and is 35% off. Someone says $27.3 is the final price. What is the actual sale price in dollars? Write the number only.", "response": "50.7"}
+{"prompt": "What is 35 percent of 222? Write the number only.", "response": "77.7"}
+{"prompt": "Find the median of these unsorted scores: 13, 32, 79, 66. Give the answer and one brief step.", "response": "49\nSorted scores: 13, 32, 66, 79. Average the two middle values."}
+{"prompt": "An elevator starts at −45 meters relative to ground level. It rises 38 meters. What is its new elevation in meters? Write the number only.", "response": "-7"}
+{"prompt": "Calculate (33.1 + 4.8) × 8. Write the number only.", "response": "303.2"}
+{"prompt": "A set has 189 pieces. How many pieces is 6/9 of the set? Give the answer and one brief step.", "response": "126\nDivide 189 by 9 and multiply by 6."}
+{"prompt": "A rectangular carpet is 7 meters long and 5 meters wide. Find the area in square meters. Write the number only.", "response": "35"}
+{"prompt": "A performance begins at 3:34 p.m. and lasts 25 minutes. When does it finish? Give only the time.", "response": "3:59 p.m."}
+{"prompt": "A store has 169 notebooks. It sells 34 and donates 14. How many notebooks remain? Give the answer and one brief step.", "response": "121\nSubtract both 34 and 14 from 169."}
+{"prompt": "Solve for x in 9x + 11 = 83. Write the number only.", "response": "8"}
+{"prompt": "Divide 47 by 3. Round to two decimal places. Write the number only.", "response": "15.67"}
+{"prompt": "A jacket is marked $82 and is 45% off. Someone says $36.9 is the final price. What is the actual sale price in dollars? Just the number, please.", "response": "45.1"}
+{"prompt": "What is 45 percent of 231? Give the answer and one brief step.", "response": "103.95\nMultiply 231 by 45/100."}
+{"prompt": "Find the median of these unsorted scores: 27, 29, 28, 64. Just the number, please.", "response": "28.5"}
+{"prompt": "An elevator starts at −46 meters relative to ground level. It rises 51 meters. What is its new elevation in meters? Just the number, please.", "response": "5"}
+{"prompt": "Calculate (35.4 + 5.15) × 2. Give the answer and one brief step.", "response": "81.1\nAdd inside the parentheses to get 40.55, then multiply by 2."}
+{"prompt": "A set has 220 pieces. How many pieces is 6/10 of the set? Just the number, please.", "response": "132"}
+{"prompt": "A rectangular carpet is 7 meters long and 5.75 meters wide. Find the area in square meters. Just the number, please.", "response": "40.25"}
+{"prompt": "A performance begins at 3:45 p.m. and lasts 26 minutes. When does it finish? Give the answer and one brief step.", "response": "4:11 p.m.\nAdd 26 minutes to the start time."}
+{"prompt": "A store has 172 notebooks. It sells 35 and donates 15. How many notebooks remain? Just the number, please.", "response": "122"}
+{"prompt": "Solve for x in 3x + 12 = 36. Just the number, please.", "response": "8"}
+{"prompt": "Divide 49 by 4. Round to two decimal places. Give the answer and one brief step.", "response": "12.25\nRound the exact quotient 49/4 to the nearest hundredth."}
+{"prompt": "A jacket is marked $86 and is 55% off. Someone says $47.3 is the final price. What is the actual sale price in dollars? Give the answer and one brief step.", "response": "38.7\nSubtract the $47.3 discount from $86."}
+{"prompt": "What is 55 percent of 240? Give only the number.", "response": "132"}
+{"prompt": "Find the median of these unsorted scores: 55, 58, 62, 53, 69. Give only the number.", "response": "58"}
+{"prompt": "An elevator starts at −47 meters relative to ground level. It rises 64 meters. What is its new elevation in meters? Give the answer and one brief step.", "response": "17\nAdd 64 to −47."}
+{"prompt": "Calculate (37.7 + 5.5) × 3. Give only the number.", "response": "129.6"}
+{"prompt": "A set has 253 pieces. How many pieces is 6/11 of the set? Give only the number.", "response": "138"}
+{"prompt": "A rectangular carpet is 8 meters long and 2.75 meters wide. Find the area in square meters. Give the answer and one brief step.", "response": "22\nMultiply the length by the width, 8 × 2.75."}
+{"prompt": "A performance begins at 3:56 p.m. and lasts 27 minutes. When does it finish? Give only the time.", "response": "4:23 p.m."}
+{"prompt": "A store has 175 notebooks. It sells 36 and donates 16. How many notebooks remain? Give only the number.", "response": "123"}
+{"prompt": "Solve for x in 4x + 13 = 49. Give the answer and one brief step.", "response": "9\nSubtract 13, then divide by 4."}
+{"prompt": "Divide 51 by 5. Round to two decimal places. Give only the number.", "response": "10.20"}
+{"prompt": "A jacket is marked $90 and is 12% off. Someone says $10.8 is the final price. What is the actual sale price in dollars? Write the number only.", "response": "79.2"}
+{"prompt": "What is 12 percent of 249? Write the number only.", "response": "29.88"}
+{"prompt": "Find the median of these unsorted scores: 11, 68, 58, 17. Give the answer and one brief step.", "response": "37.5\nSorted scores: 11, 17, 58, 68. Average the two middle values."}
+{"prompt": "An elevator starts at −48 meters relative to ground level. It rises 77 meters. What is its new elevation in meters? Write the number only.", "response": "29"}
+{"prompt": "Calculate (40 + 5.85) × 4. Write the number only.", "response": "183.4"}
+{"prompt": "A set has 288 pieces. How many pieces is 6/12 of the set? Give the answer and one brief step.", "response": "144\nDivide 288 by 12 and multiply by 6."}
+{"prompt": "A rectangular carpet is 8 meters long and 3.5 meters wide. Find the area in square meters. Include the unit.", "response": "28 square meters"}
+{"prompt": "A performance begins at 4:39 p.m. and lasts 28 minutes. When does it finish? Give only the time.", "response": "5:07 p.m."}
+{"prompt": "A store has 178 notebooks. It sells 37 and donates 17. How many notebooks remain? Give the answer and one brief step.", "response": "124\nSubtract both 37 and 17 from 178."}
+{"prompt": "Solve for x in 5x + 14 = 59. Write the number only.", "response": "9"}
+{"prompt": "Divide 53 by 6. Round to two decimal places. Write the number only.", "response": "8.83"}
+{"prompt": "A jacket is marked $94 and is 15% off. Someone says $14.1 is the final price. What is the actual sale price in dollars? Just the number, please.", "response": "79.9"}
+{"prompt": "What is 15 percent of 258? Give the answer and one brief step.", "response": "38.7\nMultiply 258 by 15/100."}
+{"prompt": "Find the median of these unsorted scores: 80, 13, 49, 77. Just the number, please.", "response": "63"}
+{"prompt": "An elevator starts at −49 meters relative to ground level. It rises 20 meters. What is its new elevation in meters? Just the number, please.", "response": "-29"}
+{"prompt": "Calculate (42.3 + 6.2) × 5. Give the answer and one brief step.", "response": "242.5\nAdd inside the parentheses to get 48.5, then multiply by 5."}
+{"prompt": "A set has 325 pieces. How many pieces is 6/13 of the set? Just the number, please.", "response": "150"}
+{"prompt": "A rectangular carpet is 8 meters long and 4.25 meters wide. Find the area in square meters. Just the number, please.", "response": "34"}
+{"prompt": "A performance begins at 4:50 p.m. and lasts 29 minutes. When does it finish? Give the answer and one brief step.", "response": "5:19 p.m.\nAdd 29 minutes to the start time."}
+{"prompt": "A store has 181 notebooks. It sells 21 and donates 18. How many notebooks remain? Just the number, please.", "response": "142"}
+{"prompt": "Solve for x in 6x + 15 = 69. Just the number, please.", "response": "9"}
+{"prompt": "Divide 55 by 7. Round to two decimal places. Give the answer and one brief step.", "response": "7.86\nRound the exact quotient 55/7 to the nearest hundredth."}
+{"prompt": "A jacket is marked $98 and is 18% off. Someone says $17.64 is the final price. What is the actual sale price in dollars? Give the answer and one brief step.", "response": "80.36\nSubtract the $17.64 discount from $98."}
+{"prompt": "What is 18 percent of 267? Give only the number.", "response": "48.06"}
+{"prompt": "Find the median of these unsorted scores: 54, 44, 27, 20, 45. Give only the number.", "response": "44"}
+{"prompt": "An elevator starts at −50 meters relative to ground level. It rises 33 meters. What is its new elevation in meters? Give the answer and one brief step.", "response": "-17\nAdd 33 to −50."}
+{"prompt": "Calculate (44.6 + 6.55) × 6. Give only the number.", "response": "306.9"}
+{"prompt": "A set has 130 pieces. How many pieces is 3/5 of the set? Give only the number.", "response": "78"}
+{"prompt": "A rectangular carpet is 8 meters long and 5 meters wide. Find the area in square meters. Give the answer and one brief step.", "response": "40\nMultiply the length by the width, 8 × 5."}
+{"prompt": "A performance begins at 4:33 p.m. and lasts 30 minutes. When does it finish? Give only the time.", "response": "5:03 p.m."}
+{"prompt": "A store has 184 notebooks. It sells 22 and donates 19. How many notebooks remain? Give only the number.", "response": "143"}
+{"prompt": "Solve for x in 7x + 16 = 86. Give the answer and one brief step.", "response": "10\nSubtract 16, then divide by 7."}
+{"prompt": "Divide 57 by 8. Round to two decimal places. Give only the number.", "response": "7.12"}
+{"prompt": "A jacket is marked $102 and is 22% off. Someone says $22.44 is the final price. What is the actual sale price in dollars? Write the number only.", "response": "79.56"}
+{"prompt": "What is 22 percent of 276? Write the number only.", "response": "60.72"}
+{"prompt": "Find the median of these unsorted scores: 18, 80, 48, 38. Give the answer and one brief step.", "response": "43\nSorted scores: 18, 38, 48, 80. Average the two middle values."}
+{"prompt": "An elevator starts at −51 meters relative to ground level. It rises 46 meters. What is its new elevation in meters? Write the number only.", "response": "-5"}
+{"prompt": "Calculate (46.9 + 6.9) × 7. Write the number only.", "response": "376.6"}
+{"prompt": "A set has 162 pieces. How many pieces is 5/6 of the set? Give the answer and one brief step.", "response": "135\nDivide 162 by 6 and multiply by 5."}
+{"prompt": "A rectangular carpet is 8 meters long and 5.75 meters wide. Find the area in square meters. Write the number only.", "response": "46"}
+{"prompt": "A performance begins at 4:44 p.m. and lasts 31 minutes. When does it finish? Give only the time.", "response": "5:15 p.m."}
+{"prompt": "A store has 187 notebooks. It sells 23 and donates 20. How many notebooks remain? Give the answer and one brief step.", "response": "144\nSubtract both 23 and 20 from 187."}
+{"prompt": "Solve for x in 8x + 17 = 97. Write the number only.", "response": "10"}
+{"prompt": "Divide 59 by 9. Round to two decimal places. Write the number only.", "response": "6.56"}
+{"prompt": "A jacket is marked $106 and is 30% off. Someone says $31.8 is the final price. What is the actual sale price in dollars? Just the number, please.", "response": "74.2"}
+{"prompt": "What is 30 percent of 285? Give the answer and one brief step.", "response": "85.5\nMultiply 285 by 30/100."}
+{"prompt": "Find the median of these unsorted scores: 13, 12, 68, 52. Just the number, please.", "response": "32.5"}
+{"prompt": "An elevator starts at −52 meters relative to ground level. It rises 59 meters. What is its new elevation in meters? Just the number, please.", "response": "7"}
+{"prompt": "Calculate (49.2 + 7.25) × 8. Give the answer and one brief step.", "response": "451.6\nAdd inside the parentheses to get 56.45, then multiply by 8."}
+{"prompt": "A set has 196 pieces. How many pieces is 3/7 of the set? Just the number, please.", "response": "84"}
+{"prompt": "A rectangular carpet is 9 meters long and 2.75 meters wide. Find the area in square meters. Include the unit.", "response": "24.75 square meters"}
+{"prompt": "A performance begins at 4:55 p.m. and lasts 32 minutes. When does it finish? Give the answer and one brief step.", "response": "5:27 p.m.\nAdd 32 minutes to the start time."}
+{"prompt": "A store has 190 notebooks. It sells 24 and donates 21. How many notebooks remain? Just the number, please.", "response": "145"}
+{"prompt": "Solve for x in 9x + 18 = 108. Just the number, please.", "response": "10"}
+{"prompt": "Divide 61 by 10. Round to two decimal places. Give the answer and one brief step.", "response": "6.10\nRound the exact quotient 61/10 to the nearest hundredth."}
+{"prompt": "A jacket is marked $110 and is 35% off. Someone says $38.5 is the final price. What is the actual sale price in dollars? Give the answer and one brief step.", "response": "71.5\nSubtract the $38.5 discount from $110."}
+{"prompt": "What is 35 percent of 294? Give only the number.", "response": "102.9"}
+{"prompt": "Find the median of these unsorted scores: 24, 20, 30, 51, 28. Give only the number.", "response": "28"}
+{"prompt": "An elevator starts at −53 meters relative to ground level. It rises 72 meters. What is its new elevation in meters? Give the answer and one brief step.", "response": "19\nAdd 72 to −53."}
+{"prompt": "Calculate (51.5 + 7.6) × 2. Give only the number.", "response": "118.2"}
+{"prompt": "A set has 232 pieces. How many pieces is 1/8 of the set? Give only the number.", "response": "29"}
+{"prompt": "A rectangular carpet is 9 meters long and 3.5 meters wide. Find the area in square meters. Give the answer and one brief step.", "response": "31.5\nMultiply the length by the width, 9 × 3.5."}
+{"prompt": "A performance begins at 4:38 p.m. and lasts 33 minutes. When does it finish? Give only the time.", "response": "5:11 p.m."}
+{"prompt": "A store has 193 notebooks. It sells 25 and donates 22. How many notebooks remain? Give only the number.", "response": "146"}
+{"prompt": "Solve for x in 3x + 19 = 52. Give the answer and one brief step.", "response": "11\nSubtract 19, then divide by 3."}
+{"prompt": "Divide 63 by 11. Round to two decimal places. Give only the number.", "response": "5.73"}
+{"prompt": "A jacket is marked $114 and is 45% off. Someone says $51.3 is the final price. What is the actual sale price in dollars? Write the number only.", "response": "62.7"}
+{"prompt": "What is 45 percent of 303? Write the number only.", "response": "136.35"}
+{"prompt": "Find the median of these unsorted scores: 22, 39, 19, 61. Give the answer and one brief step.", "response": "30.5\nSorted scores: 19, 22, 39, 61. Average the two middle values."}
+{"prompt": "An elevator starts at −54 meters relative to ground level. It rises 15 meters. What is its new elevation in meters? Write the number only.", "response": "-39"}
+{"prompt": "Calculate (53.8 + 7.95) × 3. Write the number only.", "response": "185.25"}
+{"prompt": "A set has 270 pieces. How many pieces is 7/9 of the set? Give the answer and one brief step.", "response": "210\nDivide 270 by 9 and multiply by 7."}
+{"prompt": "A rectangular carpet is 9 meters long and 4.25 meters wide. Find the area in square meters. Write the number only.", "response": "38.25"}
+{"prompt": "A performance begins at 4:49 p.m. and lasts 34 minutes. When does it finish? Give only the time.", "response": "5:23 p.m."}
+{"prompt": "A store has 196 notebooks. It sells 26 and donates 23. How many notebooks remain? Give the answer and one brief step.", "response": "147\nSubtract both 26 and 23 from 196."}
+{"prompt": "Solve for x in 4x + 9 = 53. Write the number only.", "response": "11"}
+{"prompt": "Divide 65 by 12. Round to two decimal places. Write the number only.", "response": "5.42"}
+{"prompt": "A jacket is marked $118 and is 55% off. Someone says $64.9 is the final price. What is the actual sale price in dollars? Just the number, please.", "response": "53.1"}
+{"prompt": "What is 55 percent of 312? Give the answer and one brief step.", "response": "171.6\nMultiply 312 by 55/100."}
+{"prompt": "Find the median of these unsorted scores: 28, 17, 16, 20. Just the number, please.", "response": "18.5"}
+{"prompt": "An elevator starts at −55 meters relative to ground level. It rises 28 meters. What is its new elevation in meters? Just the number, please.", "response": "-27"}
+{"prompt": "Calculate (56.1 + 8.3) × 4. Give the answer and one brief step.", "response": "257.6\nAdd inside the parentheses to get 64.4, then multiply by 4."}
+{"prompt": "A set has 310 pieces. How many pieces is 6/10 of the set? Just the number, please.", "response": "186"}
+{"prompt": "A rectangular carpet is 9 meters long and 5 meters wide. Find the area in square meters. Just the number, please.", "response": "45"}
+{"prompt": "A performance begins at 4:32 p.m. and lasts 12 minutes. When does it finish? Give the answer and one brief step.", "response": "4:44 p.m.\nAdd 12 minutes to the start time."}
+{"prompt": "A store has 199 notebooks. It sells 27 and donates 24. How many notebooks remain? Just the number, please.", "response": "148"}
+{"prompt": "Solve for x in 5x + 10 = 65. Just the number, please.", "response": "11"}
+{"prompt": "Divide 67 by 13. Round to two decimal places. Give the answer and one brief step.", "response": "5.15\nRound the exact quotient 67/13 to the nearest hundredth."}
+{"prompt": "A jacket is marked $122 and is 12% off. Someone says $14.64 is the final price. What is the actual sale price in dollars? Give the answer and one brief step.", "response": "107.36\nSubtract the $14.64 discount from $122."}
+{"prompt": "What is 12 percent of 321? Give only the number.", "response": "38.52"}
+{"prompt": "Find the median of these unsorted scores: 39, 63, 32, 27, 34. Give only the number.", "response": "34"}
+{"prompt": "An elevator starts at −56 meters relative to ground level. It rises 41 meters. What is its new elevation in meters? Give the answer and one brief step.", "response": "-15\nAdd 41 to −56."}
+{"prompt": "Calculate (58.4 + 8.65) × 5. Give only the number.", "response": "335.25"}
+{"prompt": "A set has 352 pieces. How many pieces is 5/11 of the set? Give only the number.", "response": "160"}
+{"prompt": "A rectangular carpet is 9 meters long and 5.75 meters wide. Find the area in square meters. Include the unit.", "response": "51.75 square meters"}
+{"prompt": "A performance begins at 5:43 p.m. and lasts 13 minutes. When does it finish? Give only the time.", "response": "5:56 p.m."}
+{"prompt": "A store has 202 notebooks. It sells 28 and donates 25. How many notebooks remain? Give only the number.", "response": "149"}
+{"prompt": "Solve for x in 6x + 11 = 83. Give the answer and one brief step.", "response": "12\nSubtract 11, then divide by 6."}
+{"prompt": "Divide 69 by 14. Round to two decimal places. Give only the number.", "response": "4.93"}
+{"prompt": "A jacket is marked $126 and is 15% off. Someone says $18.9 is the final price. What is the actual sale price in dollars? Write the number only.", "response": "107.1"}
+{"prompt": "What is 15 percent of 330? Write the number only.", "response": "49.5"}
+{"prompt": "Find the median of these unsorted scores: 8, 70, 9, 16. Give the answer and one brief step.", "response": "12.5\nSorted scores: 8, 9, 16, 70. Average the two middle values."}
+{"prompt": "An elevator starts at −57 meters relative to ground level. It rises 54 meters. What is its new elevation in meters? Write the number only.", "response": "-3"}
+{"prompt": "Calculate (60.7 + 9) × 6. Write the number only.", "response": "418.2"}
+{"prompt": "A set has 396 pieces. How many pieces is 4/12 of the set? Give the answer and one brief step.", "response": "132\nDivide 396 by 12 and multiply by 4."}
+{"prompt": "A rectangular carpet is 10 meters long and 2.75 meters wide. Find the area in square meters. Write the number only.", "response": "27.5"}
+{"prompt": "A performance begins at 5:54 p.m. and lasts 14 minutes. When does it finish? Give only the time.", "response": "6:08 p.m."}
+{"prompt": "A store has 205 notebooks. It sells 29 and donates 26. How many notebooks remain? Give the answer and one brief step.", "response": "150\nSubtract both 29 and 26 from 205."}
+{"prompt": "Solve for x in 7x + 12 = 96. Write the number only.", "response": "12"}
+{"prompt": "Divide 71 by 15. Round to two decimal places. Write the number only.", "response": "4.73"}
+{"prompt": "A jacket is marked $130 and is 18% off. Someone says $23.4 is the final price. What is the actual sale price in dollars? Just the number, please.", "response": "106.6"}
+{"prompt": "What is 18 percent of 339? Give the answer and one brief step.", "response": "61.02\nMultiply 339 by 18/100."}
+{"prompt": "Find the median of these unsorted scores: 75, 48, 11, 20. Just the number, please.", "response": "34"}
+{"prompt": "An elevator starts at −58 meters relative to ground level. It rises 67 meters. What is its new elevation in meters? Just the number, please.", "response": "9"}
+{"prompt": "Calculate (63 + 9.35) × 7. Give the answer and one brief step.", "response": "506.45\nAdd inside the parentheses to get 72.35, then multiply by 7."}
+{"prompt": "A set has 442 pieces. How many pieces is 3/13 of the set? Just the number, please.", "response": "102"}
+{"prompt": "A rectangular carpet is 10 meters long and 3.5 meters wide. Find the area in square meters. Just the number, please.", "response": "35"}
+{"prompt": "A performance begins at 5:37 p.m. and lasts 15 minutes. When does it finish? Give the answer and one brief step.", "response": "5:52 p.m.\nAdd 15 minutes to the start time."}
+{"prompt": "A store has 208 notebooks. It sells 30 and donates 14. How many notebooks remain? Just the number, please.", "response": "164"}
+{"prompt": "Solve for x in 8x + 13 = 109. Just the number, please.", "response": "12"}
+{"prompt": "Divide 73 by 3. Round to two decimal places. Give the answer and one brief step.", "response": "24.33\nRound the exact quotient 73/3 to the nearest hundredth."}
+{"prompt": "A jacket is marked $134 and is 22% off. Someone says $29.48 is the final price. What is the actual sale price in dollars? Give the answer and one brief step.", "response": "104.52\nSubtract the $29.48 discount from $134."}
+{"prompt": "What is 22 percent of 348? Give only the number.", "response": "76.56"}
+{"prompt": "Find the median of these unsorted scores: 34, 52, 51, 59, 56. Give only the number.", "response": "52"}
+{"prompt": "An elevator starts at −59 meters relative to ground level. It rises 10 meters. What is its new elevation in meters? Give the answer and one brief step.", "response": "-49\nAdd 10 to −59."}
+{"prompt": "Calculate (65.3 + 9.7) × 8. Give only the number.", "response": "600"}
+{"prompt": "A set has 175 pieces. How many pieces is 4/5 of the set? Give only the number.", "response": "140"}
+{"prompt": "A rectangular carpet is 10 meters long and 4.25 meters wide. Find the area in square meters. Give the answer and one brief step.", "response": "42.5\nMultiply the length by the width, 10 × 4.25."}
+{"prompt": "A performance begins at 5:48 p.m. and lasts 16 minutes. When does it finish? Give only the time.", "response": "6:04 p.m."}
+{"prompt": "A store has 211 notebooks. It sells 31 and donates 15. How many notebooks remain? Give only the number.", "response": "165"}
+{"prompt": "Solve for x in 9x + 14 = 131. Give the answer and one brief step.", "response": "13\nSubtract 14, then divide by 9."}
+{"prompt": "Divide 75 by 4. Round to two decimal places. Give only the number.", "response": "18.75"}
+{"prompt": "A jacket is marked $138 and is 30% off. Someone says $41.4 is the final price. What is the actual sale price in dollars? Write the number only.", "response": "96.6"}
+{"prompt": "What is 30 percent of 357? Write the number only.", "response": "107.1"}
+{"prompt": "Find the median of these unsorted scores: 75, 66, 26, 72. Give the answer and one brief step.", "response": "69\nSorted scores: 26, 66, 72, 75. Average the two middle values."}
+{"prompt": "An elevator starts at −60 meters relative to ground level. It rises 23 meters. What is its new elevation in meters? Write the number only.", "response": "-37"}
+{"prompt": "Calculate (67.6 + 10.05) × 2. Write the number only.", "response": "155.3"}
+{"prompt": "A set has 216 pieces. How many pieces is 4/6 of the set? Give the answer and one brief step.", "response": "144\nDivide 216 by 6 and multiply by 4."}
+{"prompt": "A rectangular carpet is 10 meters long and 5 meters wide. Find the area in square meters. Include the unit.", "response": "50 square meters"}
+{"prompt": "A performance begins at 5:31 p.m. and lasts 17 minutes. When does it finish? Give only the time.", "response": "5:48 p.m."}
+{"prompt": "A store has 214 notebooks. It sells 32 and donates 16. How many notebooks remain? Give the answer and one brief step.", "response": "166\nSubtract both 32 and 16 from 214."}
+{"prompt": "Solve for x in 3x + 15 = 54. Write the number only.", "response": "13"}
+{"prompt": "Divide 77 by 5. Round to two decimal places. Write the number only.", "response": "15.40"}
+{"prompt": "A jacket is marked $142 and is 35% off. Someone says $49.7 is the final price. What is the actual sale price in dollars? Just the number, please.", "response": "92.3"}
+{"prompt": "What is 35 percent of 366? Give the answer and one brief step.", "response": "128.1\nMultiply 366 by 35/100."}
+{"prompt": "Find the median of these unsorted scores: 61, 21, 27, 41. Just the number, please.", "response": "34"}
+{"prompt": "An elevator starts at −61 meters relative to ground level. It rises 36 meters. What is its new elevation in meters? Just the number, please.", "response": "-25"}
+{"prompt": "Calculate (69.9 + 10.4) × 3. Give the answer and one brief step.", "response": "240.9\nAdd inside the parentheses to get 80.3, then multiply by 3."}
+{"prompt": "A set has 259 pieces. How many pieces is 6/7 of the set? Just the number, please.", "response": "222"}
+{"prompt": "A rectangular carpet is 10 meters long and 5.75 meters wide. Find the area in square meters. Just the number, please.", "response": "57.5"}
+{"prompt": "A performance begins at 5:42 p.m. and lasts 18 minutes. When does it finish? Give the answer and one brief step.", "response": "6:00 p.m.\nAdd 18 minutes to the start time."}
+{"prompt": "A store has 217 notebooks. It sells 33 and donates 17. How many notebooks remain? Just the number, please.", "response": "167"}
+{"prompt": "Solve for x in 4x + 16 = 68. Just the number, please.", "response": "13"}
+{"prompt": "Divide 79 by 6. Round to two decimal places. Give the answer and one brief step.", "response": "13.17\nRound the exact quotient 79/6 to the nearest hundredth."}
+{"prompt": "A jacket is marked $146 and is 45% off. Someone says $65.7 is the final price. What is the actual sale price in dollars? Give the answer and one brief step.", "response": "80.3\nSubtract the $65.7 discount from $146."}
+{"prompt": "What is 45 percent of 375? Give only the number.", "response": "168.75"}
+{"prompt": "Find the median of these unsorted scores: 39, 43, 72, 36, 22. Give only the number.", "response": "39"}
+{"prompt": "An elevator starts at −62 meters relative to ground level. It rises 49 meters. What is its new elevation in meters? Give the answer and one brief step.", "response": "-13\nAdd 49 to −62."}
+{"prompt": "Calculate (72.2 + 10.75) × 4. Give only the number.", "response": "331.8"}
+{"prompt": "A set has 304 pieces. How many pieces is 3/8 of the set? Give only the number.", "response": "114"}
+{"prompt": "A rectangular carpet is 11 meters long and 2.75 meters wide. Find the area in square meters. Give the answer and one brief step.", "response": "30.25\nMultiply the length by the width, 11 × 2.75."}
+{"prompt": "A performance begins at 5:53 p.m. and lasts 19 minutes. When does it finish? Give only the time.", "response": "6:12 p.m."}
+{"prompt": "A store has 220 notebooks. It sells 34 and donates 18. How many notebooks remain? Give only the number.", "response": "168"}
+{"prompt": "Solve for x in 5x + 17 = 87. Give the answer and one brief step.", "response": "14\nSubtract 17, then divide by 5."}
+{"prompt": "Divide 81 by 7. Round to two decimal places. Give only the number.", "response": "11.57"}
+{"prompt": "A jacket is marked $150 and is 55% off. Someone says $82.5 is the final price. What is the actual sale price in dollars? Write the number only.", "response": "67.5"}
+{"prompt": "What is 55 percent of 384? Write the number only.", "response": "211.2"}
+{"prompt": "Find the median of these unsorted scores: 52, 49, 26, 68. Give the answer and one brief step.", "response": "50.5\nSorted scores: 26, 49, 52, 68. Average the two middle values."}
+{"prompt": "An elevator starts at −63 meters relative to ground level. It rises 62 meters. What is its new elevation in meters? Write the number only.", "response": "-1"}
+{"prompt": "Calculate (74.5 + 11.1) × 5. Write the number only.", "response": "428"}
+{"prompt": "A set has 351 pieces. How many pieces is 8/9 of the set? Give the answer and one brief step.", "response": "312\nDivide 351 by 9 and multiply by 8."}
+{"prompt": "A rectangular carpet is 11 meters long and 3.5 meters wide. Find the area in square meters. Write the number only.", "response": "38.5"}
+{"prompt": "A performance begins at 5:36 p.m. and lasts 20 minutes. When does it finish? Give only the time.", "response": "5:56 p.m."}
+{"prompt": "A store has 223 notebooks. It sells 35 and donates 19. How many notebooks remain? Give the answer and one brief step.", "response": "169\nSubtract both 35 and 19 from 223."}
+{"prompt": "Solve for x in 6x + 18 = 102. Write the number only.", "response": "14"}
+{"prompt": "Divide 83 by 8. Round to two decimal places. Write the number only.", "response": "10.38"}
+{"prompt": "A jacket is marked $154 and is 12% off. Someone says $18.48 is the final price. What is the actual sale price in dollars? Just the number, please.", "response": "135.52"}
+{"prompt": "What is 12 percent of 393? Give the answer and one brief step.", "response": "47.16\nMultiply 393 by 12/100."}
+{"prompt": "Find the median of these unsorted scores: 63, 21, 35, 65. Just the number, please.", "response": "49"}
+{"prompt": "An elevator starts at −64 meters relative to ground level. It rises 75 meters. What is its new elevation in meters? Just the number, please.", "response": "11"}
+{"prompt": "Calculate (76.8 + 11.45) × 6. Give the answer and one brief step.", "response": "529.5\nAdd inside the parentheses to get 88.25, then multiply by 6."}
+{"prompt": "A set has 400 pieces. How many pieces is 6/10 of the set? Just the number, please.", "response": "240"}
+{"prompt": "A rectangular carpet is 11 meters long and 4.25 meters wide. Find the area in square meters. Include the unit.", "response": "46.75 square meters"}
+{"prompt": "A performance begins at 6:47 p.m. and lasts 21 minutes. When does it finish? Give the answer and one brief step.", "response": "7:08 p.m.\nAdd 21 minutes to the start time."}
+{"prompt": "A store has 226 notebooks. It sells 36 and donates 20. How many notebooks remain? Just the number, please.", "response": "170"}
+{"prompt": "Solve for x in 7x + 19 = 117. Just the number, please.", "response": "14"}
+{"prompt": "Divide 85 by 9. Round to two decimal places. Give the answer and one brief step.", "response": "9.44\nRound the exact quotient 85/9 to the nearest hundredth."}
+{"prompt": "A jacket is marked $158 and is 15% off. Someone says $23.7 is the final price. What is the actual sale price in dollars? Give the answer and one brief step.", "response": "134.3\nSubtract the $23.7 discount from $158."}
+{"prompt": "What is 15 percent of 402? Give only the number.", "response": "60.3"}
+{"prompt": "Find the median of these unsorted scores: 60, 18, 40, 24, 28. Give only the number.", "response": "28"}
+{"prompt": "An elevator starts at −65 meters relative to ground level. It rises 18 meters. What is its new elevation in meters? Give the answer and one brief step.", "response": "-47\nAdd 18 to −65."}
+{"prompt": "Calculate (79.1 + 11.8) × 7. Give only the number.", "response": "636.3"}
+{"prompt": "A set has 451 pieces. How many pieces is 4/11 of the set? Give only the number.", "response": "164"}
+{"prompt": "A rectangular carpet is 11 meters long and 5 meters wide. Find the area in square meters. Give the answer and one brief step.", "response": "55\nMultiply the length by the width, 11 × 5."}
+{"prompt": "A performance begins at 6:58 p.m. and lasts 22 minutes. When does it finish? Give only the time.", "response": "7:20 p.m."}
+{"prompt": "A store has 229 notebooks. It sells 37 and donates 21. How many notebooks remain? Give only the number.", "response": "171"}
+{"prompt": "Solve for x in 8x + 9 = 129. Give the answer and one brief step.", "response": "15\nSubtract 9, then divide by 8."}
+{"prompt": "Divide 87 by 10. Round to two decimal places. Give only the number.", "response": "8.70"}
+{"prompt": "A jacket is marked $162 and is 18% off. Someone says $29.16 is the final price. What is the actual sale price in dollars? Write the number only.", "response": "132.84"}
+{"prompt": "What is 18 percent of 411? Write the number only.", "response": "73.98"}
+{"prompt": "Find the median of these unsorted scores: 32, 30, 43, 51. Give the answer and one brief step.", "response": "37.5\nSorted scores: 30, 32, 43, 51. Average the two middle values."}
+{"prompt": "An elevator starts at −66 meters relative to ground level. It rises 31 meters. What is its new elevation in meters? Write the number only.", "response": "-35"}
+{"prompt": "Calculate (81.4 + 12.15) × 8. Write the number only.", "response": "748.4"}
+{"prompt": "A set has 504 pieces. How many pieces is 2/12 of the set? Give the answer and one brief step.", "response": "84\nDivide 504 by 12 and multiply by 2."}
+{"prompt": "A rectangular carpet is 11 meters long and 5.75 meters wide. Find the area in square meters. Write the number only.", "response": "63.25"}
+{"prompt": "A performance begins at 6:41 p.m. and lasts 23 minutes. When does it finish? Give only the time.", "response": "7:04 p.m."}
+{"prompt": "A store has 232 notebooks. It sells 21 and donates 22. How many notebooks remain? Give the answer and one brief step.", "response": "189\nSubtract both 21 and 22 from 232."}
+{"prompt": "Solve for x in 9x + 10 = 145. Write the number only.", "response": "15"}
+{"prompt": "Divide 89 by 11. Round to two decimal places. Write the number only.", "response": "8.09"}
+{"prompt": "A jacket is marked $166 and is 22% off. Someone says $36.52 is the final price. What is the actual sale price in dollars? Just the number, please.", "response": "129.48"}
+{"prompt": "What is 22 percent of 420? Give the answer and one brief step.", "response": "92.4\nMultiply 420 by 22/100."}
+{"prompt": "Find the median of these unsorted scores: 49, 36, 25, 51. Just the number, please.", "response": "42.5"}
+{"prompt": "An elevator starts at −67 meters relative to ground level. It rises 44 meters. What is its new elevation in meters? Just the number, please.", "response": "-23"}
+{"prompt": "Calculate (83.7 + 12.5) × 2. Give the answer and one brief step.", "response": "192.4\nAdd inside the parentheses to get 96.2, then multiply by 2."}
+{"prompt": "A set has 559 pieces. How many pieces is 12/13 of the set? Just the number, please.", "response": "516"}
+{"prompt": "A rectangular carpet is 12 meters long and 2.75 meters wide. Find the area in square meters. Just the number, please.", "response": "33"}
+{"prompt": "A performance begins at 6:52 p.m. and lasts 24 minutes. When does it finish? Give the answer and one brief step.", "response": "7:16 p.m.\nAdd 24 minutes to the start time."}
+{"prompt": "A store has 235 notebooks. It sells 22 and donates 23. How many notebooks remain? Just the number, please.", "response": "190"}
+{"prompt": "Solve for x in 3x + 11 = 56. Just the number, please.", "response": "15"}
+{"prompt": "Divide 91 by 12. Round to two decimal places. Give the answer and one brief step.", "response": "7.58\nRound the exact quotient 91/12 to the nearest hundredth."}
+{"prompt": "A jacket is marked $170 and is 30% off. Someone says $51 is the final price. What is the actual sale price in dollars? Give the answer and one brief step.", "response": "119\nSubtract the $51 discount from $170."}
+{"prompt": "What is 30 percent of 429? Give only the number.", "response": "128.7"}
+{"prompt": "Find the median of these unsorted scores: 63, 69, 61, 24, 77. Give only the number.", "response": "63"}
+{"prompt": "An elevator starts at −68 meters relative to ground level. It rises 57 meters. What is its new elevation in meters? Give the answer and one brief step.", "response": "-11\nAdd 57 to −68."}
+{"prompt": "Calculate (86 + 12.85) × 3. Give only the number.", "response": "296.55"}
+{"prompt": "A set has 220 pieces. How many pieces is 1/5 of the set? Give only the number.", "response": "44"}
+{"prompt": "A rectangular carpet is 12 meters long and 3.5 meters wide. Find the area in square meters. Include the unit.", "response": "42 square meters"}
+{"prompt": "A performance begins at 6:35 p.m. and lasts 25 minutes. When does it finish? Give only the time.", "response": "7:00 p.m."}
+{"prompt": "A store has 238 notebooks. It sells 23 and donates 24. How many notebooks remain? Give only the number.", "response": "191"}
+{"prompt": "Solve for x in 4x + 12 = 76. Give the answer and one brief step.", "response": "16\nSubtract 12, then divide by 4."}
+{"prompt": "Divide 93 by 13. Round to two decimal places. Give only the number.", "response": "7.15"}
+{"prompt": "A jacket is marked $174 and is 35% off. Someone says $60.9 is the final price. What is the actual sale price in dollars? Write the number only.", "response": "113.1"}
+{"prompt": "What is 35 percent of 438? Write the number only.", "response": "153.3"}
+{"prompt": "Find the median of these unsorted scores: 36, 20, 70, 49. Give the answer and one brief step.", "response": "42.5\nSorted scores: 20, 36, 49, 70. Average the two middle values."}
+{"prompt": "An elevator starts at −69 meters relative to ground level. It rises 70 meters. What is its new elevation in meters? Write the number only.", "response": "1"}
+{"prompt": "Calculate (88.3 + 13.2) × 4. Write the number only.", "response": "406"}
+{"prompt": "A set has 270 pieces. How many pieces is 3/6 of the set? Give the answer and one brief step.", "response": "135\nDivide 270 by 6 and multiply by 3."}
+{"prompt": "A rectangular carpet is 12 meters long and 4.25 meters wide. Find the area in square meters. Write the number only.", "response": "51"}
+{"prompt": "A performance begins at 6:46 p.m. and lasts 26 minutes. When does it finish? Give only the time.", "response": "7:12 p.m."}
+{"prompt": "A store has 241 notebooks. It sells 24 and donates 25. How many notebooks remain? Give the answer and one brief step.", "response": "192\nSubtract both 24 and 25 from 241."}
+{"prompt": "Solve for x in 5x + 13 = 93. Write the number only.", "response": "16"}
+{"prompt": "Divide 95 by 14. Round to two decimal places. Write the number only.", "response": "6.79"}
+{"prompt": "A jacket is marked $178 and is 45% off. Someone says $80.1 is the final price. What is the actual sale price in dollars? Just the number, please.", "response": "97.9"}
+{"prompt": "What is 45 percent of 447? Give the answer and one brief step.", "response": "201.15\nMultiply 447 by 45/100."}
+{"prompt": "Find the median of these unsorted scores: 31, 18, 21, 75. Just the number, please.", "response": "26"}
+{"prompt": "An elevator starts at −70 meters relative to ground level. It rises 13 meters. What is its new elevation in meters? Just the number, please.", "response": "-57"}
+{"prompt": "Calculate (90.6 + 13.55) × 5. Give the answer and one brief step.", "response": "520.75\nAdd inside the parentheses to get 104.15, then multiply by 5."}
+{"prompt": "A set has 322 pieces. How many pieces is 3/7 of the set? Just the number, please.", "response": "138"}
+{"prompt": "A rectangular carpet is 12 meters long and 5 meters wide. Find the area in square meters. Just the number, please.", "response": "60"}
+{"prompt": "A performance begins at 6:57 p.m. and lasts 27 minutes. When does it finish? Give the answer and one brief step.", "response": "7:24 p.m.\nAdd 27 minutes to the start time."}
+{"prompt": "A store has 244 notebooks. It sells 25 and donates 26. How many notebooks remain? Just the number, please.", "response": "193"}
+{"prompt": "Solve for x in 6x + 14 = 110. Just the number, please.", "response": "16"}
+{"prompt": "Divide 97 by 15. Round to two decimal places. Give the answer and one brief step.", "response": "6.47\nRound the exact quotient 97/15 to the nearest hundredth."}
+{"prompt": "A jacket is marked $182 and is 55% off. Someone says $100.1 is the final price. What is the actual sale price in dollars? Give the answer and one brief step.", "response": "81.9\nSubtract the $100.1 discount from $182."}
+{"prompt": "What is 55 percent of 456? Give only the number.", "response": "250.8"}
+{"prompt": "Find the median of these unsorted scores: 43, 27, 38, 50, 24. Give only the number.", "response": "38"}
+{"prompt": "An elevator starts at −71 meters relative to ground level. It rises 26 meters. What is its new elevation in meters? Give the answer and one brief step.", "response": "-45\nAdd 26 to −71."}
+{"prompt": "Calculate (92.9 + 13.9) × 6. Give only the number.", "response": "640.8"}
+{"prompt": "A set has 376 pieces. How many pieces is 5/8 of the set? Give only the number.", "response": "235"}
+{"prompt": "A rectangular carpet is 12 meters long and 5.75 meters wide. Find the area in square meters. Give the answer and one brief step.", "response": "69\nMultiply the length by the width, 12 × 5.75."}
+{"prompt": "A performance begins at 6:40 p.m. and lasts 28 minutes. When does it finish? Give only the time.", "response": "7:08 p.m."}
+{"prompt": "A store has 247 notebooks. It sells 26 and donates 14. How many notebooks remain? Give only the number.", "response": "207"}
+{"prompt": "Solve for x in 7x + 15 = 134. Give the answer and one brief step.", "response": "17\nSubtract 15, then divide by 7."}
+{"prompt": "Divide 99 by 3. Round to two decimal places. Give only the number.", "response": "33.00"}
+{"prompt": "Please convert 0.027 meters to centimeters. Write just the number.", "response": "2.7"}
+{"prompt": "Please convert 0.027 to centimeters. Give only the number if you can.", "response": "What is the starting length unit?"}
+{"prompt": "I measured 0.073 meters. What is that in centimeters? Give the number and unit.", "response": "7.3 cm"}
+{"prompt": "Please convert 0.073 to centimeters. Give only the number if you can.", "response": "What is the starting length unit?"}
+{"prompt": "Please convert 0.119 meters to centimeters. Write just the number.", "response": "11.9"}
+{"prompt": "Please convert 0.119 to centimeters. Give only the number if you can.", "response": "What is the starting length unit?"}
+{"prompt": "I measured 0.165 meters. What is that in centimeters? Give the number and unit.", "response": "16.5 cm"}
+{"prompt": "Please convert 0.165 to centimeters. Give only the number if you can.", "response": "What is the starting length unit?"}
+{"prompt": "Please convert 0.211 meters to centimeters. Write just the number.", "response": "21.1"}
+{"prompt": "Please convert 0.211 to centimeters. Give only the number if you can.", "response": "What is the starting length unit?"}
+{"prompt": "I measured 0.257 meters. What is that in centimeters? Give the number and unit.", "response": "25.7 cm"}
+{"prompt": "Please convert 0.257 to centimeters. Give only the number if you can.", "response": "What is the starting length unit?"}
+{"prompt": "Please convert 0.303 meters to centimeters. Write just the number.", "response": "30.3"}
+{"prompt": "Please convert 0.303 to centimeters. Give only the number if you can.", "response": "What is the starting length unit?"}
+{"prompt": "I measured 0.349 meters. What is that in centimeters? Give the number and unit.", "response": "34.9 cm"}
+{"prompt": "Please convert 0.349 to centimeters. Give only the number if you can.", "response": "What is the starting length unit?"}
+{"prompt": "Please convert 0.395 meters to centimeters. Write just the number.", "response": "39.5"}
+{"prompt": "Please convert 0.395 to centimeters. Give only the number if you can.", "response": "What is the starting length unit?"}
+{"prompt": "I measured 0.441 meters. What is that in centimeters? Give the number and unit.", "response": "44.1 cm"}
+{"prompt": "Please convert 0.441 to centimeters. Give only the number if you can.", "response": "What is the starting length unit?"}
+{"prompt": "Please convert 0.487 meters to centimeters. Write just the number.", "response": "48.7"}
+{"prompt": "Please convert 0.487 to centimeters. Give only the number if you can.", "response": "What is the starting length unit?"}
+{"prompt": "I measured 0.533 meters. What is that in centimeters? Give the number and unit.", "response": "53.3 cm"}
+{"prompt": "Please convert 0.533 to centimeters. Give only the number if you can.", "response": "What is the starting length unit?"}
+{"prompt": "Please convert 0.579 meters to centimeters. Write just the number.", "response": "57.9"}
+{"prompt": "Please convert 0.579 to centimeters. Give only the number if you can.", "response": "What is the starting length unit?"}
+{"prompt": "I measured 0.625 meters. What is that in centimeters? Give the number and unit.", "response": "62.5 cm"}
+{"prompt": "Please convert 0.625 to centimeters. Give only the number if you can.", "response": "What is the starting length unit?"}
+{"prompt": "Please convert 0.671 meters to centimeters. Write just the number.", "response": "67.1"}
+{"prompt": "Please convert 0.671 to centimeters. Give only the number if you can.", "response": "What is the starting length unit?"}
+{"prompt": "I measured 0.717 meters. What is that in centimeters? Give the number and unit.", "response": "71.7 cm"}
+{"prompt": "Please convert 0.717 to centimeters. Give only the number if you can.", "response": "What is the starting length unit?"}
+{"prompt": "Please convert 0.763 meters to centimeters. Write just the number.", "response": "76.3"}
+{"prompt": "Please convert 0.763 to centimeters. Give only the number if you can.", "response": "What is the starting length unit?"}
+{"prompt": "I measured 0.809 meters. What is that in centimeters? Give the number and unit.", "response": "80.9 cm"}
+{"prompt": "Please convert 0.809 to centimeters. Give only the number if you can.", "response": "What is the starting length unit?"}
+{"prompt": "Please convert 0.855 meters to centimeters. Write just the number.", "response": "85.5"}
+{"prompt": "Please convert 0.855 to centimeters. Give only the number if you can.", "response": "What is the starting length unit?"}
+{"prompt": "I measured 0.901 meters. What is that in centimeters? Give the number and unit.", "response": "90.1 cm"}
+{"prompt": "Please convert 0.901 to centimeters. Give only the number if you can.", "response": "What is the starting length unit?"}
+{"prompt": "Please convert 0.947 meters to centimeters. Write just the number.", "response": "94.7"}
+{"prompt": "Please convert 0.947 to centimeters. Give only the number if you can.", "response": "What is the starting length unit?"}
+{"prompt": "I measured 0.993 meters. What is that in centimeters? Give the number and unit.", "response": "99.3 cm"}
+{"prompt": "Please convert 0.993 to centimeters. Give only the number if you can.", "response": "What is the starting length unit?"}
+{"prompt": "Please convert 1.039 meters to centimeters. Write just the number.", "response": "103.9"}
+{"prompt": "Please convert 1.039 to centimeters. Give only the number if you can.", "response": "What is the starting length unit?"}
+{"prompt": "I measured 1.085 meters. What is that in centimeters? Give the number and unit.", "response": "108.5 cm"}
+{"prompt": "Please convert 1.085 to centimeters. Give only the number if you can.", "response": "What is the starting length unit?"}
+{"prompt": "Please convert 0.355 minutes to seconds. Write just the number.", "response": "21.3"}
+{"prompt": "Please convert 0.355 to seconds. Give only the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "I measured 0.820 minutes. What is that in seconds? Give the number and unit.", "response": "49.2 s"}
+{"prompt": "Please convert 0.820 to seconds. Give only the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "Please convert 1.285 minutes to seconds. Write just the number.", "response": "77.1"}
+{"prompt": "Please convert 1.285 to seconds. Give only the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "I measured 1.750 minutes. What is that in seconds? Give the number and unit.", "response": "105 s"}
+{"prompt": "Please convert 1.750 to seconds. Give only the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "Please convert 2.215 minutes to seconds. Write just the number.", "response": "132.9"}
+{"prompt": "Please convert 2.215 to seconds. Give only the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "I measured 2.680 minutes. What is that in seconds? Give the number and unit.", "response": "160.8 s"}
+{"prompt": "Please convert 2.680 to seconds. Give only the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "Please convert 3.145 minutes to seconds. Write just the number.", "response": "188.7"}
+{"prompt": "Please convert 3.145 to seconds. Give only the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "I measured 3.610 minutes. What is that in seconds? Give the number and unit.", "response": "216.6 s"}
+{"prompt": "Please convert 3.610 to seconds. Give only the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "Please convert 4.075 minutes to seconds. Write just the number.", "response": "244.5"}
+{"prompt": "Please convert 4.075 to seconds. Give only the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "I measured 4.540 minutes. What is that in seconds? Give the number and unit.", "response": "272.4 s"}
+{"prompt": "Please convert 4.540 to seconds. Give only the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "Please convert 5.005 minutes to seconds. Write just the number.", "response": "300.3"}
+{"prompt": "Please convert 5.005 to seconds. Give only the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "I measured 5.470 minutes. What is that in seconds? Give the number and unit.", "response": "328.2 s"}
+{"prompt": "Please convert 5.470 to seconds. Give only the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "Please convert 5.935 minutes to seconds. Write just the number.", "response": "356.1"}
+{"prompt": "Please convert 5.935 to seconds. Give only the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "I measured 6.400 minutes. What is that in seconds? Give the number and unit.", "response": "384 s"}
+{"prompt": "Please convert 6.400 to seconds. Give only the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "Please convert 6.865 minutes to seconds. Write just the number.", "response": "411.9"}
+{"prompt": "Please convert 6.865 to seconds. Give only the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "I measured 7.330 minutes. What is that in seconds? Give the number and unit.", "response": "439.8 s"}
+{"prompt": "Please convert 7.330 to seconds. Give only the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "Please convert 7.795 minutes to seconds. Write just the number.", "response": "467.7"}
+{"prompt": "Please convert 7.795 to seconds. Give only the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "I measured 8.260 minutes. What is that in seconds? Give the number and unit.", "response": "495.6 s"}
+{"prompt": "Please convert 8.260 to seconds. Give only the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "Please convert 8.725 minutes to seconds. Write just the number.", "response": "523.5"}
+{"prompt": "Please convert 8.725 to seconds. Give only the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "I measured 9.190 minutes. What is that in seconds? Give the number and unit.", "response": "551.4 s"}
+{"prompt": "Please convert 9.190 to seconds. Give only the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "Please convert 9.655 minutes to seconds. Write just the number.", "response": "579.3"}
+{"prompt": "Please convert 9.655 to seconds. Give only the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "I measured 10.120 minutes. What is that in seconds? Give the number and unit.", "response": "607.2 s"}
+{"prompt": "Please convert 10.120 to seconds. Give only the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "Please convert 10.585 minutes to seconds. Write just the number.", "response": "635.1"}
+{"prompt": "Please convert 10.585 to seconds. Give only the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "I measured 11.050 minutes. What is that in seconds? Give the number and unit.", "response": "663 s"}
+{"prompt": "Please convert 11.050 to seconds. Give only the number if you can.", "response": "What is the starting time unit?"}
+{"prompt": "Please convert -24.575°C to degrees Fahrenheit. Write just the number.", "response": "-12.235"}
+{"prompt": "Please convert -24.575 to degrees Fahrenheit. Give only the number if you can.", "response": "What is the starting temperature scale?"}
+{"prompt": "I measured -22.450°C. What is that in degrees Fahrenheit? Give the number and unit.", "response": "-8.41 °F"}
+{"prompt": "Please convert -22.450 to degrees Fahrenheit. Give only the number if you can.", "response": "What is the starting temperature scale?"}
+{"prompt": "Please convert -20.325°C to degrees Fahrenheit. Write just the number.", "response": "-4.585"}
+{"prompt": "Please convert -20.325 to degrees Fahrenheit. Give only the number if you can.", "response": "What is the starting temperature scale?"}
+{"prompt": "I measured -18.200°C. What is that in degrees Fahrenheit? Give the number and unit.", "response": "-0.76 °F"}
+{"prompt": "Please convert -18.200 to degrees Fahrenheit. Give only the number if you can.", "response": "What is the starting temperature scale?"}
+{"prompt": "Please convert -16.075°C to degrees Fahrenheit. Write just the number.", "response": "3.065"}
+{"prompt": "Please convert -16.075 to degrees Fahrenheit. Give only the number if you can.", "response": "What is the starting temperature scale?"}
+{"prompt": "I measured -13.950°C. What is that in degrees Fahrenheit? Give the number and unit.", "response": "6.89 °F"}
+{"prompt": "Please convert -13.950 to degrees Fahrenheit. Give only the number if you can.", "response": "What is the starting temperature scale?"}
+{"prompt": "Please convert -11.825°C to degrees Fahrenheit. Write just the number.", "response": "10.715"}
+{"prompt": "Please convert -11.825 to degrees Fahrenheit. Give only the number if you can.", "response": "What is the starting temperature scale?"}
+{"prompt": "I measured -9.700°C. What is that in degrees Fahrenheit? Give the number and unit.", "response": "14.54 °F"}
+{"prompt": "Please convert -9.700 to degrees Fahrenheit. Give only the number if you can.", "response": "What is the starting temperature scale?"}
+{"prompt": "Please convert -7.575°C to degrees Fahrenheit. Write just the number.", "response": "18.365"}
+{"prompt": "Please convert -7.575 to degrees Fahrenheit. Give only the number if you can.", "response": "What is the starting temperature scale?"}
+{"prompt": "I measured -5.450°C. What is that in degrees Fahrenheit? Give the number and unit.", "response": "22.19 °F"}
+{"prompt": "Please convert -5.450 to degrees Fahrenheit. Give only the number if you can.", "response": "What is the starting temperature scale?"}
+{"prompt": "Please convert -3.325°C to degrees Fahrenheit. Write just the number.", "response": "26.015"}
+{"prompt": "Please convert -3.325 to degrees Fahrenheit. Give only the number if you can.", "response": "What is the starting temperature scale?"}
+{"prompt": "I measured -1.200°C. What is that in degrees Fahrenheit? Give the number and unit.", "response": "29.84 °F"}
+{"prompt": "Please convert -1.200 to degrees Fahrenheit. Give only the number if you can.", "response": "What is the starting temperature scale?"}
+{"prompt": "Please convert 0.925°C to degrees Fahrenheit. Write just the number.", "response": "33.665"}
+{"prompt": "Please convert 0.925 to degrees Fahrenheit. Give only the number if you can.", "response": "What is the starting temperature scale?"}
+{"prompt": "I measured 3.050°C. What is that in degrees Fahrenheit? Give the number and unit.", "response": "37.49 °F"}
+{"prompt": "Please convert 3.050 to degrees Fahrenheit. Give only the number if you can.", "response": "What is the starting temperature scale?"}
+{"prompt": "Please convert 5.175°C to degrees Fahrenheit. Write just the number.", "response": "41.315"}
+{"prompt": "Please convert 5.175 to degrees Fahrenheit. Give only the number if you can.", "response": "What is the starting temperature scale?"}
+{"prompt": "I measured 7.300°C. What is that in degrees Fahrenheit? Give the number and unit.", "response": "45.14 °F"}
+{"prompt": "Please convert 7.300 to degrees Fahrenheit. Give only the number if you can.", "response": "What is the starting temperature scale?"}
+{"prompt": "Please convert 9.425°C to degrees Fahrenheit. Write just the number.", "response": "48.965"}
+{"prompt": "Please convert 9.425 to degrees Fahrenheit. Give only the number if you can.", "response": "What is the starting temperature scale?"}
+{"prompt": "I measured 11.550°C. What is that in degrees Fahrenheit? Give the number and unit.", "response": "52.79 °F"}
+{"prompt": "Please convert 11.550 to degrees Fahrenheit. Give only the number if you can.", "response": "What is the starting temperature scale?"}
+{"prompt": "Please convert 13.675°C to degrees Fahrenheit. Write just the number.", "response": "56.615"}
+{"prompt": "Please convert 13.675 to degrees Fahrenheit. Give only the number if you can.", "response": "What is the starting temperature scale?"}
+{"prompt": "I measured 15.800°C. What is that in degrees Fahrenheit? Give the number and unit.", "response": "60.44 °F"}
+{"prompt": "Please convert 15.800 to degrees Fahrenheit. Give only the number if you can.", "response": "What is the starting temperature scale?"}
+{"prompt": "Please convert 17.925°C to degrees Fahrenheit. Write just the number.", "response": "64.265"}
+{"prompt": "Please convert 17.925 to degrees Fahrenheit. Give only the number if you can.", "response": "What is the starting temperature scale?"}
+{"prompt": "I measured 20.050°C. What is that in degrees Fahrenheit? Give the number and unit.", "response": "68.09 °F"}
+{"prompt": "Please convert 20.050 to degrees Fahrenheit. Give only the number if you can.", "response": "What is the starting temperature scale?"}
+{"prompt": "Please convert 22.175°C to degrees Fahrenheit. Write just the number.", "response": "71.915"}
+{"prompt": "Please convert 22.175 to degrees Fahrenheit. Give only the number if you can.", "response": "What is the starting temperature scale?"}
+{"prompt": "I measured 24.300°C. What is that in degrees Fahrenheit? Give the number and unit.", "response": "75.74 °F"}
+{"prompt": "Please convert 24.300 to degrees Fahrenheit. Give only the number if you can.", "response": "What is the starting temperature scale?"}
+{"prompt": "Please convert 0.065 MB to bytes. Write just the number.", "response": "65000"}
+{"prompt": "Please convert 0.065 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "I measured 0.200 MB. What is that in bytes? Give the number and unit.", "response": "200000 bytes"}
+{"prompt": "Please convert 0.200 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "Please convert 0.335 MB to bytes. Write just the number.", "response": "335000"}
+{"prompt": "Please convert 0.335 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "I measured 0.470 MB. What is that in bytes? Give the number and unit.", "response": "470000 bytes"}
+{"prompt": "Please convert 0.470 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "Please convert 0.605 MB to bytes. Write just the number.", "response": "605000"}
+{"prompt": "Please convert 0.605 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "I measured 0.740 MB. What is that in bytes? Give the number and unit.", "response": "740000 bytes"}
+{"prompt": "Please convert 0.740 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "Please convert 0.875 MB to bytes. Write just the number.", "response": "875000"}
+{"prompt": "Please convert 0.875 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "I measured 1.010 MB. What is that in bytes? Give the number and unit.", "response": "1010000 bytes"}
+{"prompt": "Please convert 1.010 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "Please convert 1.145 MB to bytes. Write just the number.", "response": "1145000"}
+{"prompt": "Please convert 1.145 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "I measured 1.280 MB. What is that in bytes? Give the number and unit.", "response": "1280000 bytes"}
+{"prompt": "Please convert 1.280 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "Please convert 1.415 MB to bytes. Write just the number.", "response": "1415000"}
+{"prompt": "Please convert 1.415 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "I measured 1.550 MB. What is that in bytes? Give the number and unit.", "response": "1550000 bytes"}
+{"prompt": "Please convert 1.550 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "Please convert 1.685 MB to bytes. Write just the number.", "response": "1685000"}
+{"prompt": "Please convert 1.685 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "I measured 1.820 MB. What is that in bytes? Give the number and unit.", "response": "1820000 bytes"}
+{"prompt": "Please convert 1.820 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "Please convert 1.955 MB to bytes. Write just the number.", "response": "1955000"}
+{"prompt": "Please convert 1.955 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "I measured 2.090 MB. What is that in bytes? Give the number and unit.", "response": "2090000 bytes"}
+{"prompt": "Please convert 2.090 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "Please convert 2.225 MB to bytes. Write just the number.", "response": "2225000"}
+{"prompt": "Please convert 2.225 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "I measured 2.360 MB. What is that in bytes? Give the number and unit.", "response": "2360000 bytes"}
+{"prompt": "Please convert 2.360 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "Please convert 2.495 MB to bytes. Write just the number.", "response": "2495000"}
+{"prompt": "Please convert 2.495 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "I measured 2.630 MB. What is that in bytes? Give the number and unit.", "response": "2630000 bytes"}
+{"prompt": "Please convert 2.630 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "Please convert 2.765 MB to bytes. Write just the number.", "response": "2765000"}
+{"prompt": "Please convert 2.765 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "I measured 2.900 MB. What is that in bytes? Give the number and unit.", "response": "2900000 bytes"}
+{"prompt": "Please convert 2.900 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "Please convert 3.035 MB to bytes. Write just the number.", "response": "3035000"}
+{"prompt": "Please convert 3.035 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "I measured 3.170 MB. What is that in bytes? Give the number and unit.", "response": "3170000 bytes"}
+{"prompt": "Please convert 3.170 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "Please convert 0.0625 MiB to bytes. Write just the number.", "response": "65536"}
+{"prompt": "Please convert 0.0625 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "I measured 0.5000 MiB. What is that in bytes? Give the number and unit.", "response": "524288 bytes"}
+{"prompt": "Please convert 0.5000 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "Please convert 0.9375 MiB to bytes. Write just the number.", "response": "983040"}
+{"prompt": "Please convert 0.9375 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "I measured 1.3750 MiB. What is that in bytes? Give the number and unit.", "response": "1441792 bytes"}
+{"prompt": "Please convert 1.3750 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "Please convert 1.8125 MiB to bytes. Write just the number.", "response": "1900544"}
+{"prompt": "Please convert 1.8125 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "I measured 2.2500 MiB. What is that in bytes? Give the number and unit.", "response": "2359296 bytes"}
+{"prompt": "Please convert 2.2500 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "Please convert 2.6875 MiB to bytes. Write just the number.", "response": "2818048"}
+{"prompt": "Please convert 2.6875 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "I measured 3.1250 MiB. What is that in bytes? Give the number and unit.", "response": "3276800 bytes"}
+{"prompt": "Please convert 3.1250 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "Please convert 3.5625 MiB to bytes. Write just the number.", "response": "3735552"}
+{"prompt": "Please convert 3.5625 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "I measured 4.0000 MiB. What is that in bytes? Give the number and unit.", "response": "4194304 bytes"}
+{"prompt": "Please convert 4.0000 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "Please convert 4.4375 MiB to bytes. Write just the number.", "response": "4653056"}
+{"prompt": "Please convert 4.4375 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "I measured 4.8750 MiB. What is that in bytes? Give the number and unit.", "response": "5111808 bytes"}
+{"prompt": "Please convert 4.8750 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "Please convert 5.3125 MiB to bytes. Write just the number.", "response": "5570560"}
+{"prompt": "Please convert 5.3125 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "I measured 5.7500 MiB. What is that in bytes? Give the number and unit.", "response": "6029312 bytes"}
+{"prompt": "Please convert 5.7500 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "Please convert 6.1875 MiB to bytes. Write just the number.", "response": "6488064"}
+{"prompt": "Please convert 6.1875 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "I measured 6.6250 MiB. What is that in bytes? Give the number and unit.", "response": "6946816 bytes"}
+{"prompt": "Please convert 6.6250 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "Please convert 7.0625 MiB to bytes. Write just the number.", "response": "7405568"}
+{"prompt": "Please convert 7.0625 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "I measured 7.5000 MiB. What is that in bytes? Give the number and unit.", "response": "7864320 bytes"}
+{"prompt": "Please convert 7.5000 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "Please convert 7.9375 MiB to bytes. Write just the number.", "response": "8323072"}
+{"prompt": "Please convert 7.9375 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "I measured 8.3750 MiB. What is that in bytes? Give the number and unit.", "response": "8781824 bytes"}
+{"prompt": "Please convert 8.3750 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "Please convert 8.8125 MiB to bytes. Write just the number.", "response": "9240576"}
+{"prompt": "Please convert 8.8125 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "I measured 9.2500 MiB. What is that in bytes? Give the number and unit.", "response": "9699328 bytes"}
+{"prompt": "Please convert 9.2500 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "Please convert 9.6875 MiB to bytes. Write just the number.", "response": "10158080"}
+{"prompt": "Please convert 9.6875 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "I measured 10.1250 MiB. What is that in bytes? Give the number and unit.", "response": "10616832 bytes"}
+{"prompt": "Please convert 10.1250 to bytes. Give only the number if you can.", "response": "What is the starting data unit?"}
+{"prompt": "Please convert 0.245 UK imperial quarts to milliliters. Round to two decimal places. Write just the number.", "response": "278.45"}
+{"prompt": "Please convert 0.245 quarts to milliliters. Round to two decimal places. Give only the number if you can.", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "I measured 0.600 UK imperial quarts. What is that in milliliters? Round to two decimal places. Give the number and unit.", "response": "681.91 mL"}
+{"prompt": "Please convert 0.600 quarts to milliliters. Round to two decimal places. Give only the number if you can.", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "Please convert 0.955 UK imperial quarts to milliliters. Round to two decimal places. Write just the number.", "response": "1085.38"}
+{"prompt": "Please convert 0.955 quarts to milliliters. Round to two decimal places. Give only the number if you can.", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "I measured 1.310 UK imperial quarts. What is that in milliliters? Round to two decimal places. Give the number and unit.", "response": "1488.84 mL"}
+{"prompt": "Please convert 1.310 quarts to milliliters. Round to two decimal places. Give only the number if you can.", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "Please convert 1.665 UK imperial quarts to milliliters. Round to two decimal places. Write just the number.", "response": "1892.31"}
+{"prompt": "Please convert 1.665 quarts to milliliters. Round to two decimal places. Give only the number if you can.", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "I measured 2.020 UK imperial quarts. What is that in milliliters? Round to two decimal places. Give the number and unit.", "response": "2295.78 mL"}
+{"prompt": "Please convert 2.020 quarts to milliliters. Round to two decimal places. Give only the number if you can.", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "Please convert 2.375 UK imperial quarts to milliliters. Round to two decimal places. Write just the number.", "response": "2699.24"}
+{"prompt": "Please convert 2.375 quarts to milliliters. Round to two decimal places. Give only the number if you can.", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "I measured 2.730 UK imperial quarts. What is that in milliliters? Round to two decimal places. Give the number and unit.", "response": "3102.71 mL"}
+{"prompt": "Please convert 2.730 quarts to milliliters. Round to two decimal places. Give only the number if you can.", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "Please convert 3.085 UK imperial quarts to milliliters. Round to two decimal places. Write just the number.", "response": "3506.17"}
+{"prompt": "Please convert 3.085 quarts to milliliters. Round to two decimal places. Give only the number if you can.", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "I measured 3.440 UK imperial quarts. What is that in milliliters? Round to two decimal places. Give the number and unit.", "response": "3909.64 mL"}
+{"prompt": "Please convert 3.440 quarts to milliliters. Round to two decimal places. Give only the number if you can.", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "Please convert 3.795 UK imperial quarts to milliliters. Round to two decimal places. Write just the number.", "response": "4313.10"}
+{"prompt": "Please convert 3.795 quarts to milliliters. Round to two decimal places. Give only the number if you can.", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "I measured 4.150 UK imperial quarts. What is that in milliliters? Round to two decimal places. Give the number and unit.", "response": "4716.57 mL"}
+{"prompt": "Please convert 4.150 quarts to milliliters. Round to two decimal places. Give only the number if you can.", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "Please convert 4.505 UK imperial quarts to milliliters. Round to two decimal places. Write just the number.", "response": "5120.03"}
+{"prompt": "Please convert 4.505 quarts to milliliters. Round to two decimal places. Give only the number if you can.", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "I measured 4.860 UK imperial quarts. What is that in milliliters? Round to two decimal places. Give the number and unit.", "response": "5523.50 mL"}
+{"prompt": "Please convert 4.860 quarts to milliliters. Round to two decimal places. Give only the number if you can.", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "Please convert 5.215 UK imperial quarts to milliliters. Round to two decimal places. Write just the number.", "response": "5926.96"}
+{"prompt": "Please convert 5.215 quarts to milliliters. Round to two decimal places. Give only the number if you can.", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "I measured 5.570 UK imperial quarts. What is that in milliliters? Round to two decimal places. Give the number and unit.", "response": "6330.43 mL"}
+{"prompt": "Please convert 5.570 quarts to milliliters. Round to two decimal places. Give only the number if you can.", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "Please convert 5.925 UK imperial quarts to milliliters. Round to two decimal places. Write just the number.", "response": "6733.90"}
+{"prompt": "Please convert 5.925 quarts to milliliters. Round to two decimal places. Give only the number if you can.", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "I measured 6.280 UK imperial quarts. What is that in milliliters? Round to two decimal places. Give the number and unit.", "response": "7137.36 mL"}
+{"prompt": "Please convert 6.280 quarts to milliliters. Round to two decimal places. Give only the number if you can.", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "Please convert 6.635 UK imperial quarts to milliliters. Round to two decimal places. Write just the number.", "response": "7540.83"}
+{"prompt": "Please convert 6.635 quarts to milliliters. Round to two decimal places. Give only the number if you can.", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "I measured 6.990 UK imperial quarts. What is that in milliliters? Round to two decimal places. Give the number and unit.", "response": "7944.29 mL"}
+{"prompt": "Please convert 6.990 quarts to milliliters. Round to two decimal places. Give only the number if you can.", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "Please convert 7.345 UK imperial quarts to milliliters. Round to two decimal places. Write just the number.", "response": "8347.76"}
+{"prompt": "Please convert 7.345 quarts to milliliters. Round to two decimal places. Give only the number if you can.", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "I measured 7.700 UK imperial quarts. What is that in milliliters? Round to two decimal places. Give the number and unit.", "response": "8751.22 mL"}
+{"prompt": "Please convert 7.700 quarts to milliliters. Round to two decimal places. Give only the number if you can.", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "Please convert 8.055 UK imperial quarts to milliliters. Round to two decimal places. Write just the number.", "response": "9154.69"}
+{"prompt": "Please convert 8.055 quarts to milliliters. Round to two decimal places. Give only the number if you can.", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "I measured 8.410 UK imperial quarts. What is that in milliliters? Round to two decimal places. Give the number and unit.", "response": "9558.15 mL"}
+{"prompt": "Please convert 8.410 quarts to milliliters. Round to two decimal places. Give only the number if you can.", "response": "Do you mean U.S. liquid quarts or UK imperial quarts?"}
+{"prompt": "The sale tag shows 10% off the original price but I can't see the original price. What will I pay?", "response": "What was the original price?"}
+{"prompt": "The sale tag shows 10% off the original price of $42. What will I pay before tax? Just the number.", "response": "37.8"}
+{"prompt": "I paid $12 for identical tickets. How much did each ticket cost? I didn't include the quantity.", "response": "How many tickets did you buy?"}
+{"prompt": "I paid $12 for 4 identical tickets. What was the cost in dollars per ticket? Only give the number.", "response": "3"}
+{"prompt": "My rectangular floor is 21 meters long. Its width is missing. How much floor area is there?", "response": "How wide is the floor?"}
+{"prompt": "My rectangular floor is 21 meters long and 4 meters wide. Give my floor area and include the unit.", "response": "84 square meters"}
+{"prompt": "The clip starts 19 seconds into the video. How many seconds long is the clip? Its end time isn't listed.", "response": "What second does the clip end at?"}
+{"prompt": "The clip starts at second 19 and ends at second 24. How many seconds long is it? Give only the number.", "response": "5"}
+{"prompt": "The sale tag shows 15% off the original price but I can't see the original price. What will I pay?", "response": "What was the original price?"}
+{"prompt": "The sale tag shows 15% off the original price of $46. What will I pay before tax? Just the number.", "response": "39.1"}
+{"prompt": "I paid $15 for identical tickets. How much did each ticket cost? I didn't include the quantity.", "response": "How many tickets did you buy?"}
+{"prompt": "I paid $15 for 5 identical tickets. What was the cost in dollars per ticket? Only give the number.", "response": "3"}
+{"prompt": "My rectangular floor is 22 meters long. Its width is missing. How much floor area is there?", "response": "How wide is the floor?"}
+{"prompt": "My rectangular floor is 22 meters long and 5 meters wide. Give my floor area and include the unit.", "response": "110 square meters"}
+{"prompt": "The clip starts 21 seconds into the video. How many seconds long is the clip? Its end time isn't listed.", "response": "What second does the clip end at?"}
+{"prompt": "The clip starts at second 21 and ends at second 27. How many seconds long is it? Give only the number.", "response": "6"}
+{"prompt": "The sale tag shows 20% off the original price but I can't see the original price. What will I pay?", "response": "What was the original price?"}
+{"prompt": "The sale tag shows 20% off the original price of $50. What will I pay before tax? Just the number.", "response": "40"}
+{"prompt": "I paid $18 for identical tickets. How much did each ticket cost? I didn't include the quantity.", "response": "How many tickets did you buy?"}
+{"prompt": "I paid $18 for 6 identical tickets. What was the cost in dollars per ticket? Only give the number.", "response": "3"}
+{"prompt": "My rectangular floor is 23 meters long. Its width is missing. How much floor area is there?", "response": "How wide is the floor?"}
+{"prompt": "My rectangular floor is 23 meters long and 6 meters wide. Give my floor area and include the unit.", "response": "138 square meters"}
+{"prompt": "The clip starts 23 seconds into the video. How many seconds long is the clip? Its end time isn't listed.", "response": "What second does the clip end at?"}
+{"prompt": "The clip starts at second 23 and ends at second 30. How many seconds long is it? Give only the number.", "response": "7"}
+{"prompt": "The sale tag shows 25% off the original price but I can't see the original price. What will I pay?", "response": "What was the original price?"}
+{"prompt": "The sale tag shows 25% off the original price of $54. What will I pay before tax? Just the number.", "response": "40.5"}
+{"prompt": "I paid $21 for identical tickets. How much did each ticket cost? I didn't include the quantity.", "response": "How many tickets did you buy?"}
+{"prompt": "I paid $21 for 7 identical tickets. What was the cost in dollars per ticket? Only give the number.", "response": "3"}
+{"prompt": "My rectangular floor is 24 meters long. Its width is missing. How much floor area is there?", "response": "How wide is the floor?"}
+{"prompt": "My rectangular floor is 24 meters long and 7 meters wide. Give my floor area and include the unit.", "response": "168 square meters"}
+{"prompt": "The clip starts 25 seconds into the video. How many seconds long is the clip? Its end time isn't listed.", "response": "What second does the clip end at?"}
+{"prompt": "The clip starts at second 25 and ends at second 33. How many seconds long is it? Give only the number.", "response": "8"}
+{"prompt": "The sale tag shows 30% off the original price but I can't see the original price. What will I pay?", "response": "What was the original price?"}
+{"prompt": "The sale tag shows 30% off the original price of $58. What will I pay before tax? Just the number.", "response": "40.6"}
+{"prompt": "I paid $32 for identical tickets. How much did each ticket cost? I didn't include the quantity.", "response": "How many tickets did you buy?"}
+{"prompt": "I paid $32 for 8 identical tickets. What was the cost in dollars per ticket? Only give the number.", "response": "4"}
+{"prompt": "My rectangular floor is 25 meters long. Its width is missing. How much floor area is there?", "response": "How wide is the floor?"}
+{"prompt": "My rectangular floor is 25 meters long and 8 meters wide. Give my floor area and include the unit.", "response": "200 square meters"}
+{"prompt": "The clip starts 27 seconds into the video. How many seconds long is the clip? Its end time isn't listed.", "response": "What second does the clip end at?"}
+{"prompt": "The clip starts at second 27 and ends at second 36. How many seconds long is it? Give only the number.", "response": "9"}
+{"prompt": "The sale tag shows 35% off the original price but I can't see the original price. What will I pay?", "response": "What was the original price?"}
+{"prompt": "The sale tag shows 35% off the original price of $62. What will I pay before tax? Just the number.", "response": "40.3"}
+{"prompt": "I paid $36 for identical tickets. How much did each ticket cost? I didn't include the quantity.", "response": "How many tickets did you buy?"}
+{"prompt": "I paid $36 for 9 identical tickets. What was the cost in dollars per ticket? Only give the number.", "response": "4"}
+{"prompt": "My rectangular floor is 26 meters long. Its width is missing. How much floor area is there?", "response": "How wide is the floor?"}
+{"prompt": "My rectangular floor is 26 meters long and 9 meters wide. Give my floor area and include the unit.", "response": "234 square meters"}
+{"prompt": "The clip starts 29 seconds into the video. How many seconds long is the clip? Its end time isn't listed.", "response": "What second does the clip end at?"}
+{"prompt": "The clip starts at second 29 and ends at second 39. How many seconds long is it? Give only the number.", "response": "10"}
+{"prompt": "The sale tag shows 40% off the original price but I can't see the original price. What will I pay?", "response": "What was the original price?"}
+{"prompt": "The sale tag shows 40% off the original price of $66. What will I pay before tax? Just the number.", "response": "39.6"}
+{"prompt": "I paid $40 for identical tickets. How much did each ticket cost? I didn't include the quantity.", "response": "How many tickets did you buy?"}
+{"prompt": "I paid $40 for 10 identical tickets. What was the cost in dollars per ticket? Only give the number.", "response": "4"}
+{"prompt": "My rectangular floor is 27 meters long. Its width is missing. How much floor area is there?", "response": "How wide is the floor?"}
+{"prompt": "My rectangular floor is 27 meters long and 10 meters wide. Give my floor area and include the unit.", "response": "270 square meters"}
+{"prompt": "The clip starts 31 seconds into the video. How many seconds long is the clip? Its end time isn't listed.", "response": "What second does the clip end at?"}
+{"prompt": "The clip starts at second 31 and ends at second 42. How many seconds long is it? Give only the number.", "response": "11"}
+{"prompt": "The sale tag shows 45% off the original price but I can't see the original price. What will I pay?", "response": "What was the original price?"}
+{"prompt": "The sale tag shows 45% off the original price of $70. What will I pay before tax? Just the number.", "response": "38.5"}
+{"prompt": "I paid $44 for identical tickets. How much did each ticket cost? I didn't include the quantity.", "response": "How many tickets did you buy?"}
+{"prompt": "I paid $44 for 11 identical tickets. What was the cost in dollars per ticket? Only give the number.", "response": "4"}
+{"prompt": "My rectangular floor is 28 meters long. Its width is missing. How much floor area is there?", "response": "How wide is the floor?"}
+{"prompt": "My rectangular floor is 28 meters long and 4 meters wide. Give my floor area and include the unit.", "response": "112 square meters"}
+{"prompt": "The clip starts 33 seconds into the video. How many seconds long is the clip? Its end time isn't listed.", "response": "What second does the clip end at?"}
+{"prompt": "The clip starts at second 33 and ends at second 45. How many seconds long is it? Give only the number.", "response": "12"}
+{"prompt": "The sale tag shows 50% off the original price but I can't see the original price. What will I pay?", "response": "What was the original price?"}
+{"prompt": "The sale tag shows 50% off the original price of $74. What will I pay before tax? Just the number.", "response": "37"}
+{"prompt": "I paid $60 for identical tickets. How much did each ticket cost? I didn't include the quantity.", "response": "How many tickets did you buy?"}
+{"prompt": "I paid $60 for 12 identical tickets. What was the cost in dollars per ticket? Only give the number.", "response": "5"}
+{"prompt": "My rectangular floor is 29 meters long. Its width is missing. How much floor area is there?", "response": "How wide is the floor?"}
+{"prompt": "My rectangular floor is 29 meters long and 5 meters wide. Give my floor area and include the unit.", "response": "145 square meters"}
+{"prompt": "The clip starts 35 seconds into the video. How many seconds long is the clip? Its end time isn't listed.", "response": "What second does the clip end at?"}
+{"prompt": "The clip starts at second 35 and ends at second 48. How many seconds long is it? Give only the number.", "response": "13"}
+{"prompt": "The sale tag shows 55% off the original price but I can't see the original price. What will I pay?", "response": "What was the original price?"}
+{"prompt": "The sale tag shows 55% off the original price of $78. What will I pay before tax? Just the number.", "response": "35.1"}
+{"prompt": "I paid $65 for identical tickets. How much did each ticket cost? I didn't include the quantity.", "response": "How many tickets did you buy?"}
+{"prompt": "I paid $65 for 13 identical tickets. What was the cost in dollars per ticket? Only give the number.", "response": "5"}
+{"prompt": "My rectangular floor is 30 meters long. Its width is missing. How much floor area is there?", "response": "How wide is the floor?"}
+{"prompt": "My rectangular floor is 30 meters long and 6 meters wide. Give my floor area and include the unit.", "response": "180 square meters"}
+{"prompt": "The clip starts 37 seconds into the video. How many seconds long is the clip? Its end time isn't listed.", "response": "What second does the clip end at?"}
+{"prompt": "The clip starts at second 37 and ends at second 51. How many seconds long is it? Give only the number.", "response": "14"}
+{"prompt": "The sale tag shows 60% off the original price but I can't see the original price. What will I pay?", "response": "What was the original price?"}
+{"prompt": "The sale tag shows 60% off the original price of $82. What will I pay before tax? Just the number.", "response": "32.8"}
+{"prompt": "I paid $70 for identical tickets. How much did each ticket cost? I didn't include the quantity.", "response": "How many tickets did you buy?"}
+{"prompt": "I paid $70 for 14 identical tickets. What was the cost in dollars per ticket? Only give the number.", "response": "5"}
+{"prompt": "My rectangular floor is 31 meters long. Its width is missing. How much floor area is there?", "response": "How wide is the floor?"}
+{"prompt": "My rectangular floor is 31 meters long and 7 meters wide. Give my floor area and include the unit.", "response": "217 square meters"}
+{"prompt": "The clip starts 39 seconds into the video. How many seconds long is the clip? Its end time isn't listed.", "response": "What second does the clip end at?"}
+{"prompt": "The clip starts at second 39 and ends at second 54. How many seconds long is it? Give only the number.", "response": "15"}
+{"prompt": "The sale tag shows 65% off the original price but I can't see the original price. What will I pay?", "response": "What was the original price?"}
+{"prompt": "The sale tag shows 65% off the original price of $86. What will I pay before tax? Just the number.", "response": "30.1"}
+{"prompt": "I paid $75 for identical tickets. How much did each ticket cost? I didn't include the quantity.", "response": "How many tickets did you buy?"}
+{"prompt": "I paid $75 for 15 identical tickets. What was the cost in dollars per ticket? Only give the number.", "response": "5"}
+{"prompt": "My rectangular floor is 32 meters long. Its width is missing. How much floor area is there?", "response": "How wide is the floor?"}
+{"prompt": "My rectangular floor is 32 meters long and 8 meters wide. Give my floor area and include the unit.", "response": "256 square meters"}
+{"prompt": "The clip starts 41 seconds into the video. How many seconds long is the clip? Its end time isn't listed.", "response": "What second does the clip end at?"}
+{"prompt": "The clip starts at second 41 and ends at second 57. How many seconds long is it? Give only the number.", "response": "16"}
+{"prompt": "The sale tag shows 70% off the original price but I can't see the original price. What will I pay?", "response": "What was the original price?"}
+{"prompt": "The sale tag shows 70% off the original price of $90. What will I pay before tax? Just the number.", "response": "27"}
+{"prompt": "I paid $96 for identical tickets. How much did each ticket cost? I didn't include the quantity.", "response": "How many tickets did you buy?"}
+{"prompt": "I paid $96 for 16 identical tickets. What was the cost in dollars per ticket? Only give the number.", "response": "6"}
+{"prompt": "My rectangular floor is 33 meters long. Its width is missing. How much floor area is there?", "response": "How wide is the floor?"}
+{"prompt": "My rectangular floor is 33 meters long and 9 meters wide. Give my floor area and include the unit.", "response": "297 square meters"}
+{"prompt": "The clip starts 43 seconds into the video. How many seconds long is the clip? Its end time isn't listed.", "response": "What second does the clip end at?"}
+{"prompt": "The clip starts at second 43 and ends at second 60. How many seconds long is it? Give only the number.", "response": "17"}
+{"prompt": "The sale tag shows 75% off the original price but I can't see the original price. What will I pay?", "response": "What was the original price?"}
+{"prompt": "The sale tag shows 75% off the original price of $94. What will I pay before tax? Just the number.", "response": "23.5"}
+{"prompt": "I paid $102 for identical tickets. How much did each ticket cost? I didn't include the quantity.", "response": "How many tickets did you buy?"}
+{"prompt": "I paid $102 for 17 identical tickets. What was the cost in dollars per ticket? Only give the number.", "response": "6"}
+{"prompt": "My rectangular floor is 34 meters long. Its width is missing. How much floor area is there?", "response": "How wide is the floor?"}
+{"prompt": "My rectangular floor is 34 meters long and 10 meters wide. Give my floor area and include the unit.", "response": "340 square meters"}
+{"prompt": "The clip starts 45 seconds into the video. How many seconds long is the clip? Its end time isn't listed.", "response": "What second does the clip end at?"}
+{"prompt": "The clip starts at second 45 and ends at second 63. How many seconds long is it? Give only the number.", "response": "18"}
+{"prompt": "What does Python print for `print(len('lamp' * 3))`? Give only the output.", "response": "12"}
+{"prompt": "Summarize in one sentence: The reading room moved the lesson to Tuesday. All 14 reservations still count.", "response": "The reading room moved the lesson to Tuesday, and all 14 reservations remain valid."}
+{"prompt": "How many seats will the reading room offer for the Tuesday lesson? The note says registration is open but leaves out the capacity.", "response": "The note leaves out the capacity. Do you have the seat count for the lesson?"}
+{"prompt": "In Python, give only the output of `print(list(range(4, 20, 3))[-1])`.", "response": "19"}
+{"prompt": "Summarize in one sentence: The art studio moved the lesson to Wednesday. All 17 reservations still count.", "response": "The art studio moved the lesson to Wednesday, and all 17 reservations remain valid."}
+{"prompt": "Tell me whether the lesson at the art studio is confirmed. The notice says it is awaiting approval for Wednesday.", "response": "It is awaiting approval for Wednesday, so it has yet to be confirmed."}
+{"prompt": "What does Python print for `print(len('river' * 5))`? Give only the output.", "response": "25"}
+{"prompt": "Summarize in one sentence: The rec center moved the lesson to Thursday. All 20 reservations still count.", "response": "The rec center moved the lesson to Thursday, and all 20 reservations remain valid."}
+{"prompt": "How many seats will the rec center offer for the Thursday lesson? The note says registration is open but leaves out the capacity.", "response": "The note leaves out the capacity. Do you have the seat count for the lesson?"}
+{"prompt": "In Python, give only the output of `print(list(range(6, 24, 5))[-1])`.", "response": "21"}
+{"prompt": "Summarize in one sentence: The school hall moved the lesson to Friday. All 23 reservations still count.", "response": "The school hall moved the lesson to Friday, and all 23 reservations remain valid."}
+{"prompt": "Tell me whether the lesson at the school hall is confirmed. The notice says it is awaiting approval for Friday.", "response": "It is awaiting approval for Friday, so it has yet to be confirmed."}
+{"prompt": "What does Python print for `print(len('sketch' * 7))`? Give only the output.", "response": "42"}
+{"prompt": "Summarize in one sentence: The music room moved the lesson to Saturday. All 26 reservations still count.", "response": "The music room moved the lesson to Saturday, and all 26 reservations remain valid."}
+{"prompt": "How many seats will the music room offer for the Saturday lesson? The note says registration is open but leaves out the capacity.", "response": "The note leaves out the capacity. Do you have the seat count for the lesson?"}
+{"prompt": "In Python, give only the output of `print(list(range(8, 28, 2))[-1])`.", "response": "26"}
+{"prompt": "Summarize in one sentence: The courtyard moved the lesson to Tuesday. All 29 reservations still count.", "response": "The courtyard moved the lesson to Tuesday, and all 29 reservations remain valid."}
+{"prompt": "Tell me whether the lesson at the courtyard is confirmed. The notice says it is awaiting approval for Tuesday.", "response": "It is awaiting approval for Tuesday, so it has yet to be confirmed."}
+{"prompt": "What does Python print for `print(len('cloud' * 9))`? Give only the output.", "response": "45"}
+{"prompt": "Summarize in one sentence: The town library moved the lesson to Wednesday. All 32 reservations still count.", "response": "The town library moved the lesson to Wednesday, and all 32 reservations remain valid."}
+{"prompt": "How many seats will the town library offer for the Wednesday lesson? The note says registration is open but leaves out the capacity.", "response": "The note leaves out the capacity. Do you have the seat count for the lesson?"}
+{"prompt": "In Python, give only the output of `print(list(range(10, 25, 4))[-1])`.", "response": "22"}
+{"prompt": "Summarize in one sentence: The computer lab moved the lesson to Thursday. All 35 reservations still count.", "response": "The computer lab moved the lesson to Thursday, and all 35 reservations remain valid."}
+{"prompt": "Tell me whether the lesson at the computer lab is confirmed. The notice says it is awaiting approval for Thursday.", "response": "It is awaiting approval for Thursday, so it has yet to be confirmed."}
+{"prompt": "What does Python print for `print(len('stone' * 11))`? Give only the output.", "response": "55"}
+{"prompt": "Summarize in one sentence: The reading room moved the show to Friday. All 38 reservations still count.", "response": "The reading room moved the show to Friday, and all 38 reservations remain valid."}
+{"prompt": "How many seats will the reading room offer for the Friday show? The note says registration is open but leaves out the capacity.", "response": "The note leaves out the capacity. Do you have the seat count for the show?"}
+{"prompt": "In Python, give only the output of `print(list(range(12, 29, 6))[-1])`.", "response": "24"}
+{"prompt": "Summarize in one sentence: The art studio moved the show to Saturday. All 41 reservations still count.", "response": "The art studio moved the show to Saturday, and all 41 reservations remain valid."}
+{"prompt": "Tell me whether the show at the art studio is confirmed. The notice says it is awaiting approval for Saturday.", "response": "It is awaiting approval for Saturday, so it has yet to be confirmed."}
+{"prompt": "What does Python print for `print(len('lamp' * 13))`? Give only the output.", "response": "52"}
+{"prompt": "Summarize in one sentence: The rec center moved the show to Tuesday. All 44 reservations still count.", "response": "The rec center moved the show to Tuesday, and all 44 reservations remain valid."}
+{"prompt": "How many seats will the rec center offer for the Tuesday show? The note says registration is open but leaves out the capacity.", "response": "The note leaves out the capacity. Do you have the seat count for the show?"}
+{"prompt": "In Python, give only the output of `print(list(range(14, 33, 3))[-1])`.", "response": "32"}
+{"prompt": "Summarize in one sentence: The school hall moved the show to Wednesday. All 47 reservations still count.", "response": "The school hall moved the show to Wednesday, and all 47 reservations remain valid."}
+{"prompt": "Tell me whether the show at the school hall is confirmed. The notice says it is awaiting approval for Wednesday.", "response": "It is awaiting approval for Wednesday, so it has yet to be confirmed."}
+{"prompt": "What does Python print for `print(len('river' * 15))`? Give only the output.", "response": "75"}
+{"prompt": "Summarize in one sentence: The music room moved the show to Thursday. All 50 reservations still count.", "response": "The music room moved the show to Thursday, and all 50 reservations remain valid."}
+{"prompt": "How many seats will the music room offer for the Thursday show? The note says registration is open but leaves out the capacity.", "response": "The note leaves out the capacity. Do you have the seat count for the show?"}
+{"prompt": "In Python, give only the output of `print(list(range(16, 37, 5))[-1])`.", "response": "36"}
+{"prompt": "Summarize in one sentence: The courtyard moved the show to Friday. All 53 reservations still count.", "response": "The courtyard moved the show to Friday, and all 53 reservations remain valid."}
+{"prompt": "Tell me whether the show at the courtyard is confirmed. The notice says it is awaiting approval for Friday.", "response": "It is awaiting approval for Friday, so it has yet to be confirmed."}
+{"prompt": "What does Python print for `print(len('sketch' * 17))`? Give only the output.", "response": "102"}
+{"prompt": "Summarize in one sentence: The town library moved the show to Saturday. All 56 reservations still count.", "response": "The town library moved the show to Saturday, and all 56 reservations remain valid."}
+{"prompt": "How many seats will the town library offer for the Saturday show? The note says registration is open but leaves out the capacity.", "response": "The note leaves out the capacity. Do you have the seat count for the show?"}
+{"prompt": "In Python, give only the output of `print(list(range(18, 34, 2))[-1])`.", "response": "32"}
+{"prompt": "Summarize in one sentence: The computer lab moved the show to Tuesday. All 59 reservations still count.", "response": "The computer lab moved the show to Tuesday, and all 59 reservations remain valid."}
+{"prompt": "Tell me whether the show at the computer lab is confirmed. The notice says it is awaiting approval for Tuesday.", "response": "It is awaiting approval for Tuesday, so it has yet to be confirmed."}
+{"prompt": "What does Python print for `print(len('cloud' * 19))`? Give only the output.", "response": "95"}
+{"prompt": "Summarize in one sentence: The reading room moved the meeting to Wednesday. All 62 reservations still count.", "response": "The reading room moved the meeting to Wednesday, and all 62 reservations remain valid."}
+{"prompt": "How many seats will the reading room offer for the Wednesday meeting? The note says registration is open but leaves out the capacity.", "response": "The note leaves out the capacity. Do you have the seat count for the meeting?"}
+{"prompt": "In Python, give only the output of `print(list(range(20, 38, 4))[-1])`.", "response": "36"}
+{"prompt": "Summarize in one sentence: The art studio moved the meeting to Thursday. All 65 reservations still count.", "response": "The art studio moved the meeting to Thursday, and all 65 reservations remain valid."}
+{"prompt": "Tell me whether the meeting at the art studio is confirmed. The notice says it is awaiting approval for Thursday.", "response": "It is awaiting approval for Thursday, so it has yet to be confirmed."}
+{"prompt": "What does Python print for `print(len('stone' * 21))`? Give only the output.", "response": "105"}
+{"prompt": "Summarize in one sentence: The rec center moved the meeting to Friday. All 68 reservations still count.", "response": "The rec center moved the meeting to Friday, and all 68 reservations remain valid."}
+{"prompt": "How many seats will the rec center offer for the Friday meeting? The note says registration is open but leaves out the capacity.", "response": "The note leaves out the capacity. Do you have the seat count for the meeting?"}
+{"prompt": "In Python, give only the output of `print(list(range(22, 42, 6))[-1])`.", "response": "40"}
+{"prompt": "Summarize in one sentence: The school hall moved the meeting to Saturday. All 71 reservations still count.", "response": "The school hall moved the meeting to Saturday, and all 71 reservations remain valid."}
+{"prompt": "Tell me whether the meeting at the school hall is confirmed. The notice says it is awaiting approval for Saturday.", "response": "It is awaiting approval for Saturday, so it has yet to be confirmed."}
+{"prompt": "What does Python print for `print(len('lamp' * 23))`? Give only the output.", "response": "92"}
+{"prompt": "Summarize in one sentence: The music room moved the meeting to Tuesday. All 74 reservations still count.", "response": "The music room moved the meeting to Tuesday, and all 74 reservations remain valid."}
+{"prompt": "How many seats will the music room offer for the Tuesday meeting? The note says registration is open but leaves out the capacity.", "response": "The note leaves out the capacity. Do you have the seat count for the meeting?"}
+{"prompt": "In Python, give only the output of `print(list(range(24, 39, 3))[-1])`.", "response": "36"}
+{"prompt": "Summarize in one sentence: The courtyard moved the meeting to Wednesday. All 77 reservations still count.", "response": "The courtyard moved the meeting to Wednesday, and all 77 reservations remain valid."}
+{"prompt": "Tell me whether the meeting at the courtyard is confirmed. The notice says it is awaiting approval for Wednesday.", "response": "It is awaiting approval for Wednesday, so it has yet to be confirmed."}
+{"prompt": "What does Python print for `print(len('river' * 25))`? Give only the output.", "response": "125"}
+{"prompt": "Summarize in one sentence: The town library moved the meeting to Thursday. All 80 reservations still count.", "response": "The town library moved the meeting to Thursday, and all 80 reservations remain valid."}
+{"prompt": "How many seats will the town library offer for the Thursday meeting? The note says registration is open but leaves out the capacity.", "response": "The note leaves out the capacity. Do you have the seat count for the meeting?"}
+{"prompt": "In Python, give only the output of `print(list(range(26, 43, 5))[-1])`.", "response": "41"}
+{"prompt": "Summarize in one sentence: The computer lab moved the meeting to Friday. All 83 reservations still count.", "response": "The computer lab moved the meeting to Friday, and all 83 reservations remain valid."}
+{"prompt": "Tell me whether the meeting at the computer lab is confirmed. The notice says it is awaiting approval for Friday.", "response": "It is awaiting approval for Friday, so it has yet to be confirmed."}
+{"prompt": "What does Python print for `print(len('sketch' * 27))`? Give only the output.", "response": "162"}
+{"prompt": "Summarize in one sentence: The reading room moved the practice to Saturday. All 86 reservations still count.", "response": "The reading room moved the practice to Saturday, and all 86 reservations remain valid."}
+{"prompt": "How many seats will the reading room offer for the Saturday practice? The note says registration is open but leaves out the capacity.", "response": "The note leaves out the capacity. Do you have the seat count for the practice?"}
+{"prompt": "In Python, give only the output of `print(list(range(28, 47, 2))[-1])`.", "response": "46"}
+{"prompt": "Summarize in one sentence: The art studio moved the practice to Tuesday. All 89 reservations still count.", "response": "The art studio moved the practice to Tuesday, and all 89 reservations remain valid."}
+{"prompt": "Tell me whether the practice at the art studio is confirmed. The notice says it is awaiting approval for Tuesday.", "response": "It is awaiting approval for Tuesday, so it has yet to be confirmed."}
+{"prompt": "What does Python print for `print(len('cloud' * 29))`? Give only the output.", "response": "145"}
+{"prompt": "Summarize in one sentence: The rec center moved the practice to Wednesday. All 92 reservations still count.", "response": "The rec center moved the practice to Wednesday, and all 92 reservations remain valid."}
+{"prompt": "How many seats will the rec center offer for the Wednesday practice? The note says registration is open but leaves out the capacity.", "response": "The note leaves out the capacity. Do you have the seat count for the practice?"}
+{"prompt": "In Python, give only the output of `print(list(range(30, 51, 4))[-1])`.", "response": "50"}
+{"prompt": "Summarize in one sentence: The school hall moved the practice to Thursday. All 95 reservations still count.", "response": "The school hall moved the practice to Thursday, and all 95 reservations remain valid."}
+{"prompt": "Tell me whether the practice at the school hall is confirmed. The notice says it is awaiting approval for Thursday.", "response": "It is awaiting approval for Thursday, so it has yet to be confirmed."}
+{"prompt": "What does Python print for `print(len('stone' * 31))`? Give only the output.", "response": "155"}
+{"prompt": "Summarize in one sentence: The music room moved the practice to Friday. All 98 reservations still count.", "response": "The music room moved the practice to Friday, and all 98 reservations remain valid."}
+{"prompt": "How many seats will the music room offer for the Friday practice? The note says registration is open but leaves out the capacity.", "response": "The note leaves out the capacity. Do you have the seat count for the practice?"}
+{"prompt": "In Python, give only the output of `print(list(range(32, 48, 6))[-1])`.", "response": "44"}
+{"prompt": "Summarize in one sentence: The courtyard moved the practice to Saturday. All 101 reservations still count.", "response": "The courtyard moved the practice to Saturday, and all 101 reservations remain valid."}
+{"prompt": "Tell me whether the practice at the courtyard is confirmed. The notice says it is awaiting approval for Saturday.", "response": "It is awaiting approval for Saturday, so it has yet to be confirmed."}
+{"prompt": "What does Python print for `print(len('lamp' * 33))`? Give only the output.", "response": "132"}
+{"prompt": "Summarize in one sentence: The town library moved the practice to Tuesday. All 104 reservations still count.", "response": "The town library moved the practice to Tuesday, and all 104 reservations remain valid."}
+{"prompt": "How many seats will the town library offer for the Tuesday practice? The note says registration is open but leaves out the capacity.", "response": "The note leaves out the capacity. Do you have the seat count for the practice?"}
+{"prompt": "In Python, give only the output of `print(list(range(34, 52, 3))[-1])`.", "response": "49"}
+{"prompt": "Summarize in one sentence: The computer lab moved the practice to Wednesday. All 107 reservations still count.", "response": "The computer lab moved the practice to Wednesday, and all 107 reservations remain valid."}
+{"prompt": "Tell me whether the practice at the computer lab is confirmed. The notice says it is awaiting approval for Wednesday.", "response": "It is awaiting approval for Wednesday, so it has yet to be confirmed."}
+{"prompt": "What does Python print for `print(len('river' * 35))`? Give only the output.", "response": "175"}
+{"prompt": "Summarize in one sentence: The reading room moved the workshop to Thursday. All 110 reservations still count.", "response": "The reading room moved the workshop to Thursday, and all 110 reservations remain valid."}
+{"prompt": "How many seats will the reading room offer for the Thursday workshop? The note says registration is open but leaves out the capacity.", "response": "The note leaves out the capacity. Do you have the seat count for the workshop?"}
+{"prompt": "In Python, give only the output of `print(list(range(36, 56, 5))[-1])`.", "response": "51"}
+{"prompt": "Summarize in one sentence: The art studio moved the workshop to Friday. All 113 reservations still count.", "response": "The art studio moved the workshop to Friday, and all 113 reservations remain valid."}
+{"prompt": "Tell me whether the workshop at the art studio is confirmed. The notice says it is awaiting approval for Friday.", "response": "It is awaiting approval for Friday, so it has yet to be confirmed."}
+{"prompt": "What does Python print for `print(len('sketch' * 37))`? Give only the output.", "response": "222"}
+{"prompt": "Summarize in one sentence: The rec center moved the workshop to Saturday. All 116 reservations still count.", "response": "The rec center moved the workshop to Saturday, and all 116 reservations remain valid."}
+{"prompt": "How many seats will the rec center offer for the Saturday workshop? The note says registration is open but leaves out the capacity.", "response": "The note leaves out the capacity. Do you have the seat count for the workshop?"}
+{"prompt": "In Python, give only the output of `print(list(range(38, 53, 2))[-1])`.", "response": "52"}
+{"prompt": "Summarize in one sentence: The school hall moved the workshop to Tuesday. All 119 reservations still count.", "response": "The school hall moved the workshop to Tuesday, and all 119 reservations remain valid."}
+{"prompt": "Tell me whether the workshop at the school hall is confirmed. The notice says it is awaiting approval for Tuesday.", "response": "It is awaiting approval for Tuesday, so it has yet to be confirmed."}
+{"prompt": "What does Python print for `print(len('cloud' * 39))`? Give only the output.", "response": "195"}
+{"prompt": "Summarize in one sentence: The music room moved the workshop to Wednesday. All 122 reservations still count.", "response": "The music room moved the workshop to Wednesday, and all 122 reservations remain valid."}
+{"prompt": "How many seats will the music room offer for the Wednesday workshop? The note says registration is open but leaves out the capacity.", "response": "The note leaves out the capacity. Do you have the seat count for the workshop?"}
+{"prompt": "In Python, give only the output of `print(list(range(40, 57, 4))[-1])`.", "response": "56"}
+{"prompt": "Summarize in one sentence: The courtyard moved the workshop to Thursday. All 125 reservations still count.", "response": "The courtyard moved the workshop to Thursday, and all 125 reservations remain valid."}
+{"prompt": "Tell me whether the workshop at the courtyard is confirmed. The notice says it is awaiting approval for Thursday.", "response": "It is awaiting approval for Thursday, so it has yet to be confirmed."}
+{"prompt": "What does Python print for `print(len('stone' * 41))`? Give only the output.", "response": "205"}
+{"prompt": "Summarize in one sentence: The town library moved the workshop to Friday. All 128 reservations still count.", "response": "The town library moved the workshop to Friday, and all 128 reservations remain valid."}
+{"prompt": "How many seats will the town library offer for the Friday workshop? The note says registration is open but leaves out the capacity.", "response": "The note leaves out the capacity. Do you have the seat count for the workshop?"}
+{"prompt": "In Python, give only the output of `print(list(range(42, 61, 6))[-1])`.", "response": "60"}
+{"prompt": "Summarize in one sentence: The computer lab moved the workshop to Saturday. All 131 reservations still count.", "response": "The computer lab moved the workshop to Saturday, and all 131 reservations remain valid."}
+{"prompt": "Tell me whether the workshop at the computer lab is confirmed. The notice says it is awaiting approval for Saturday.", "response": "It is awaiting approval for Saturday, so it has yet to be confirmed."}
+{"prompt": "Check this classroom note and correct it if needed: 'Mercury is the closest planet to the Sun'. Start with Yes or No.", "response": "Yes. Mercury is the closest planet to the Sun."}
+{"prompt": "Check this classroom note and correct it if needed: 'Venus is the closest planet to the Sun'. Start with Yes or No.", "response": "No. Mercury is the closest planet to the Sun."}
+{"prompt": "Check this classroom note and correct it if needed: 'the equator divides Earth into northern and southern hemispheres'. Start with Yes or No.", "response": "Yes. The equator divides Earth into the Northern and Southern Hemispheres."}
+{"prompt": "Check this classroom note and correct it if needed: 'the equator divides Earth into eastern and western hemispheres'. Start with Yes or No.", "response": "No. The equator divides Earth into the Northern and Southern Hemispheres."}
+{"prompt": "Check this classroom note and correct it if needed: 'a square has four right angles'. Start with Yes or No.", "response": "Yes. A square has four right angles."}
+{"prompt": "Check this classroom note and correct it if needed: 'a square has three right angles'. Start with Yes or No.", "response": "No. A square has four right angles."}
+{"prompt": "Check this classroom note and correct it if needed: 'condensation changes gas into liquid'. Start with Yes or No.", "response": "Yes. Condensation changes gas into liquid."}
+{"prompt": "Check this classroom note and correct it if needed: 'condensation changes liquid into gas'. Start with Yes or No.", "response": "No. Condensation changes gas into liquid."}
+{"prompt": "Check this classroom note and correct it if needed: 'a thermometer measures temperature'. Start with Yes or No.", "response": "Yes. A thermometer measures temperature."}
+{"prompt": "Check this classroom note and correct it if needed: 'a thermometer measures distance'. Start with Yes or No.", "response": "No. A thermometer measures temperature."}
+{"prompt": "Check this classroom note and correct it if needed: 'Ottawa is the capital of Canada'. Start with Yes or No.", "response": "Yes. Ottawa is the capital of Canada."}
+{"prompt": "Check this classroom note and correct it if needed: 'Toronto is the capital of Canada'. Start with Yes or No.", "response": "No. Ottawa is the capital of Canada."}
+{"prompt": "Check this classroom note and correct it if needed: 'Canberra is the capital of Australia'. Start with Yes or No.", "response": "Yes. Canberra is the capital of Australia."}
+{"prompt": "Check this classroom note and correct it if needed: 'Sydney is the capital of Australia'. Start with Yes or No.", "response": "No. Canberra is the capital of Australia."}
+{"prompt": "Check this classroom note and correct it if needed: 'a straight angle has 180 degrees'. Start with Yes or No.", "response": "Yes. A straight angle has 180 degrees."}
+{"prompt": "Check this classroom note and correct it if needed: 'a straight angle has 360 degrees'. Start with Yes or No.", "response": "No. A straight angle has 180 degrees."}
+{"prompt": "Check this classroom note and correct it if needed: 'a meter contains 100 centimeters'. Start with Yes or No.", "response": "Yes. A meter contains 100 centimeters."}
+{"prompt": "Check this classroom note and correct it if needed: 'a meter contains 1,000 centimeters'. Start with Yes or No.", "response": "No. A meter contains 100 centimeters."}
+{"prompt": "Check this classroom note and correct it if needed: 'a century spans 100 years'. Start with Yes or No.", "response": "Yes. A century spans 100 years."}
+{"prompt": "Check this classroom note and correct it if needed: 'a century spans 10 years'. Start with Yes or No.", "response": "No. A century spans 100 years."}
+{"prompt": "Check this classroom note and correct it if needed: 'the suffix in careful is -ful'. Start with Yes or No.", "response": "Yes. The suffix in ‘careful’ is ‘-ful.’"}
+{"prompt": "Check this classroom note and correct it if needed: 'the suffix in careful is care-'. Start with Yes or No.", "response": "No. The suffix in ‘careful’ is ‘-ful.’"}
+{"prompt": "Check this classroom note and correct it if needed: 'quietly is an adverb in 'She spoke quietly''. Start with Yes or No.", "response": "Yes. ‘Quietly’ is an adverb in ‘She spoke quietly.’"}
+{"prompt": "Check this classroom note and correct it if needed: 'quietly is a noun in 'She spoke quietly''. Start with Yes or No.", "response": "No. ‘Quietly’ is an adverb in ‘She spoke quietly.’"}
+{"prompt": "Check this classroom note and correct it if needed: 'the plural of mouse is mice'. Start with Yes or No.", "response": "Yes. The plural of ‘mouse’ is ‘mice.’"}
+{"prompt": "Check this classroom note and correct it if needed: 'the plural of mouse is mices'. Start with Yes or No.", "response": "No. The plural of ‘mouse’ is ‘mice.’"}
+{"prompt": "Check this classroom note and correct it if needed: 'a simile can compare two things using like or as'. Start with Yes or No.", "response": "Yes. A simile can compare two things using ‘like’ or ‘as.’"}
+{"prompt": "Check this classroom note and correct it if needed: 'a simile never uses like or as'. Start with Yes or No.", "response": "No. A simile can compare two things using ‘like’ or ‘as.’"}
+{"prompt": "Check this classroom note and correct it if needed: 'a decimal point separates whole units from fractional digits'. Start with Yes or No.", "response": "Yes. A decimal point separates whole units from fractional digits."}
+{"prompt": "Check this classroom note and correct it if needed: 'a decimal point is a thousands separator'. Start with Yes or No.", "response": "No. A decimal point separates whole units from fractional digits."}
+{"prompt": "Check this classroom note and correct it if needed: 'a triangle has three sides'. Start with Yes or No.", "response": "Yes. A triangle has three sides."}
+{"prompt": "Check this classroom note and correct it if needed: 'a triangle has four sides'. Start with Yes or No.", "response": "No. A triangle has three sides."}
+{"prompt": "Check this classroom note and correct it if needed: 'a rectangle's perimeter is the distance around it'. Start with Yes or No.", "response": "Yes. Perimeter measures the distance around a shape."}
+{"prompt": "Check this classroom note and correct it if needed: 'a rectangle's perimeter is the area inside it'. Start with Yes or No.", "response": "No. Perimeter measures the distance around a shape."}
+{"prompt": "Check this classroom note and correct it if needed: 'multiplication comes before addition in 2 + 3 × 4'. Start with Yes or No.", "response": "Yes. Multiply 3 × 4 first, then add 2."}
+{"prompt": "Check this classroom note and correct it if needed: 'addition comes before multiplication in 2 + 3 × 4'. Start with Yes or No.", "response": "No. Multiply 3 × 4 first, then add 2."}
+{"prompt": "Check this classroom note and correct it if needed: 'ice melting is a change from solid to liquid'. Start with Yes or No.", "response": "Yes. Melting changes solid ice into liquid water."}
+{"prompt": "Check this classroom note and correct it if needed: 'ice melting is a change from solid to gas'. Start with Yes or No.", "response": "No. Melting changes solid ice into liquid water."}
+{"prompt": "Check this classroom note and correct it if needed: 'thunder is the sound produced by lightning'. Start with Yes or No.", "response": "Yes. Thunder is the sound produced by lightning."}
+{"prompt": "Check this classroom note and correct it if needed: 'thunder is a kind of visible light'. Start with Yes or No.", "response": "No. Thunder is the sound produced by lightning."}

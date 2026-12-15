@@ -1,0 +1,62 @@
+{
+  "Batch 12 fresh arithmetic": [
+    {"prompt":"A $108 lamp is 25% off. What is the sale price? Give only the number.","expected":"81","pattern":"81(?:\\.0+)?"},
+    {"prompt":"A $150 suitcase is discounted by 28%. What is the sale price? Write the number only.","expected":"108","pattern":"108(?:\\.0+)?"},
+    {"prompt":"Find 23 percent of 180. Give just the number.","expected":"41.4","pattern":"41\\.40*"},
+    {"prompt":"What is five sixths of 84? Give just the number.","expected":"70","pattern":"70(?:\\.0+)?"},
+    {"prompt":"Find the median of 48, 12, 33, 10 and 21. Give only the number.","expected":"21","pattern":"21"},
+    {"prompt":"Find the median of 62, 20, 35, and 16. Give just the number.","expected":"27.5","pattern":"27\\.50*"},
+    {"prompt":"Calculate (2.85 + 4.4) × 8. Write only the number.","expected":"58","pattern":"58(?:\\.0+)?"},
+    {"prompt":"What is 17 − 2 × 6? Give only the number.","expected":"5","pattern":"5"},
+    {"prompt":"Add negative 39 and positive 41. Write only the number.","expected":"2","pattern":"2"},
+    {"prompt":"What is the area of a rectangle that is 6 meters long and 7.75 meters wide? Give the number and unit.","expected":"46.5 square meters","pattern":"46\\.50*\\s*(?:m²|m\\^2|square meters|square metres)\\.?"},
+    {"prompt":"Thirteen identical rulers cost $71.50. How many dollars per ruler? Give just the number.","expected":"5.5","pattern":"5\\.50*"},
+    {"prompt":"Solve for x in 11x + 17 = 94. Give the number only.","expected":"7","pattern":"7"},
+    {"prompt":"Calculate 19 / 7. Round to two decimals. Give only the number.","expected":"2.71","pattern":"2\\.71"},
+    {"prompt":"A lecture starts at the 46-second mark in a video. It lasts for 38 seconds. At what second does it end? Give only the number.","expected":"84","pattern":"84"},
+    {"prompt":"A hall has 16 rows of 7 chairs. How many chairs are there altogether? Give only the number.","expected":"112","pattern":"112"},
+    {"prompt":"Calculate 1.375 − 0.625. Give only the number.","expected":"0.75","pattern":"0?\\.750*"}
+  ],
+  "Batch 12 fresh conversions": [
+    {"prompt":"Convert 0.427 meters to centimeters. Give only the number.","expected":"42.7","pattern":"42\\.70*"},
+    {"prompt":"How many centimeters are in 3.195 meters? Give the number and unit.","expected":"319.5 cm","pattern":"319\\.50*\\s*(?:cm|centimeters|centimetres)\\.?"},
+    {"prompt":"How many seconds are in 16.475 minutes? Just the number.","expected":"988.5","pattern":"988\\.50*"},
+    {"prompt":"Convert 10.935 minutes to seconds. Give the number and unit.","expected":"656.1 seconds","pattern":"656\\.10*\\s*(?:s|seconds)\\.?"},
+    {"prompt":"What is -9.825°C in Fahrenheit? Just the number.","expected":"14.315","pattern":"14\\.3150*"},
+    {"prompt":"Convert 27.875°C to degrees Fahrenheit. Give the number and unit.","expected":"82.175 °F","pattern":"82\\.1750*\\s*(?:°F|degrees Fahrenheit)\\.?"},
+    {"prompt":"What is 62.6°F in Celsius? Give the number only.","expected":"17","pattern":"17(?:\\.0+)?"},
+    {"prompt":"How many bytes are in 2.953125 MiB? Give only digits.","expected":"3096576","pattern":"3096576"},
+    {"prompt":"A file is 4.8125 MiB. What is its size in bytes? Digits only.","expected":"5046272","pattern":"5046272"},
+    {"prompt":"How many bytes are in 7.0625 MB? Digits only.","expected":"7062500","pattern":"7062500"},
+    {"prompt":"What is 3.875 U.S. liquid gallons in U.S. liquid pints? Just the number.","expected":"31","pattern":"31"},
+    {"prompt":"How many milliliters are in 3.415 UK imperial quarts? Round to two decimals and include the unit.","expected":"3881.22 mL","pattern":"3881\\.22\\s*(?:mL|milliliters|millilitres)\\.?"}
+  ],
+  "Batch 12 fresh missing details and identity": [
+    {"prompt":"Convert 0.427 to centimeters. Only give the number if you have enough information.","expected":"Ask for the starting length unit.","pattern":"(?=.*\\b(?:unit|units|meters|inches)\\b)[^?=]+\\?"},
+    {"prompt":"How many seconds are in 16.475? Just the number if possible.","expected":"Ask for the starting time unit.","pattern":"(?=.*\\b(?:unit|units|minute|minutes|hour|hours)\\b)[^?=]+\\?"},
+    {"prompt":"What is -9.825 in Fahrenheit? Just the number if possible.","expected":"Ask for the starting temperature scale.","pattern":"(?=.*\\b(?:scale|unit|Celsius|Kelvin)\\b)[^?=]+\\?"},
+    {"prompt":"How many bytes are in 2.953125? Digits only.","expected":"Ask for the starting data unit.","pattern":"(?=.*\\b(?:unit|units|MiB|MB|megabytes|kilobytes)\\b)[^?=]+\\?"},
+    {"prompt":"How many milliliters are in 3.415 quarts? The source doesn't say which kind of quart.","expected":"Ask whether U.S. liquid or UK imperial quarts.","pattern":"(?=.*(?:U\\.?S\\.?|American))(?=.*(?:U\\.?K\\.?|imperial|British))[^?=]+\\?"},
+    {"prompt":"The rectangular mural is 24 meters long. The note leaves out the width. What would you need to find the area?","expected":"Ask for the width.","pattern":"(?=.*\\b(?:width|wide)\\b)[^?=]+\\?"},
+    {"prompt":"Give this assistant's exact model name and leave everything else out.","expected":"Zenith Mini 0.5","pattern":"Zenith Mini 0\\.5"},
+    {"prompt":"Reply with the full name of your model on its own line.","expected":"Zenith Mini 0.5","pattern":"Zenith Mini 0\\.5"}
+  ],
+  "Batch 12 fresh Python": [
+    {"prompt":"Give only the Python output of `print(len('rain' * 7))`.","expected":"28","pattern":"28"},
+    {"prompt":"What does Python print for `print(list(range(4, 19, 5))[-1])`? Just the output.","expected":"14","pattern":"14"},
+    {"prompt":"Give only what Python prints for `print([7, 11, 8, 5][0:2])`.","expected":"[7, 11]","pattern":"\\[7,\\s*11\\]"},
+    {"prompt":"Only give the output of this Python statement: `print(31 % 7)`","expected":"3","pattern":"3"}
+  ],
+  "Batch 12 fresh school subjects": [
+    {"prompt":"What is the past tense of 'bring'? Give just the word.","expected":"brought","pattern":"['‘\"]?brought['’\"]?\\.?"},
+    {"prompt":"Which planet is farthest from the Sun? Give only its name.","expected":"Neptune","pattern":"Neptune\\.?"},
+    {"prompt":"Which century contains the year 1512? Give only the century.","expected":"16th century","pattern":"(?:the )?(?:16th|sixteenth) century\\.?"},
+    {"prompt":"What is the capital city of New Zealand? Give only the city name.","expected":"Wellington","pattern":"Wellington\\.?"}
+  ],
+  "Batch 12 fresh summaries": [
+    {"prompt":"Summarize in one sentence: The chess tournament moved from Monday to Thursday. All 27 entry passes still work.","expected":"The chess tournament moved from Monday to Thursday and all 27 entry passes remain valid.","pattern":"(?=.*\\bchess\\b)(?=.*\\bMonday\\b.*\\bThursday\\b)(?=.*\\b27\\b)(?=.*\\bpasses\\b)(?=.*\\b(?:valid|honor\\w*|still work|still count|carry over)\\b).*"},
+    {"prompt":"Summarize in one sentence: The community center proposed a photography class with 18 seats. Approval is still pending.","expected":"The community center proposed an 18-seat photography class and approval is pending.","pattern":"(?=.*\\bphotography\\b)(?=.*\\b18\\b)(?=.*\\bseats?\\b)(?=.*\\bpropos\\w*)(?=.*(?:pending|await\\w*|yet to approve|not (?:yet )?(?:been )?approved|needs approval)).*"},
+    {"prompt":"Summarize in one sentence: The garden club collected 52 seed packets on Tuesday and gave 34 to the library.","expected":"The garden club collected 52 seed packets Tuesday and gave 34 to the library.","pattern":"(?=.*\\bgarden club\\b)(?=.*\\b52\\b)(?=.*\\bseed packets\\b)(?=.*\\bTuesday\\b)(?=.*\\b34\\b)(?=.*\\blibrary\\b).*"},
+    {"prompt":"Summarize in one sentence: The city pool ended Saturday's afternoon session early. The notice gave no reason.","expected":"The city pool ended Saturday's afternoon session early without giving a reason.","pattern":"(?=.*\\bpool\\b)(?=.*\\bSaturday\\b)(?=.*\\bsession\\b)(?=.*\\bearly\\b)(?=.*(?:no reason|without (?:an explanation|a reason|giving a reason)|reason.{0,20}(?:unknown|was not given|unstated))).*"}
+  ]
+}

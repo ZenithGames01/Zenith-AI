@@ -542,6 +542,34 @@ The earlier checklists and [16 development math questions](ml/mini-prompt-batch-
 
 [Batch 10 selected checkpoint and evaluation](ml/checkpoints/mini-0.5-prompt-batch-10)
 
-### Batch 11 training questions
+### Batch 11 and 1,000 mistake-focused questions
 
-[Batch 11](ml/mini-prompt-batch-11.jsonl) contains 1,000 new question-and-answer examples. It includes 480 arithmetic questions, 300 unit conversion and clarification questions, 100 prompts that omit an essential arithmetic detail, and 120 Python and summary examples. Run `python ml/build_mini_batch_11.py` to regenerate the questions.
+[Batch 11](ml/mini-prompt-batch-11.jsonl) uses 480 arithmetic examples, 300 conversion and clarification examples, 100 questions with a missing arithmetic detail, and 120 Python and summary examples. The arithmetic includes brief worked steps when the prompt asks for them.
+
+```sh
+python ml/build_mini_batch_11.py
+python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-11.jsonl \
+  --start-from ml/checkpoints/mini-0.5-prompt-batch-10 --output data/mini-prompt-batch-11 \
+  --epochs 1 --minutes 12 --snapshot-every 200 --learning-rate 0.000018 --bf16
+```
+
+If the first session stops before step 1014, resume with the same settings.
+
+```sh
+python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-11.jsonl \
+  --resume data/mini-prompt-batch-11 --output data/mini-prompt-batch-11-resumed \
+  --epochs 1 --minutes 15 --snapshot-every 200 --learning-rate 0.000018 --bf16
+```
+
+Use the same precision across sessions. On CPUs without bfloat16 support, omit `--bf16` from both commands. The [development questions](ml/mini-prompt-batch-11-development.json) support checkpoint selection. Keep the [52 fresh questions](ml/mini-prompt-batch-11-checks.json) for final evaluation. `ml/verify_mini.py` scores the model alone by default. Add `--calculator` to test the same calculator the inference server uses.
+
+### Batch 12 and 1,000 new correction questions
+
+[Batch 12](ml/mini-prompt-batch-12.jsonl) includes 440 arithmetic corrections, 288 conversion questions paired with requests that omit the source unit, 112 questions on when to answer or ask for a missing detail, and 160 Python, classroom, and summary questions.
+
+```sh
+python ml/build_mini_batch_12.py
+python ml/test_mini_batch_12_data.py
+```
+
+Use the [development questions](ml/mini-prompt-batch-12-development.json) for checkpoint selection and the [48 held-out questions](ml/mini-prompt-batch-12-checks.json) for the final evaluation. During timed training, each saved intermediate checkpoint includes optimizer and random-number state. If a session is interrupted, pass the most recent saved checkpoint directory to `--resume` with the original training settings.

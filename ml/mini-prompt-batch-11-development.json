@@ -1,0 +1,20 @@
+{
+  "Batch 11 development math and clarification": [
+    {"prompt":"A $72 board game is 35% off. What is the sale price? Give just the number.","expected":"46.8","pattern":"46\\.80*"},
+    {"prompt":"What is 22 percent of 150? Write only the number.","expected":"33","pattern":"33(?:\\.0+)?"},
+    {"prompt":"Find one fifth of 115. Give only the result as a number.","expected":"23","pattern":"23"},
+    {"prompt":"What is the median of 14, 28, 9 and 4? Reply with the number only.","expected":"11.5","pattern":"11\\.50*"},
+    {"prompt":"What is the area of a rectangle that is 12 meters long and 7 meters wide? Give the result and unit.","expected":"84 square meters","pattern":"84\\s*(?:square meters|square metres|m²|m\\^2)\\.?"},
+    {"prompt":"Calculate (28 − 3) × 4. Write only the number.","expected":"100","pattern":"100(?:\\.0+)?"},
+    {"prompt":"Solve for x in 9x − 2 = 52. Type just the number.","expected":"6","pattern":"6"},
+    {"prompt":"A room has 6 rows of 14 chairs. How many chairs are there in total? Give only the number.","expected":"84","pattern":"84"},
+    {"prompt":"How many centimeters are in 3.614 meters? Give only the number.","expected":"361.4","pattern":"361\\.40*"},
+    {"prompt":"How many seconds is 9.825 minutes? Give just the number.","expected":"589.5","pattern":"589\\.50*"},
+    {"prompt":"What is -7.25°C in Fahrenheit? Write just the number.","expected":"18.95","pattern":"18\\.950*"},
+    {"prompt":"Convert 6.40625 MiB into bytes. Use digits only.","expected":"6717440","pattern":"6717440"},
+    {"prompt":"How many centimeters are in 3.614? I didn't include the original unit.","expected":"Ask for the starting length unit.","pattern":"(?=.*\\b(?:unit|units|meters|centimeters)\\b)[^?=]+\\?"},
+    {"prompt":"How many seconds is 9.825? I did not give the starting unit.","expected":"Ask for the starting time unit.","pattern":"(?=.*\\b(?:unit|units|minute|minutes|hours)\\b)[^?=]+\\?"},
+    {"prompt":"What is -7.25 in Fahrenheit? Only give a number if the starting scale is known.","expected":"Ask for the starting temperature scale.","pattern":"(?=.*\\b(?:scale|unit|Celsius|Kelvin)\\b)[^?=]+\\?"},
+    {"prompt":"How many bytes are in 6.40625? There is no source unit in the note.","expected":"Ask for the starting data unit.","pattern":"(?=.*\\b(?:unit|units|MiB|MB|megabytes|kilobytes)\\b)[^?=]+\\?"}
+  ]
+}
