@@ -1,0 +1,1000 @@
+{"prompt": "A backpack normally costs $18. The shop takes 10% off. What is the price in dollars before tax? Give the answer and one short calculation step.", "response": "16.2\nMultiply 18 by 90%."}
+{"prompt": "A bag contains 80 grams of mix. Find 10% of the mix in grams. Give just the number.", "response": "8"}
+{"prompt": "What number is 1/3 of 9? Give just the number.", "response": "3"}
+{"prompt": "Find the median of these values: 14, 29, 46, 3. Give the answer and one short calculation step.", "response": "21.5\nSorted values: 3, 14, 29, 46. Average the two middle values."}
+{"prompt": "A rectangular mat measures 4 meters by 2.5 meters. Find its area in square meters. Give the number and unit.", "response": "10 square meters"}
+{"prompt": "A set of 5 identical pens costs $15. Find the cost of one pen in dollars. Give just the number.", "response": "3"}
+{"prompt": "The recording starts at 1:22 p.m. and runs for 7 minutes. When does it end? Give the answer and one short calculation step.", "response": "1:29 p.m.\nAdd 7 minutes to the start time."}
+{"prompt": "Find x if 2x minus 4 equals 0. Give just the number.", "response": "2"}
+{"prompt": "Add negative 14 and positive 29. Give just the number.", "response": "15"}
+{"prompt": "What is (14 + 29) × 2? Give the answer and one short calculation step.", "response": "86\nAdd the numbers in parentheses to get 43, then multiply."}
+{"prompt": "There are 89 chairs. The team sets up 14, then sets up 29 more. How many chairs still need to be set up? Give just the number.", "response": "46"}
+{"prompt": "What is 14 divided by 29? Give the simplified fraction.", "response": "14/29"}
+{"prompt": "A backpack normally costs $21. The shop takes 12% off. What is the price in dollars before tax? Reply with only the number.", "response": "18.48"}
+{"prompt": "A bag contains 87 grams of mix. Find 12% of the mix in grams. Reply with only the number.", "response": "10.44"}
+{"prompt": "What number is 2/4 of 16? Give the answer and one short calculation step.", "response": "8\nDivide 16 by 4, then multiply by 2."}
+{"prompt": "Find the median of these values: 33, 44, 22. Reply with only the number.", "response": "33"}
+{"prompt": "A rectangular mat measures 4 meters by 3 meters. Find its area in square meters. Reply with only the number.", "response": "12"}
+{"prompt": "A set of 6 identical pens costs $18. Find the cost of one pen in dollars. Give the answer and one short calculation step.", "response": "3\nDivide 18 by 6."}
+{"prompt": "The recording starts at 1:35 p.m. and runs for 8 minutes. When does it end? Give just the time.", "response": "1:43 p.m."}
+{"prompt": "Find x if 3x minus 5 equals 1. Reply with only the number.", "response": "2"}
+{"prompt": "Add negative 33 and positive 44. Give the answer and one short calculation step.", "response": "11\nStart at -33 and move 44 places to the right."}
+{"prompt": "What is (33 + 44) × 3? Reply with only the number.", "response": "231"}
+{"prompt": "There are 99 chairs. The team sets up 33, then sets up 44 more. How many chairs still need to be set up? Reply with only the number.", "response": "22"}
+{"prompt": "What is 33 divided by 44? Give the simplified fraction. Give the answer and one short calculation step.", "response": "3/4\nReduce 33/44 by dividing by the greatest common divisor."}
+{"prompt": "A backpack normally costs $24. The shop takes 15% off. What is the price in dollars before tax? Use only the number.", "response": "20.4"}
+{"prompt": "A bag contains 94 grams of mix. Find 15% of the mix in grams. Give the answer and one short calculation step.", "response": "14.1\nMultiply 94 by 15, then divide by 100."}
+{"prompt": "What number is 3/5 of 25? Use only the number.", "response": "15"}
+{"prompt": "Find the median of these values: 3, 6, 15, 27. Use only the number.", "response": "10.5"}
+{"prompt": "A rectangular mat measures 4 meters by 3.5 meters. Find its area in square meters. Give the answer and one short calculation step.", "response": "14\nMultiply 4 by 3.5."}
+{"prompt": "A set of 7 identical pens costs $21. Find the cost of one pen in dollars. Use only the number.", "response": "3"}
+{"prompt": "The recording starts at 1:48 p.m. and runs for 9 minutes. When does it end? Give just the time.", "response": "1:57 p.m."}
+{"prompt": "Find x if 4x minus 6 equals 2. Give the answer and one short calculation step.", "response": "2\nAdd 6 to both sides, then divide by 4."}
+{"prompt": "Add negative 3 and positive 6. Use only the number.", "response": "3"}
+{"prompt": "What is (3 + 6) × 4? Use only the number.", "response": "36"}
+{"prompt": "There are 24 chairs. The team sets up 3, then sets up 6 more. How many chairs still need to be set up? Give the answer and one short calculation step.", "response": "15\nSubtract 3 and 6 from 24."}
+{"prompt": "What is 3 divided by 6? Give the simplified fraction.", "response": "1/2"}
+{"prompt": "A backpack normally costs $27. The shop takes 18% off. What is the price in dollars before tax? Give the answer and one short calculation step.", "response": "22.14\nMultiply 27 by 82%."}
+{"prompt": "A bag contains 101 grams of mix. Find 18% of the mix in grams. Give just the number.", "response": "18.18"}
+{"prompt": "What number is 4/6 of 36? Give just the number.", "response": "24"}
+{"prompt": "Find the median of these values: 52, 30, 23. Give the answer and one short calculation step.", "response": "30\nSorted values: 23, 30, 52. Use the middle value."}
+{"prompt": "A rectangular mat measures 4 meters by 4 meters. Find its area in square meters. Give just the number.", "response": "16"}
+{"prompt": "A set of 8 identical pens costs $24. Find the cost of one pen in dollars. Give just the number.", "response": "3"}
+{"prompt": "The recording starts at 1:23 p.m. and runs for 10 minutes. When does it end? Give the answer and one short calculation step.", "response": "1:33 p.m.\nAdd 10 minutes to the start time."}
+{"prompt": "Find x if 5x minus 7 equals 8. Give just the number.", "response": "3"}
+{"prompt": "Add negative 52 and positive 30. Give just the number.", "response": "-22"}
+{"prompt": "What is (52 + 30) × 5? Give the answer and one short calculation step.", "response": "410\nAdd the numbers in parentheses to get 82, then multiply."}
+{"prompt": "There are 105 chairs. The team sets up 52, then sets up 30 more. How many chairs still need to be set up? Give just the number.", "response": "23"}
+{"prompt": "What is 52 divided by 30? Give the simplified fraction.", "response": "26/15"}
+{"prompt": "A backpack normally costs $30. The shop takes 20% off. What is the price in dollars before tax? Reply with only the number.", "response": "24"}
+{"prompt": "A bag contains 108 grams of mix. Find 20% of the mix in grams. Reply with only the number.", "response": "21.6"}
+{"prompt": "What number is 5/7 of 49? Give the answer and one short calculation step.", "response": "35\nDivide 49 by 7, then multiply by 5."}
+{"prompt": "Find the median of these values: 51, 26, 46, 31. Reply with only the number.", "response": "38.5"}
+{"prompt": "A rectangular mat measures 5 meters by 4.5 meters. Find its area in square meters. Give the number and unit.", "response": "22.5 square meters"}
+{"prompt": "A set of 9 identical pens costs $27. Find the cost of one pen in dollars. Give the answer and one short calculation step.", "response": "3\nDivide 27 by 9."}
+{"prompt": "The recording starts at 1:36 p.m. and runs for 11 minutes. When does it end? Give just the time.", "response": "1:47 p.m."}
+{"prompt": "Find x if 6x minus 8 equals 10. Reply with only the number.", "response": "3"}
+{"prompt": "Add negative 51 and positive 26. Give the answer and one short calculation step.", "response": "-25\nStart at -51 and move 26 places to the right."}
+{"prompt": "What is (51 + 26) × 6? Reply with only the number.", "response": "462"}
+{"prompt": "There are 123 chairs. The team sets up 51, then sets up 26 more. How many chairs still need to be set up? Reply with only the number.", "response": "46"}
+{"prompt": "What is 51 divided by 26? Give the simplified fraction. Give the answer and one short calculation step.", "response": "51/26\nReduce 51/26 by dividing by the greatest common divisor."}
+{"prompt": "A backpack normally costs $33. The shop takes 24% off. What is the price in dollars before tax? Use only the number.", "response": "25.08"}
+{"prompt": "A bag contains 115 grams of mix. Find 24% of the mix in grams. Give the answer and one short calculation step.", "response": "27.6\nMultiply 115 by 24, then divide by 100."}
+{"prompt": "What number is 6/8 of 64? Use only the number.", "response": "48"}
+{"prompt": "Find the median of these values: 26, 32, 60. Use only the number.", "response": "32"}
+{"prompt": "A rectangular mat measures 5 meters by 5 meters. Find its area in square meters. Give the answer and one short calculation step.", "response": "25\nMultiply 5 by 5."}
+{"prompt": "A set of 10 identical pens costs $30. Find the cost of one pen in dollars. Use only the number.", "response": "3"}
+{"prompt": "The recording starts at 1:49 p.m. and runs for 12 minutes. When does it end? Give just the time.", "response": "2:01 p.m."}
+{"prompt": "Find x if 7x minus 9 equals 12. Give the answer and one short calculation step.", "response": "3\nAdd 9 to both sides, then divide by 7."}
+{"prompt": "Add negative 26 and positive 32. Use only the number.", "response": "6"}
+{"prompt": "What is (26 + 32) × 2? Use only the number.", "response": "116"}
+{"prompt": "There are 118 chairs. The team sets up 26, then sets up 32 more. How many chairs still need to be set up? Give the answer and one short calculation step.", "response": "60\nSubtract 26 and 32 from 118."}
+{"prompt": "What is 26 divided by 32? Give the simplified fraction.", "response": "13/16"}
+{"prompt": "A backpack normally costs $36. The shop takes 25% off. What is the price in dollars before tax? Give the answer and one short calculation step.", "response": "27\nMultiply 36 by 75%."}
+{"prompt": "A bag contains 122 grams of mix. Find 25% of the mix in grams. Give just the number.", "response": "30.5"}
+{"prompt": "What number is 7/9 of 81? Give just the number.", "response": "63"}
+{"prompt": "Find the median of these values: 23, 12, 34, 30. Give the answer and one short calculation step.", "response": "26.5\nSorted values: 12, 23, 30, 34. Average the two middle values."}
+{"prompt": "A rectangular mat measures 5 meters by 5.5 meters. Find its area in square meters. Give the number and unit.", "response": "27.5 square meters"}
+{"prompt": "A set of 11 identical pens costs $33. Find the cost of one pen in dollars. Give just the number.", "response": "3"}
+{"prompt": "The recording starts at 2:24 p.m. and runs for 13 minutes. When does it end? Give the answer and one short calculation step.", "response": "2:37 p.m.\nAdd 13 minutes to the start time."}
+{"prompt": "Find x if 8x minus 10 equals 22. Give just the number.", "response": "4"}
+{"prompt": "Add negative 23 and positive 12. Give just the number.", "response": "-11"}
+{"prompt": "What is (23 + 12) × 3? Give the answer and one short calculation step.", "response": "105\nAdd the numbers in parentheses to get 35, then multiply."}
+{"prompt": "There are 69 chairs. The team sets up 23, then sets up 12 more. How many chairs still need to be set up? Give just the number.", "response": "34"}
+{"prompt": "What is 23 divided by 12? Give the simplified fraction.", "response": "23/12"}
+{"prompt": "A backpack normally costs $39. The shop takes 30% off. What is the price in dollars before tax? Reply with only the number.", "response": "27.3"}
+{"prompt": "A bag contains 129 grams of mix. Find 30% of the mix in grams. Reply with only the number.", "response": "38.7"}
+{"prompt": "What number is 8/10 of 100? Give the answer and one short calculation step.", "response": "80\nDivide 100 by 10, then multiply by 8."}
+{"prompt": "Find the median of these values: 54, 47, 7. Reply with only the number.", "response": "47"}
+{"prompt": "A rectangular mat measures 5 meters by 6 meters. Find its area in square meters. Reply with only the number.", "response": "30"}
+{"prompt": "A set of 12 identical pens costs $48. Find the cost of one pen in dollars. Give the answer and one short calculation step.", "response": "4\nDivide 48 by 12."}
+{"prompt": "The recording starts at 2:37 p.m. and runs for 14 minutes. When does it end? Give just the time.", "response": "2:51 p.m."}
+{"prompt": "Find x if 2x minus 11 equals -3. Reply with only the number.", "response": "4"}
+{"prompt": "Add negative 54 and positive 47. Give the answer and one short calculation step.", "response": "-7\nStart at -54 and move 47 places to the right."}
+{"prompt": "What is (54 + 47) × 4? Reply with only the number.", "response": "404"}
+{"prompt": "There are 108 chairs. The team sets up 54, then sets up 47 more. How many chairs still need to be set up? Reply with only the number.", "response": "7"}
+{"prompt": "What is 54 divided by 47? Give the simplified fraction. Give the answer and one short calculation step.", "response": "54/47\nReduce 54/47 by dividing by the greatest common divisor."}
+{"prompt": "A backpack normally costs $42. The shop takes 35% off. What is the price in dollars before tax? Use only the number.", "response": "27.3"}
+{"prompt": "A bag contains 136 grams of mix. Find 35% of the mix in grams. Give the answer and one short calculation step.", "response": "47.6\nMultiply 136 by 35, then divide by 100."}
+{"prompt": "What number is 1/3 of 33? Use only the number.", "response": "11"}
+{"prompt": "Find the median of these values: 29, 39, 19, 10. Use only the number.", "response": "24"}
+{"prompt": "A rectangular mat measures 6 meters by 2.5 meters. Find its area in square meters. Give the answer and one short calculation step.", "response": "15\nMultiply 6 by 2.5."}
+{"prompt": "A set of 5 identical pens costs $20. Find the cost of one pen in dollars. Use only the number.", "response": "4"}
+{"prompt": "The recording starts at 2:50 p.m. and runs for 15 minutes. When does it end? Give just the time.", "response": "3:05 p.m."}
+{"prompt": "Find x if 3x minus 12 equals 0. Give the answer and one short calculation step.", "response": "4\nAdd 12 to both sides, then divide by 3."}
+{"prompt": "Add negative 29 and positive 39. Use only the number.", "response": "10"}
+{"prompt": "What is (29 + 39) × 5? Use only the number.", "response": "340"}
+{"prompt": "There are 87 chairs. The team sets up 29, then sets up 39 more. How many chairs still need to be set up? Give the answer and one short calculation step.", "response": "19\nSubtract 29 and 39 from 87."}
+{"prompt": "What is 29 divided by 39? Give the simplified fraction.", "response": "29/39"}
+{"prompt": "A backpack normally costs $45. The shop takes 40% off. What is the price in dollars before tax? Give the answer and one short calculation step.", "response": "27\nMultiply 45 by 60%."}
+{"prompt": "A bag contains 143 grams of mix. Find 40% of the mix in grams. Give just the number.", "response": "57.2"}
+{"prompt": "What number is 1/4 of 48? Give just the number.", "response": "12"}
+{"prompt": "Find the median of these values: 30, 40, 5. Give the answer and one short calculation step.", "response": "30\nSorted values: 5, 30, 40. Use the middle value."}
+{"prompt": "A rectangular mat measures 6 meters by 3 meters. Find its area in square meters. Give just the number.", "response": "18"}
+{"prompt": "A set of 6 identical pens costs $24. Find the cost of one pen in dollars. Give just the number.", "response": "4"}
+{"prompt": "The recording starts at 2:25 p.m. and runs for 16 minutes. When does it end? Give the answer and one short calculation step.", "response": "2:41 p.m.\nAdd 16 minutes to the start time."}
+{"prompt": "Find x if 4x minus 4 equals 16. Give just the number.", "response": "5"}
+{"prompt": "Add negative 30 and positive 40. Give just the number.", "response": "10"}
+{"prompt": "What is (30 + 40) × 6? Give the answer and one short calculation step.", "response": "420\nAdd the numbers in parentheses to get 70, then multiply."}
+{"prompt": "There are 75 chairs. The team sets up 30, then sets up 40 more. How many chairs still need to be set up? Give just the number.", "response": "5"}
+{"prompt": "What is 30 divided by 40? Give the simplified fraction.", "response": "3/4"}
+{"prompt": "A backpack normally costs $48. The shop takes 10% off. What is the price in dollars before tax? Reply with only the number.", "response": "43.2"}
+{"prompt": "A bag contains 150 grams of mix. Find 10% of the mix in grams. Reply with only the number.", "response": "15"}
+{"prompt": "What number is 3/5 of 65? Give the answer and one short calculation step.", "response": "39\nDivide 65 by 5, then multiply by 3."}
+{"prompt": "Find the median of these values: 52, 60, 43, 27. Reply with only the number.", "response": "47.5"}
+{"prompt": "A rectangular mat measures 6 meters by 3.5 meters. Find its area in square meters. Give the number and unit.", "response": "21 square meters"}
+{"prompt": "A set of 7 identical pens costs $28. Find the cost of one pen in dollars. Give the answer and one short calculation step.", "response": "4\nDivide 28 by 7."}
+{"prompt": "The recording starts at 2:38 p.m. and runs for 17 minutes. When does it end? Give just the time.", "response": "2:55 p.m."}
+{"prompt": "Find x if 5x minus 5 equals 20. Reply with only the number.", "response": "5"}
+{"prompt": "Add negative 52 and positive 60. Give the answer and one short calculation step.", "response": "8\nStart at -52 and move 60 places to the right."}
+{"prompt": "What is (52 + 60) × 2? Reply with only the number.", "response": "224"}
+{"prompt": "There are 155 chairs. The team sets up 52, then sets up 60 more. How many chairs still need to be set up? Reply with only the number.", "response": "43"}
+{"prompt": "What is 52 divided by 60? Give the simplified fraction. Give the answer and one short calculation step.", "response": "13/15\nReduce 52/60 by dividing by the greatest common divisor."}
+{"prompt": "A backpack normally costs $51. The shop takes 12% off. What is the price in dollars before tax? Use only the number.", "response": "44.88"}
+{"prompt": "A bag contains 157 grams of mix. Find 12% of the mix in grams. Give the answer and one short calculation step.", "response": "18.84\nMultiply 157 by 12, then divide by 100."}
+{"prompt": "What number is 2/6 of 84? Use only the number.", "response": "28"}
+{"prompt": "Find the median of these values: 19, 36, 16. Use only the number.", "response": "19"}
+{"prompt": "A rectangular mat measures 6 meters by 4 meters. Find its area in square meters. Give the answer and one short calculation step.", "response": "24\nMultiply 6 by 4."}
+{"prompt": "A set of 8 identical pens costs $32. Find the cost of one pen in dollars. Use only the number.", "response": "4"}
+{"prompt": "The recording starts at 2:51 p.m. and runs for 18 minutes. When does it end? Give just the time.", "response": "3:09 p.m."}
+{"prompt": "Find x if 6x minus 6 equals 24. Give the answer and one short calculation step.", "response": "5\nAdd 6 to both sides, then divide by 6."}
+{"prompt": "Add negative 19 and positive 36. Use only the number.", "response": "17"}
+{"prompt": "What is (19 + 36) × 3? Use only the number.", "response": "165"}
+{"prompt": "There are 71 chairs. The team sets up 19, then sets up 36 more. How many chairs still need to be set up? Give the answer and one short calculation step.", "response": "16\nSubtract 19 and 36 from 71."}
+{"prompt": "What is 19 divided by 36? Give the simplified fraction.", "response": "19/36"}
+{"prompt": "A backpack normally costs $54. The shop takes 15% off. What is the price in dollars before tax? Give the answer and one short calculation step.", "response": "45.9\nMultiply 54 by 85%."}
+{"prompt": "A bag contains 164 grams of mix. Find 15% of the mix in grams. Give just the number.", "response": "24.6"}
+{"prompt": "What number is 1/7 of 105? Give just the number.", "response": "15"}
+{"prompt": "Find the median of these values: 45, 59, 56, 26. Give the answer and one short calculation step.", "response": "50.5\nSorted values: 26, 45, 56, 59. Average the two middle values."}
+{"prompt": "A rectangular mat measures 7 meters by 4.5 meters. Find its area in square meters. Give the number and unit.", "response": "31.5 square meters"}
+{"prompt": "A set of 9 identical pens costs $36. Find the cost of one pen in dollars. Give just the number.", "response": "4"}
+{"prompt": "The recording starts at 3:26 p.m. and runs for 19 minutes. When does it end? Give the answer and one short calculation step.", "response": "3:45 p.m.\nAdd 19 minutes to the start time."}
+{"prompt": "Find x if 7x minus 7 equals 35. Give just the number.", "response": "6"}
+{"prompt": "Add negative 45 and positive 59. Give just the number.", "response": "14"}
+{"prompt": "What is (45 + 59) × 4? Give the answer and one short calculation step.", "response": "416\nAdd the numbers in parentheses to get 104, then multiply."}
+{"prompt": "There are 160 chairs. The team sets up 45, then sets up 59 more. How many chairs still need to be set up? Give just the number.", "response": "56"}
+{"prompt": "What is 45 divided by 59? Give the simplified fraction.", "response": "45/59"}
+{"prompt": "A backpack normally costs $57. The shop takes 18% off. What is the price in dollars before tax? Reply with only the number.", "response": "46.74"}
+{"prompt": "A bag contains 171 grams of mix. Find 18% of the mix in grams. Reply with only the number.", "response": "30.78"}
+{"prompt": "What number is 7/8 of 128? Give the answer and one short calculation step.", "response": "112\nDivide 128 by 8, then multiply by 7."}
+{"prompt": "Find the median of these values: 57, 3, 44. Reply with only the number.", "response": "44"}
+{"prompt": "A rectangular mat measures 7 meters by 5 meters. Find its area in square meters. Reply with only the number.", "response": "35"}
+{"prompt": "A set of 10 identical pens costs $40. Find the cost of one pen in dollars. Give the answer and one short calculation step.", "response": "4\nDivide 40 by 10."}
+{"prompt": "The recording starts at 3:39 p.m. and runs for 20 minutes. When does it end? Give just the time.", "response": "3:59 p.m."}
+{"prompt": "Find x if 8x minus 8 equals 40. Reply with only the number.", "response": "6"}
+{"prompt": "Add negative 57 and positive 3. Give the answer and one short calculation step.", "response": "-54\nStart at -57 and move 3 places to the right."}
+{"prompt": "What is (57 + 3) × 5? Reply with only the number.", "response": "300"}
+{"prompt": "There are 104 chairs. The team sets up 57, then sets up 3 more. How many chairs still need to be set up? Reply with only the number.", "response": "44"}
+{"prompt": "What is 57 divided by 3? Give the simplified fraction. Give the answer and one short calculation step.", "response": "19\nReduce 57/3 by dividing by the greatest common divisor."}
+{"prompt": "A backpack normally costs $60. The shop takes 20% off. What is the price in dollars before tax? Use only the number.", "response": "48"}
+{"prompt": "A bag contains 178 grams of mix. Find 20% of the mix in grams. Give the answer and one short calculation step.", "response": "35.6\nMultiply 178 by 20, then divide by 100."}
+{"prompt": "What number is 7/9 of 153? Use only the number.", "response": "119"}
+{"prompt": "Find the median of these values: 17, 24, 45, 27. Use only the number.", "response": "25.5"}
+{"prompt": "A rectangular mat measures 7 meters by 5.5 meters. Find its area in square meters. Give the answer and one short calculation step.", "response": "38.5\nMultiply 7 by 5.5."}
+{"prompt": "A set of 11 identical pens costs $55. Find the cost of one pen in dollars. Use only the number.", "response": "5"}
+{"prompt": "The recording starts at 3:52 p.m. and runs for 21 minutes. When does it end? Give just the time.", "response": "4:13 p.m."}
+{"prompt": "Find x if 2x minus 9 equals 3. Give the answer and one short calculation step.", "response": "6\nAdd 9 to both sides, then divide by 2."}
+{"prompt": "Add negative 17 and positive 24. Use only the number.", "response": "7"}
+{"prompt": "What is (17 + 24) × 6? Use only the number.", "response": "246"}
+{"prompt": "There are 86 chairs. The team sets up 17, then sets up 24 more. How many chairs still need to be set up? Give the answer and one short calculation step.", "response": "45\nSubtract 17 and 24 from 86."}
+{"prompt": "What is 17 divided by 24? Give the simplified fraction.", "response": "17/24"}
+{"prompt": "A backpack normally costs $63. The shop takes 24% off. What is the price in dollars before tax? Give the answer and one short calculation step.", "response": "47.88\nMultiply 63 by 76%."}
+{"prompt": "A bag contains 185 grams of mix. Find 24% of the mix in grams. Give just the number.", "response": "44.4"}
+{"prompt": "What number is 7/10 of 180? Give just the number.", "response": "126"}
+{"prompt": "Find the median of these values: 5, 30, 16. Give the answer and one short calculation step.", "response": "16\nSorted values: 5, 16, 30. Use the middle value."}
+{"prompt": "A rectangular mat measures 7 meters by 6 meters. Find its area in square meters. Give just the number.", "response": "42"}
+{"prompt": "A set of 12 identical pens costs $60. Find the cost of one pen in dollars. Give just the number.", "response": "5"}
+{"prompt": "The recording starts at 3:27 p.m. and runs for 22 minutes. When does it end? Give the answer and one short calculation step.", "response": "3:49 p.m.\nAdd 22 minutes to the start time."}
+{"prompt": "Find x if 3x minus 10 equals 11. Give just the number.", "response": "7"}
+{"prompt": "Add negative 5 and positive 30. Give just the number.", "response": "25"}
+{"prompt": "What is (5 + 30) × 2? Give the answer and one short calculation step.", "response": "70\nAdd the numbers in parentheses to get 35, then multiply."}
+{"prompt": "There are 51 chairs. The team sets up 5, then sets up 30 more. How many chairs still need to be set up? Give just the number.", "response": "16"}
+{"prompt": "What is 5 divided by 30? Give the simplified fraction.", "response": "1/6"}
+{"prompt": "A backpack normally costs $66. The shop takes 25% off. What is the price in dollars before tax? Reply with only the number.", "response": "49.5"}
+{"prompt": "A bag contains 192 grams of mix. Find 25% of the mix in grams. Reply with only the number.", "response": "48"}
+{"prompt": "What number is 1/3 of 57? Give the answer and one short calculation step.", "response": "19\nDivide 57 by 3, then multiply by 1."}
+{"prompt": "Find the median of these values: 31, 46, 33, 45. Reply with only the number.", "response": "39"}
+{"prompt": "A rectangular mat measures 8 meters by 2.5 meters. Find its area in square meters. Give the number and unit.", "response": "20 square meters"}
+{"prompt": "A set of 5 identical pens costs $25. Find the cost of one pen in dollars. Give the answer and one short calculation step.", "response": "5\nDivide 25 by 5."}
+{"prompt": "The recording starts at 3:40 p.m. and runs for 23 minutes. When does it end? Give just the time.", "response": "4:03 p.m."}
+{"prompt": "Find x if 4x minus 11 equals 17. Reply with only the number.", "response": "7"}
+{"prompt": "Add negative 31 and positive 46. Give the answer and one short calculation step.", "response": "15\nStart at -31 and move 46 places to the right."}
+{"prompt": "What is (31 + 46) × 3? Reply with only the number.", "response": "231"}
+{"prompt": "There are 110 chairs. The team sets up 31, then sets up 46 more. How many chairs still need to be set up? Reply with only the number.", "response": "33"}
+{"prompt": "What is 31 divided by 46? Give the simplified fraction. Give the answer and one short calculation step.", "response": "31/46\nReduce 31/46 by dividing by the greatest common divisor."}
+{"prompt": "A backpack normally costs $69. The shop takes 30% off. What is the price in dollars before tax? Use only the number.", "response": "48.3"}
+{"prompt": "A bag contains 199 grams of mix. Find 30% of the mix in grams. Give the answer and one short calculation step.", "response": "59.7\nMultiply 199 by 30, then divide by 100."}
+{"prompt": "What number is 3/4 of 80? Use only the number.", "response": "60"}
+{"prompt": "Find the median of these values: 36, 31, 62. Use only the number.", "response": "36"}
+{"prompt": "A rectangular mat measures 8 meters by 3 meters. Find its area in square meters. Give the answer and one short calculation step.", "response": "24\nMultiply 8 by 3."}
+{"prompt": "A set of 6 identical pens costs $30. Find the cost of one pen in dollars. Use only the number.", "response": "5"}
+{"prompt": "The recording starts at 3:53 p.m. and runs for 24 minutes. When does it end? Give just the time.", "response": "4:17 p.m."}
+{"prompt": "Find x if 5x minus 12 equals 23. Give the answer and one short calculation step.", "response": "7\nAdd 12 to both sides, then divide by 5."}
+{"prompt": "Add negative 36 and positive 31. Use only the number.", "response": "-5"}
+{"prompt": "What is (36 + 31) × 4? Use only the number.", "response": "268"}
+{"prompt": "There are 129 chairs. The team sets up 36, then sets up 31 more. How many chairs still need to be set up? Give the answer and one short calculation step.", "response": "62\nSubtract 36 and 31 from 129."}
+{"prompt": "What is 36 divided by 31? Give the simplified fraction.", "response": "36/31"}
+{"prompt": "A backpack normally costs $72. The shop takes 35% off. What is the price in dollars before tax? Give the answer and one short calculation step.", "response": "46.8\nMultiply 72 by 65%."}
+{"prompt": "A bag contains 206 grams of mix. Find 35% of the mix in grams. Give just the number.", "response": "72.1"}
+{"prompt": "What number is 3/5 of 105? Give just the number.", "response": "63"}
+{"prompt": "Find the median of these values: 49, 60, 44, 55. Give the answer and one short calculation step.", "response": "52\nSorted values: 44, 49, 55, 60. Average the two middle values."}
+{"prompt": "A rectangular mat measures 8 meters by 3.5 meters. Find its area in square meters. Give the number and unit.", "response": "28 square meters"}
+{"prompt": "A set of 7 identical pens costs $35. Find the cost of one pen in dollars. Give just the number.", "response": "5"}
+{"prompt": "The recording starts at 4:28 p.m. and runs for 25 minutes. When does it end? Give the answer and one short calculation step.", "response": "4:53 p.m.\nAdd 25 minutes to the start time."}
+{"prompt": "Find x if 6x minus 4 equals 44. Give just the number.", "response": "8"}
+{"prompt": "Add negative 49 and positive 60. Give just the number.", "response": "11"}
+{"prompt": "What is (49 + 60) × 5? Give the answer and one short calculation step.", "response": "545\nAdd the numbers in parentheses to get 109, then multiply."}
+{"prompt": "There are 153 chairs. The team sets up 49, then sets up 60 more. How many chairs still need to be set up? Give just the number.", "response": "44"}
+{"prompt": "What is 49 divided by 60? Give the simplified fraction.", "response": "49/60"}
+{"prompt": "A backpack normally costs $75. The shop takes 40% off. What is the price in dollars before tax? Reply with only the number.", "response": "45"}
+{"prompt": "A bag contains 213 grams of mix. Find 40% of the mix in grams. Reply with only the number.", "response": "85.2"}
+{"prompt": "What number is 5/6 of 132? Give the answer and one short calculation step.", "response": "110\nDivide 132 by 6, then multiply by 5."}
+{"prompt": "Find the median of these values: 26, 51, 55. Reply with only the number.", "response": "51"}
+{"prompt": "A rectangular mat measures 8 meters by 4 meters. Find its area in square meters. Reply with only the number.", "response": "32"}
+{"prompt": "A set of 8 identical pens costs $40. Find the cost of one pen in dollars. Give the answer and one short calculation step.", "response": "5\nDivide 40 by 8."}
+{"prompt": "The recording starts at 4:41 p.m. and runs for 26 minutes. When does it end? Give just the time.", "response": "5:07 p.m."}
+{"prompt": "Find x if 7x minus 5 equals 51. Reply with only the number.", "response": "8"}
+{"prompt": "Add negative 26 and positive 51. Give the answer and one short calculation step.", "response": "25\nStart at -26 and move 51 places to the right."}
+{"prompt": "What is (26 + 51) × 6? Reply with only the number.", "response": "462"}
+{"prompt": "There are 132 chairs. The team sets up 26, then sets up 51 more. How many chairs still need to be set up? Reply with only the number.", "response": "55"}
+{"prompt": "What is 26 divided by 51? Give the simplified fraction. Give the answer and one short calculation step.", "response": "26/51\nReduce 26/51 by dividing by the greatest common divisor."}
+{"prompt": "A backpack normally costs $78. The shop takes 10% off. What is the price in dollars before tax? Use only the number.", "response": "70.2"}
+{"prompt": "A bag contains 220 grams of mix. Find 10% of the mix in grams. Give the answer and one short calculation step.", "response": "22\nMultiply 220 by 10, then divide by 100."}
+{"prompt": "What number is 3/7 of 161? Use only the number.", "response": "69"}
+{"prompt": "Find the median of these values: 6, 50, 43, 14. Use only the number.", "response": "28.5"}
+{"prompt": "A rectangular mat measures 9 meters by 4.5 meters. Find its area in square meters. Give the answer and one short calculation step.", "response": "40.5\nMultiply 9 by 4.5."}
+{"prompt": "A set of 9 identical pens costs $45. Find the cost of one pen in dollars. Use only the number.", "response": "5"}
+{"prompt": "The recording starts at 4:54 p.m. and runs for 27 minutes. When does it end? Give just the time.", "response": "5:21 p.m."}
+{"prompt": "Find x if 8x minus 6 equals 58. Give the answer and one short calculation step.", "response": "8\nAdd 6 to both sides, then divide by 8."}
+{"prompt": "Add negative 6 and positive 50. Use only the number.", "response": "44"}
+{"prompt": "What is (6 + 50) × 2? Use only the number.", "response": "112"}
+{"prompt": "There are 99 chairs. The team sets up 6, then sets up 50 more. How many chairs still need to be set up? Give the answer and one short calculation step.", "response": "43\nSubtract 6 and 50 from 99."}
+{"prompt": "What is 6 divided by 50? Give the simplified fraction.", "response": "3/25"}
+{"prompt": "A backpack normally costs $81. The shop takes 12% off. What is the price in dollars before tax? Give the answer and one short calculation step.", "response": "71.28\nMultiply 81 by 88%."}
+{"prompt": "A bag contains 227 grams of mix. Find 12% of the mix in grams. Give just the number.", "response": "27.24"}
+{"prompt": "What number is 1/8 of 192? Give just the number.", "response": "24"}
+{"prompt": "Find the median of these values: 55, 61, 27. Give the answer and one short calculation step.", "response": "55\nSorted values: 27, 55, 61. Use the middle value."}
+{"prompt": "A rectangular mat measures 9 meters by 5 meters. Find its area in square meters. Give just the number.", "response": "45"}
+{"prompt": "A set of 10 identical pens costs $60. Find the cost of one pen in dollars. Give just the number.", "response": "6"}
+{"prompt": "The recording starts at 4:29 p.m. and runs for 28 minutes. When does it end? Give the answer and one short calculation step.", "response": "4:57 p.m.\nAdd 28 minutes to the start time."}
+{"prompt": "Find x if 2x minus 7 equals 11. Give just the number.", "response": "9"}
+{"prompt": "Add negative 55 and positive 61. Give just the number.", "response": "6"}
+{"prompt": "What is (55 + 61) × 3? Give the answer and one short calculation step.", "response": "348\nAdd the numbers in parentheses to get 116, then multiply."}
+{"prompt": "There are 143 chairs. The team sets up 55, then sets up 61 more. How many chairs still need to be set up? Give just the number.", "response": "27"}
+{"prompt": "What is 55 divided by 61? Give the simplified fraction.", "response": "55/61"}
+{"prompt": "A backpack normally costs $84. The shop takes 15% off. What is the price in dollars before tax? Reply with only the number.", "response": "71.4"}
+{"prompt": "A bag contains 234 grams of mix. Find 15% of the mix in grams. Reply with only the number.", "response": "35.1"}
+{"prompt": "What number is 7/9 of 225? Give the answer and one short calculation step.", "response": "175\nDivide 225 by 9, then multiply by 7."}
+{"prompt": "Find the median of these values: 27, 33, 9, 5. Reply with only the number.", "response": "18"}
+{"prompt": "A rectangular mat measures 9 meters by 5.5 meters. Find its area in square meters. Give the number and unit.", "response": "49.5 square meters"}
+{"prompt": "A set of 11 identical pens costs $66. Find the cost of one pen in dollars. Give the answer and one short calculation step.", "response": "6\nDivide 66 by 11."}
+{"prompt": "The recording starts at 4:42 p.m. and runs for 7 minutes. When does it end? Give just the time.", "response": "4:49 p.m."}
+{"prompt": "Find x if 3x minus 8 equals 19. Reply with only the number.", "response": "9"}
+{"prompt": "Add negative 27 and positive 33. Give the answer and one short calculation step.", "response": "6\nStart at -27 and move 33 places to the right."}
+{"prompt": "What is (27 + 33) × 4? Reply with only the number.", "response": "240"}
+{"prompt": "There are 69 chairs. The team sets up 27, then sets up 33 more. How many chairs still need to be set up? Reply with only the number.", "response": "9"}
+{"prompt": "What is 27 divided by 33? Give the simplified fraction. Give the answer and one short calculation step.", "response": "9/11\nReduce 27/33 by dividing by the greatest common divisor."}
+{"prompt": "A backpack normally costs $87. The shop takes 18% off. What is the price in dollars before tax? Use only the number.", "response": "71.34"}
+{"prompt": "A bag contains 241 grams of mix. Find 18% of the mix in grams. Give the answer and one short calculation step.", "response": "43.38\nMultiply 241 by 18, then divide by 100."}
+{"prompt": "What number is 6/10 of 260? Use only the number.", "response": "156"}
+{"prompt": "Find the median of these values: 48, 29, 53. Use only the number.", "response": "48"}
+{"prompt": "A rectangular mat measures 9 meters by 6 meters. Find its area in square meters. Give the answer and one short calculation step.", "response": "54\nMultiply 9 by 6."}
+{"prompt": "A set of 12 identical pens costs $72. Find the cost of one pen in dollars. Use only the number.", "response": "6"}
+{"prompt": "The recording starts at 4:55 p.m. and runs for 8 minutes. When does it end? Give just the time.", "response": "5:03 p.m."}
+{"prompt": "Find x if 4x minus 9 equals 27. Give the answer and one short calculation step.", "response": "9\nAdd 9 to both sides, then divide by 4."}
+{"prompt": "Add negative 48 and positive 29. Use only the number.", "response": "-19"}
+{"prompt": "What is (48 + 29) × 5? Use only the number.", "response": "385"}
+{"prompt": "There are 130 chairs. The team sets up 48, then sets up 29 more. How many chairs still need to be set up? Give the answer and one short calculation step.", "response": "53\nSubtract 48 and 29 from 130."}
+{"prompt": "What is 48 divided by 29? Give the simplified fraction.", "response": "48/29"}
+{"prompt": "A backpack normally costs $90. The shop takes 20% off. What is the price in dollars before tax? Give the answer and one short calculation step.", "response": "72\nMultiply 90 by 80%."}
+{"prompt": "A bag contains 248 grams of mix. Find 20% of the mix in grams. Give just the number.", "response": "49.6"}
+{"prompt": "What number is 1/3 of 81? Give just the number.", "response": "27"}
+{"prompt": "Find the median of these values: 54, 36, 42, 59. Give the answer and one short calculation step.", "response": "48\nSorted values: 36, 42, 54, 59. Average the two middle values."}
+{"prompt": "A rectangular mat measures 10 meters by 2.5 meters. Find its area in square meters. Give the number and unit.", "response": "25 square meters"}
+{"prompt": "A set of 5 identical pens costs $30. Find the cost of one pen in dollars. Give just the number.", "response": "6"}
+{"prompt": "The recording starts at 5:30 p.m. and runs for 9 minutes. When does it end? Give the answer and one short calculation step.", "response": "5:39 p.m.\nAdd 9 minutes to the start time."}
+{"prompt": "Find x if 5x minus 10 equals 40. Give just the number.", "response": "10"}
+{"prompt": "Add negative 54 and positive 36. Give just the number.", "response": "-18"}
+{"prompt": "What is (54 + 36) × 6? Give the answer and one short calculation step.", "response": "540\nAdd the numbers in parentheses to get 90, then multiply."}
+{"prompt": "There are 132 chairs. The team sets up 54, then sets up 36 more. How many chairs still need to be set up? Give just the number.", "response": "42"}
+{"prompt": "What is 54 divided by 36? Give the simplified fraction.", "response": "3/2"}
+{"prompt": "A backpack normally costs $93. The shop takes 24% off. What is the price in dollars before tax? Reply with only the number.", "response": "70.68"}
+{"prompt": "A bag contains 255 grams of mix. Find 24% of the mix in grams. Reply with only the number.", "response": "61.2"}
+{"prompt": "What number is 2/4 of 112? Give the answer and one short calculation step.", "response": "56\nDivide 112 by 4, then multiply by 2."}
+{"prompt": "Find the median of these values: 41, 32, 4. Reply with only the number.", "response": "32"}
+{"prompt": "A rectangular mat measures 10 meters by 3 meters. Find its area in square meters. Reply with only the number.", "response": "30"}
+{"prompt": "A set of 6 identical pens costs $36. Find the cost of one pen in dollars. Give the answer and one short calculation step.", "response": "6\nDivide 36 by 6."}
+{"prompt": "The recording starts at 5:43 p.m. and runs for 10 minutes. When does it end? Give just the time.", "response": "5:53 p.m."}
+{"prompt": "Find x if 6x minus 11 equals 49. Reply with only the number.", "response": "10"}
+{"prompt": "Add negative 41 and positive 32. Give the answer and one short calculation step.", "response": "-9\nStart at -41 and move 32 places to the right."}
+{"prompt": "What is (41 + 32) × 2? Reply with only the number.", "response": "146"}
+{"prompt": "There are 77 chairs. The team sets up 41, then sets up 32 more. How many chairs still need to be set up? Reply with only the number.", "response": "4"}
+{"prompt": "What is 41 divided by 32? Give the simplified fraction. Give the answer and one short calculation step.", "response": "41/32\nReduce 41/32 by dividing by the greatest common divisor."}
+{"prompt": "A backpack normally costs $96. The shop takes 25% off. What is the price in dollars before tax? Use only the number.", "response": "72"}
+{"prompt": "A bag contains 262 grams of mix. Find 25% of the mix in grams. Give the answer and one short calculation step.", "response": "65.5\nMultiply 262 by 25, then divide by 100."}
+{"prompt": "What number is 3/5 of 145? Use only the number.", "response": "87"}
+{"prompt": "Find the median of these values: 46, 43, 6, 62. Use only the number.", "response": "44.5"}
+{"prompt": "A rectangular mat measures 10 meters by 3.5 meters. Find its area in square meters. Give the answer and one short calculation step.", "response": "35\nMultiply 10 by 3.5."}
+{"prompt": "A set of 7 identical pens costs $42. Find the cost of one pen in dollars. Use only the number.", "response": "6"}
+{"prompt": "The recording starts at 5:56 p.m. and runs for 11 minutes. When does it end? Give just the time.", "response": "6:07 p.m."}
+{"prompt": "Find x if 7x minus 12 equals 58. Give the answer and one short calculation step.", "response": "10\nAdd 12 to both sides, then divide by 7."}
+{"prompt": "Add negative 46 and positive 43. Use only the number.", "response": "-3"}
+{"prompt": "What is (46 + 43) × 3? Use only the number.", "response": "267"}
+{"prompt": "There are 95 chairs. The team sets up 46, then sets up 43 more. How many chairs still need to be set up? Give the answer and one short calculation step.", "response": "6\nSubtract 46 and 43 from 95."}
+{"prompt": "What is 46 divided by 43? Give the simplified fraction.", "response": "46/43"}
+{"prompt": "A backpack normally costs $99. The shop takes 30% off. What is the price in dollars before tax? Give the answer and one short calculation step.", "response": "69.3\nMultiply 99 by 70%."}
+{"prompt": "A bag contains 269 grams of mix. Find 30% of the mix in grams. Give just the number.", "response": "80.7"}
+{"prompt": "What number is 3/6 of 180? Give just the number.", "response": "90"}
+{"prompt": "Find the median of these values: 3, 28, 39. Give the answer and one short calculation step.", "response": "28\nSorted values: 3, 28, 39. Use the middle value."}
+{"prompt": "A rectangular mat measures 10 meters by 4 meters. Find its area in square meters. Give just the number.", "response": "40"}
+{"prompt": "A set of 8 identical pens costs $48. Find the cost of one pen in dollars. Give just the number.", "response": "6"}
+{"prompt": "The recording starts at 5:31 p.m. and runs for 12 minutes. When does it end? Give the answer and one short calculation step.", "response": "5:43 p.m.\nAdd 12 minutes to the start time."}
+{"prompt": "Find x if 8x minus 4 equals 84. Give just the number.", "response": "11"}
+{"prompt": "Add negative 3 and positive 28. Give just the number.", "response": "25"}
+{"prompt": "What is (3 + 28) × 4? Give the answer and one short calculation step.", "response": "124\nAdd the numbers in parentheses to get 31, then multiply."}
+{"prompt": "There are 70 chairs. The team sets up 3, then sets up 28 more. How many chairs still need to be set up? Give just the number.", "response": "39"}
+{"prompt": "What is 3 divided by 28? Give the simplified fraction.", "response": "3/28"}
+{"prompt": "A backpack normally costs $102. The shop takes 35% off. What is the price in dollars before tax? Reply with only the number.", "response": "66.3"}
+{"prompt": "A bag contains 276 grams of mix. Find 35% of the mix in grams. Reply with only the number.", "response": "96.6"}
+{"prompt": "What number is 5/7 of 217? Give the answer and one short calculation step.", "response": "155\nDivide 217 by 7, then multiply by 5."}
+{"prompt": "Find the median of these values: 29, 34, 22, 3. Reply with only the number.", "response": "25.5"}
+{"prompt": "A rectangular mat measures 11 meters by 4.5 meters. Find its area in square meters. Give the number and unit.", "response": "49.5 square meters"}
+{"prompt": "A set of 9 identical pens costs $63. Find the cost of one pen in dollars. Give the answer and one short calculation step.", "response": "7\nDivide 63 by 9."}
+{"prompt": "The recording starts at 5:44 p.m. and runs for 13 minutes. When does it end? Give just the time.", "response": "5:57 p.m."}
+{"prompt": "Find x if 2x minus 5 equals 17. Reply with only the number.", "response": "11"}
+{"prompt": "Add negative 29 and positive 34. Give the answer and one short calculation step.", "response": "5\nStart at -29 and move 34 places to the right."}
+{"prompt": "What is (29 + 34) × 5? Reply with only the number.", "response": "315"}
+{"prompt": "There are 85 chairs. The team sets up 29, then sets up 34 more. How many chairs still need to be set up? Reply with only the number.", "response": "22"}
+{"prompt": "What is 29 divided by 34? Give the simplified fraction. Give the answer and one short calculation step.", "response": "29/34\nReduce 29/34 by dividing by the greatest common divisor."}
+{"prompt": "A backpack normally costs $105. The shop takes 40% off. What is the price in dollars before tax? Use only the number.", "response": "63"}
+{"prompt": "A bag contains 283 grams of mix. Find 40% of the mix in grams. Give the answer and one short calculation step.", "response": "113.2\nMultiply 283 by 40, then divide by 100."}
+{"prompt": "What number is 2/8 of 256? Use only the number.", "response": "64"}
+{"prompt": "Find the median of these values: 32, 49, 31. Use only the number.", "response": "32"}
+{"prompt": "A rectangular mat measures 11 meters by 5 meters. Find its area in square meters. Give the answer and one short calculation step.", "response": "55\nMultiply 11 by 5."}
+{"prompt": "A set of 10 identical pens costs $70. Find the cost of one pen in dollars. Use only the number.", "response": "7"}
+{"prompt": "The recording starts at 5:57 p.m. and runs for 14 minutes. When does it end? Give just the time.", "response": "6:11 p.m."}
+{"prompt": "Find x if 3x minus 6 equals 27. Give the answer and one short calculation step.", "response": "11\nAdd 6 to both sides, then divide by 3."}
+{"prompt": "Add negative 32 and positive 49. Use only the number.", "response": "17"}
+{"prompt": "What is (32 + 49) × 6? Use only the number.", "response": "486"}
+{"prompt": "There are 112 chairs. The team sets up 32, then sets up 49 more. How many chairs still need to be set up? Give the answer and one short calculation step.", "response": "31\nSubtract 32 and 49 from 112."}
+{"prompt": "What is 32 divided by 49? Give the simplified fraction.", "response": "32/49"}
+{"prompt": "A backpack normally costs $108. The shop takes 10% off. What is the price in dollars before tax? Give the answer and one short calculation step.", "response": "97.2\nMultiply 108 by 90%."}
+{"prompt": "A bag contains 290 grams of mix. Find 10% of the mix in grams. Give just the number.", "response": "29"}
+{"prompt": "What number is 7/9 of 297? Give just the number.", "response": "231"}
+{"prompt": "Find the median of these values: 18, 27, 8, 5. Give the answer and one short calculation step.", "response": "13\nSorted values: 5, 8, 18, 27. Average the two middle values."}
+{"prompt": "A rectangular mat measures 11 meters by 5.5 meters. Find its area in square meters. Give the number and unit.", "response": "60.5 square meters"}
+{"prompt": "A set of 11 identical pens costs $77. Find the cost of one pen in dollars. Give just the number.", "response": "7"}
+{"prompt": "The recording starts at 6:32 p.m. and runs for 15 minutes. When does it end? Give the answer and one short calculation step.", "response": "6:47 p.m.\nAdd 15 minutes to the start time."}
+{"prompt": "Find x if 4x minus 7 equals 41. Give just the number.", "response": "12"}
+{"prompt": "Add negative 18 and positive 27. Give just the number.", "response": "9"}
+{"prompt": "What is (18 + 27) × 2? Give the answer and one short calculation step.", "response": "90\nAdd the numbers in parentheses to get 45, then multiply."}
+{"prompt": "There are 53 chairs. The team sets up 18, then sets up 27 more. How many chairs still need to be set up? Give just the number.", "response": "8"}
+{"prompt": "What is 18 divided by 27? Give the simplified fraction.", "response": "2/3"}
+{"prompt": "A backpack normally costs $111. The shop takes 12% off. What is the price in dollars before tax? Reply with only the number.", "response": "97.68"}
+{"prompt": "A bag contains 297 grams of mix. Find 12% of the mix in grams. Reply with only the number.", "response": "35.64"}
+{"prompt": "What number is 5/10 of 340? Give the answer and one short calculation step.", "response": "170\nDivide 340 by 10, then multiply by 5."}
+{"prompt": "Find the median of these values: 23, 43, 52. Reply with only the number.", "response": "43"}
+{"prompt": "A rectangular mat measures 11 meters by 6 meters. Find its area in square meters. Reply with only the number.", "response": "66"}
+{"prompt": "A set of 12 identical pens costs $84. Find the cost of one pen in dollars. Give the answer and one short calculation step.", "response": "7\nDivide 84 by 12."}
+{"prompt": "The recording starts at 6:45 p.m. and runs for 16 minutes. When does it end? Give just the time.", "response": "7:01 p.m."}
+{"prompt": "Find x if 5x minus 8 equals 52. Reply with only the number.", "response": "12"}
+{"prompt": "Add negative 23 and positive 43. Give the answer and one short calculation step.", "response": "20\nStart at -23 and move 43 places to the right."}
+{"prompt": "What is (23 + 43) × 3? Reply with only the number.", "response": "198"}
+{"prompt": "There are 118 chairs. The team sets up 23, then sets up 43 more. How many chairs still need to be set up? Reply with only the number.", "response": "52"}
+{"prompt": "What is 23 divided by 43? Give the simplified fraction. Give the answer and one short calculation step.", "response": "23/43\nReduce 23/43 by dividing by the greatest common divisor."}
+{"prompt": "A backpack normally costs $114. The shop takes 15% off. What is the price in dollars before tax? Use only the number.", "response": "96.9"}
+{"prompt": "A bag contains 304 grams of mix. Find 15% of the mix in grams. Give the answer and one short calculation step.", "response": "45.6\nMultiply 304 by 15, then divide by 100."}
+{"prompt": "What number is 1/3 of 105? Use only the number.", "response": "35"}
+{"prompt": "Find the median of these values: 40, 9, 48, 7. Use only the number.", "response": "24.5"}
+{"prompt": "A rectangular mat measures 12 meters by 2.5 meters. Find its area in square meters. Give the answer and one short calculation step.", "response": "30\nMultiply 12 by 2.5."}
+{"prompt": "A set of 5 identical pens costs $35. Find the cost of one pen in dollars. Use only the number.", "response": "7"}
+{"prompt": "The recording starts at 6:58 p.m. and runs for 17 minutes. When does it end? Give just the time.", "response": "7:15 p.m."}
+{"prompt": "Find x if 6x minus 9 equals 63. Give the answer and one short calculation step.", "response": "12\nAdd 9 to both sides, then divide by 6."}
+{"prompt": "Add negative 40 and positive 9. Use only the number.", "response": "-31"}
+{"prompt": "What is (40 + 9) × 4? Use only the number.", "response": "196"}
+{"prompt": "There are 97 chairs. The team sets up 40, then sets up 9 more. How many chairs still need to be set up? Give the answer and one short calculation step.", "response": "48\nSubtract 40 and 9 from 97."}
+{"prompt": "What is 40 divided by 9? Give the simplified fraction.", "response": "40/9"}
+{"prompt": "A backpack normally costs $117. The shop takes 18% off. What is the price in dollars before tax? Give the answer and one short calculation step.", "response": "95.94\nMultiply 117 by 82%."}
+{"prompt": "A bag contains 311 grams of mix. Find 18% of the mix in grams. Give just the number.", "response": "55.98"}
+{"prompt": "What number is 1/4 of 144? Give just the number.", "response": "36"}
+{"prompt": "Find the median of these values: 5, 58, 60. Give the answer and one short calculation step.", "response": "58\nSorted values: 5, 58, 60. Use the middle value."}
+{"prompt": "A rectangular mat measures 12 meters by 3 meters. Find its area in square meters. Give just the number.", "response": "36"}
+{"prompt": "A set of 6 identical pens costs $42. Find the cost of one pen in dollars. Give just the number.", "response": "7"}
+{"prompt": "The recording starts at 6:33 p.m. and runs for 18 minutes. When does it end? Give the answer and one short calculation step.", "response": "6:51 p.m.\nAdd 18 minutes to the start time."}
+{"prompt": "Find x if 7x minus 10 equals 81. Give just the number.", "response": "13"}
+{"prompt": "Add negative 5 and positive 58. Give just the number.", "response": "53"}
+{"prompt": "What is (5 + 58) × 5? Give the answer and one short calculation step.", "response": "315\nAdd the numbers in parentheses to get 63, then multiply."}
+{"prompt": "There are 123 chairs. The team sets up 5, then sets up 58 more. How many chairs still need to be set up? Give just the number.", "response": "60"}
+{"prompt": "What is 5 divided by 58? Give the simplified fraction.", "response": "5/58"}
+{"prompt": "A backpack normally costs $120. The shop takes 20% off. What is the price in dollars before tax? Reply with only the number.", "response": "96"}
+{"prompt": "A bag contains 318 grams of mix. Find 20% of the mix in grams. Reply with only the number.", "response": "63.6"}
+{"prompt": "What number is 3/5 of 185? Give the answer and one short calculation step.", "response": "111\nDivide 185 by 5, then multiply by 3."}
+{"prompt": "Find the median of these values: 54, 42, 15, 62. Reply with only the number.", "response": "48"}
+{"prompt": "A rectangular mat measures 12 meters by 3.5 meters. Find its area in square meters. Give the number and unit.", "response": "42 square meters"}
+{"prompt": "A set of 7 identical pens costs $49. Find the cost of one pen in dollars. Give the answer and one short calculation step.", "response": "7\nDivide 49 by 7."}
+{"prompt": "The recording starts at 6:46 p.m. and runs for 19 minutes. When does it end? Give just the time.", "response": "7:05 p.m."}
+{"prompt": "Find x if 8x minus 11 equals 93. Reply with only the number.", "response": "13"}
+{"prompt": "Add negative 54 and positive 42. Give the answer and one short calculation step.", "response": "-12\nStart at -54 and move 42 places to the right."}
+{"prompt": "What is (54 + 42) × 6? Reply with only the number.", "response": "576"}
+{"prompt": "There are 111 chairs. The team sets up 54, then sets up 42 more. How many chairs still need to be set up? Reply with only the number.", "response": "15"}
+{"prompt": "What is 54 divided by 42? Give the simplified fraction. Give the answer and one short calculation step.", "response": "9/7\nReduce 54/42 by dividing by the greatest common divisor."}
+{"prompt": "A backpack normally costs $123. The shop takes 24% off. What is the price in dollars before tax? Use only the number.", "response": "93.48"}
+{"prompt": "A bag contains 325 grams of mix. Find 24% of the mix in grams. Give the answer and one short calculation step.", "response": "78\nMultiply 325 by 24, then divide by 100."}
+{"prompt": "What number is 1/6 of 228? Use only the number.", "response": "38"}
+{"prompt": "Find the median of these values: 35, 8, 53. Use only the number.", "response": "35"}
+{"prompt": "A rectangular mat measures 12 meters by 4 meters. Find its area in square meters. Give the answer and one short calculation step.", "response": "48\nMultiply 12 by 4."}
+{"prompt": "A set of 8 identical pens costs $64. Find the cost of one pen in dollars. Use only the number.", "response": "8"}
+{"prompt": "The recording starts at 6:59 p.m. and runs for 20 minutes. When does it end? Give just the time.", "response": "7:19 p.m."}
+{"prompt": "Find x if 2x minus 12 equals 14. Give the answer and one short calculation step.", "response": "13\nAdd 12 to both sides, then divide by 2."}
+{"prompt": "Add negative 35 and positive 8. Use only the number.", "response": "-27"}
+{"prompt": "What is (35 + 8) × 2? Use only the number.", "response": "86"}
+{"prompt": "There are 96 chairs. The team sets up 35, then sets up 8 more. How many chairs still need to be set up? Give the answer and one short calculation step.", "response": "53\nSubtract 35 and 8 from 96."}
+{"prompt": "What is 35 divided by 8? Give the simplified fraction.", "response": "35/8"}
+{"prompt": "A backpack normally costs $126. The shop takes 25% off. What is the price in dollars before tax? Give the answer and one short calculation step.", "response": "94.5\nMultiply 126 by 75%."}
+{"prompt": "A bag contains 332 grams of mix. Find 25% of the mix in grams. Give just the number.", "response": "83"}
+{"prompt": "What number is 1/7 of 273? Give just the number.", "response": "39"}
+{"prompt": "Find the median of these values: 58, 17, 44, 34. Give the answer and one short calculation step.", "response": "39\nSorted values: 17, 34, 44, 58. Average the two middle values."}
+{"prompt": "A rectangular mat measures 13 meters by 4.5 meters. Find its area in square meters. Give the number and unit.", "response": "58.5 square meters"}
+{"prompt": "A set of 9 identical pens costs $72. Find the cost of one pen in dollars. Give just the number.", "response": "8"}
+{"prompt": "The recording starts at 7:34 p.m. and runs for 21 minutes. When does it end? Give the answer and one short calculation step.", "response": "7:55 p.m.\nAdd 21 minutes to the start time."}
+{"prompt": "Find x if 3x minus 4 equals 38. Give just the number.", "response": "14"}
+{"prompt": "Add negative 58 and positive 17. Give just the number.", "response": "-41"}
+{"prompt": "What is (58 + 17) × 3? Give the answer and one short calculation step.", "response": "225\nAdd the numbers in parentheses to get 75, then multiply."}
+{"prompt": "There are 119 chairs. The team sets up 58, then sets up 17 more. How many chairs still need to be set up? Give just the number.", "response": "44"}
+{"prompt": "What is 58 divided by 17? Give the simplified fraction.", "response": "58/17"}
+{"prompt": "A backpack normally costs $129. The shop takes 30% off. What is the price in dollars before tax? Reply with only the number.", "response": "90.3"}
+{"prompt": "A bag contains 339 grams of mix. Find 30% of the mix in grams. Reply with only the number.", "response": "101.7"}
+{"prompt": "What number is 3/8 of 320? Give the answer and one short calculation step.", "response": "120\nDivide 320 by 8, then multiply by 3."}
+{"prompt": "Find the median of these values: 53, 8, 62. Reply with only the number.", "response": "53"}
+{"prompt": "A rectangular mat measures 13 meters by 5 meters. Find its area in square meters. Reply with only the number.", "response": "65"}
+{"prompt": "A set of 10 identical pens costs $80. Find the cost of one pen in dollars. Give the answer and one short calculation step.", "response": "8\nDivide 80 by 10."}
+{"prompt": "The recording starts at 7:47 p.m. and runs for 22 minutes. When does it end? Give just the time.", "response": "8:09 p.m."}
+{"prompt": "Find x if 4x minus 5 equals 51. Reply with only the number.", "response": "14"}
+{"prompt": "Add negative 53 and positive 8. Give the answer and one short calculation step.", "response": "-45\nStart at -53 and move 8 places to the right."}
+{"prompt": "What is (53 + 8) × 4? Reply with only the number.", "response": "244"}
+{"prompt": "There are 123 chairs. The team sets up 53, then sets up 8 more. How many chairs still need to be set up? Reply with only the number.", "response": "62"}
+{"prompt": "What is 53 divided by 8? Give the simplified fraction. Give the answer and one short calculation step.", "response": "53/8\nReduce 53/8 by dividing by the greatest common divisor."}
+{"prompt": "A backpack normally costs $132. The shop takes 35% off. What is the price in dollars before tax? Use only the number.", "response": "85.8"}
+{"prompt": "A bag contains 346 grams of mix. Find 35% of the mix in grams. Give the answer and one short calculation step.", "response": "121.1\nMultiply 346 by 35, then divide by 100."}
+{"prompt": "What number is 7/9 of 369? Use only the number.", "response": "287"}
+{"prompt": "Find the median of these values: 49, 54, 26, 27. Use only the number.", "response": "38"}
+{"prompt": "A rectangular mat measures 13 meters by 5.5 meters. Find its area in square meters. Give the answer and one short calculation step.", "response": "71.5\nMultiply 13 by 5.5."}
+{"prompt": "A set of 11 identical pens costs $88. Find the cost of one pen in dollars. Use only the number.", "response": "8"}
+{"prompt": "The recording starts at 7:22 p.m. and runs for 23 minutes. When does it end? Give just the time.", "response": "7:45 p.m."}
+{"prompt": "Find x if 5x minus 6 equals 64. Give the answer and one short calculation step.", "response": "14\nAdd 6 to both sides, then divide by 5."}
+{"prompt": "Add negative 49 and positive 54. Use only the number.", "response": "5"}
+{"prompt": "What is (49 + 54) × 5? Use only the number.", "response": "515"}
+{"prompt": "There are 129 chairs. The team sets up 49, then sets up 54 more. How many chairs still need to be set up? Give the answer and one short calculation step.", "response": "26\nSubtract 49 and 54 from 129."}
+{"prompt": "What is 49 divided by 54? Give the simplified fraction.", "response": "49/54"}
+{"prompt": "A backpack normally costs $135. The shop takes 40% off. What is the price in dollars before tax? Give the answer and one short calculation step.", "response": "81\nMultiply 135 by 60%."}
+{"prompt": "A bag contains 353 grams of mix. Find 40% of the mix in grams. Give just the number.", "response": "141.2"}
+{"prompt": "What number is 4/10 of 420? Give just the number.", "response": "168"}
+{"prompt": "Find the median of these values: 60, 41, 12. Give the answer and one short calculation step.", "response": "41\nSorted values: 12, 41, 60. Use the middle value."}
+{"prompt": "A rectangular mat measures 13 meters by 6 meters. Find its area in square meters. Give just the number.", "response": "78"}
+{"prompt": "A set of 12 identical pens costs $96. Find the cost of one pen in dollars. Give just the number.", "response": "8"}
+{"prompt": "The recording starts at 7:35 p.m. and runs for 24 minutes. When does it end? Give the answer and one short calculation step.", "response": "7:59 p.m.\nAdd 24 minutes to the start time."}
+{"prompt": "Find x if 6x minus 7 equals 83. Give just the number.", "response": "15"}
+{"prompt": "Add negative 60 and positive 41. Give just the number.", "response": "-19"}
+{"prompt": "What is (60 + 41) × 6? Give the answer and one short calculation step.", "response": "606\nAdd the numbers in parentheses to get 101, then multiply."}
+{"prompt": "There are 113 chairs. The team sets up 60, then sets up 41 more. How many chairs still need to be set up? Give just the number.", "response": "12"}
+{"prompt": "What is 60 divided by 41? Give the simplified fraction.", "response": "60/41"}
+{"prompt": "0.017 meters in centimeters? Give just the number.", "response": "1.7"}
+{"prompt": "0.017 in centimeters? Give just the number.", "response": "What is the starting length unit?"}
+{"prompt": "How much is 0.051 meters in centimeters? Give the number and unit.", "response": "5.1 cm"}
+{"prompt": "0.051 in centimeters? Give just the number.", "response": "What is the starting length unit?"}
+{"prompt": "0.085 meters in centimeters? Give just the number.", "response": "8.5"}
+{"prompt": "0.085 in centimeters? Give just the number.", "response": "What is the starting length unit?"}
+{"prompt": "How much is 0.119 meters in centimeters? Give the number and unit.", "response": "11.9 cm"}
+{"prompt": "0.119 in centimeters? Give just the number.", "response": "What is the starting length unit?"}
+{"prompt": "0.153 meters in centimeters? Give just the number.", "response": "15.3"}
+{"prompt": "0.153 in centimeters? Give just the number.", "response": "What is the starting length unit?"}
+{"prompt": "How much is 0.187 meters in centimeters? Give the number and unit.", "response": "18.7 cm"}
+{"prompt": "0.187 in centimeters? Give just the number.", "response": "What is the starting length unit?"}
+{"prompt": "0.221 meters in centimeters? Give just the number.", "response": "22.1"}
+{"prompt": "0.221 in centimeters? Give just the number.", "response": "What is the starting length unit?"}
+{"prompt": "How much is 0.255 meters in centimeters? Give the number and unit.", "response": "25.5 cm"}
+{"prompt": "0.255 in centimeters? Give just the number.", "response": "What is the starting length unit?"}
+{"prompt": "0.289 meters in centimeters? Give just the number.", "response": "28.9"}
+{"prompt": "0.289 in centimeters? Give just the number.", "response": "What is the starting length unit?"}
+{"prompt": "How much is 0.323 meters in centimeters? Give the number and unit.", "response": "32.3 cm"}
+{"prompt": "0.323 in centimeters? Give just the number.", "response": "What is the starting length unit?"}
+{"prompt": "0.357 meters in centimeters? Give just the number.", "response": "35.7"}
+{"prompt": "0.357 in centimeters? Give just the number.", "response": "What is the starting length unit?"}
+{"prompt": "How much is 0.391 meters in centimeters? Give the number and unit.", "response": "39.1 cm"}
+{"prompt": "0.391 in centimeters? Give just the number.", "response": "What is the starting length unit?"}
+{"prompt": "0.425 meters in centimeters? Give just the number.", "response": "42.5"}
+{"prompt": "0.425 in centimeters? Give just the number.", "response": "What is the starting length unit?"}
+{"prompt": "How much is 0.459 meters in centimeters? Give the number and unit.", "response": "45.9 cm"}
+{"prompt": "0.459 in centimeters? Give just the number.", "response": "What is the starting length unit?"}
+{"prompt": "0.493 meters in centimeters? Give just the number.", "response": "49.3"}
+{"prompt": "0.493 in centimeters? Give just the number.", "response": "What is the starting length unit?"}
+{"prompt": "How much is 0.527 meters in centimeters? Give the number and unit.", "response": "52.7 cm"}
+{"prompt": "0.527 in centimeters? Give just the number.", "response": "What is the starting length unit?"}
+{"prompt": "0.561 meters in centimeters? Give just the number.", "response": "56.1"}
+{"prompt": "0.561 in centimeters? Give just the number.", "response": "What is the starting length unit?"}
+{"prompt": "How much is 0.595 meters in centimeters? Give the number and unit.", "response": "59.5 cm"}
+{"prompt": "0.595 in centimeters? Give just the number.", "response": "What is the starting length unit?"}
+{"prompt": "0.629 meters in centimeters? Give just the number.", "response": "62.9"}
+{"prompt": "How much is 0.663 meters in centimeters? Give the number and unit.", "response": "66.3 cm"}
+{"prompt": "0.697 meters in centimeters? Give just the number.", "response": "69.7"}
+{"prompt": "How much is 0.731 meters in centimeters? Give the number and unit.", "response": "73.1 cm"}
+{"prompt": "0.765 meters in centimeters? Give just the number.", "response": "76.5"}
+{"prompt": "How much is 0.799 meters in centimeters? Give the number and unit.", "response": "79.9 cm"}
+{"prompt": "0.833 meters in centimeters? Give just the number.", "response": "83.3"}
+{"prompt": "How much is 0.867 meters in centimeters? Give the number and unit.", "response": "86.7 cm"}
+{"prompt": "0.901 meters in centimeters? Give just the number.", "response": "90.1"}
+{"prompt": "How much is 0.935 meters in centimeters? Give the number and unit.", "response": "93.5 cm"}
+{"prompt": "0.969 meters in centimeters? Give just the number.", "response": "96.9"}
+{"prompt": "How much is 1.003 meters in centimeters? Give the number and unit.", "response": "100.3 cm"}
+{"prompt": "1.037 meters in centimeters? Give just the number.", "response": "103.7"}
+{"prompt": "How much is 1.071 meters in centimeters? Give the number and unit.", "response": "107.1 cm"}
+{"prompt": "0.285 minutes in seconds? Give just the number.", "response": "17.1"}
+{"prompt": "0.285 in seconds? Give just the number.", "response": "What is the starting time unit?"}
+{"prompt": "How much is 0.600 minutes in seconds? Give the number and unit.", "response": "36 seconds"}
+{"prompt": "0.600 in seconds? Give just the number.", "response": "What is the starting time unit?"}
+{"prompt": "0.915 minutes in seconds? Give just the number.", "response": "54.9"}
+{"prompt": "0.915 in seconds? Give just the number.", "response": "What is the starting time unit?"}
+{"prompt": "How much is 1.230 minutes in seconds? Give the number and unit.", "response": "73.8 seconds"}
+{"prompt": "1.230 in seconds? Give just the number.", "response": "What is the starting time unit?"}
+{"prompt": "1.545 minutes in seconds? Give just the number.", "response": "92.7"}
+{"prompt": "1.545 in seconds? Give just the number.", "response": "What is the starting time unit?"}
+{"prompt": "How much is 1.860 minutes in seconds? Give the number and unit.", "response": "111.6 seconds"}
+{"prompt": "1.860 in seconds? Give just the number.", "response": "What is the starting time unit?"}
+{"prompt": "2.175 minutes in seconds? Give just the number.", "response": "130.5"}
+{"prompt": "2.175 in seconds? Give just the number.", "response": "What is the starting time unit?"}
+{"prompt": "How much is 2.490 minutes in seconds? Give the number and unit.", "response": "149.4 seconds"}
+{"prompt": "2.490 in seconds? Give just the number.", "response": "What is the starting time unit?"}
+{"prompt": "2.805 minutes in seconds? Give just the number.", "response": "168.3"}
+{"prompt": "2.805 in seconds? Give just the number.", "response": "What is the starting time unit?"}
+{"prompt": "How much is 3.120 minutes in seconds? Give the number and unit.", "response": "187.2 seconds"}
+{"prompt": "3.120 in seconds? Give just the number.", "response": "What is the starting time unit?"}
+{"prompt": "3.435 minutes in seconds? Give just the number.", "response": "206.1"}
+{"prompt": "3.435 in seconds? Give just the number.", "response": "What is the starting time unit?"}
+{"prompt": "How much is 3.750 minutes in seconds? Give the number and unit.", "response": "225 seconds"}
+{"prompt": "3.750 in seconds? Give just the number.", "response": "What is the starting time unit?"}
+{"prompt": "4.065 minutes in seconds? Give just the number.", "response": "243.9"}
+{"prompt": "4.065 in seconds? Give just the number.", "response": "What is the starting time unit?"}
+{"prompt": "How much is 4.380 minutes in seconds? Give the number and unit.", "response": "262.8 seconds"}
+{"prompt": "4.380 in seconds? Give just the number.", "response": "What is the starting time unit?"}
+{"prompt": "4.695 minutes in seconds? Give just the number.", "response": "281.7"}
+{"prompt": "4.695 in seconds? Give just the number.", "response": "What is the starting time unit?"}
+{"prompt": "How much is 5.010 minutes in seconds? Give the number and unit.", "response": "300.6 seconds"}
+{"prompt": "5.010 in seconds? Give just the number.", "response": "What is the starting time unit?"}
+{"prompt": "5.325 minutes in seconds? Give just the number.", "response": "319.5"}
+{"prompt": "5.325 in seconds? Give just the number.", "response": "What is the starting time unit?"}
+{"prompt": "How much is 5.640 minutes in seconds? Give the number and unit.", "response": "338.4 seconds"}
+{"prompt": "5.640 in seconds? Give just the number.", "response": "What is the starting time unit?"}
+{"prompt": "5.955 minutes in seconds? Give just the number.", "response": "357.3"}
+{"prompt": "How much is 6.270 minutes in seconds? Give the number and unit.", "response": "376.2 seconds"}
+{"prompt": "6.585 minutes in seconds? Give just the number.", "response": "395.1"}
+{"prompt": "How much is 6.900 minutes in seconds? Give the number and unit.", "response": "414 seconds"}
+{"prompt": "7.215 minutes in seconds? Give just the number.", "response": "432.9"}
+{"prompt": "How much is 7.530 minutes in seconds? Give the number and unit.", "response": "451.8 seconds"}
+{"prompt": "7.845 minutes in seconds? Give just the number.", "response": "470.7"}
+{"prompt": "How much is 8.160 minutes in seconds? Give the number and unit.", "response": "489.6 seconds"}
+{"prompt": "8.475 minutes in seconds? Give just the number.", "response": "508.5"}
+{"prompt": "How much is 8.790 minutes in seconds? Give the number and unit.", "response": "527.4 seconds"}
+{"prompt": "9.105 minutes in seconds? Give just the number.", "response": "546.3"}
+{"prompt": "How much is 9.420 minutes in seconds? Give the number and unit.", "response": "565.2 seconds"}
+{"prompt": "9.735 minutes in seconds? Give just the number.", "response": "584.1"}
+{"prompt": "How much is 10.050 minutes in seconds? Give the number and unit.", "response": "603 seconds"}
+{"prompt": "-28.95 degrees Celsius in degrees Fahrenheit? Give just the number.", "response": "-20.11"}
+{"prompt": "-28.95 in degrees Fahrenheit? Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "How much is -27.20 degrees Celsius in degrees Fahrenheit? Give the number and unit.", "response": "-16.96 °F"}
+{"prompt": "-27.20 in degrees Fahrenheit? Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "-25.45 degrees Celsius in degrees Fahrenheit? Give just the number.", "response": "-13.81"}
+{"prompt": "-25.45 in degrees Fahrenheit? Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "How much is -23.70 degrees Celsius in degrees Fahrenheit? Give the number and unit.", "response": "-10.66 °F"}
+{"prompt": "-23.70 in degrees Fahrenheit? Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "-21.95 degrees Celsius in degrees Fahrenheit? Give just the number.", "response": "-7.51"}
+{"prompt": "-21.95 in degrees Fahrenheit? Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "How much is -20.20 degrees Celsius in degrees Fahrenheit? Give the number and unit.", "response": "-4.36 °F"}
+{"prompt": "-20.20 in degrees Fahrenheit? Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "-18.45 degrees Celsius in degrees Fahrenheit? Give just the number.", "response": "-1.21"}
+{"prompt": "-18.45 in degrees Fahrenheit? Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "How much is -16.70 degrees Celsius in degrees Fahrenheit? Give the number and unit.", "response": "1.94 °F"}
+{"prompt": "-16.70 in degrees Fahrenheit? Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "-14.95 degrees Celsius in degrees Fahrenheit? Give just the number.", "response": "5.09"}
+{"prompt": "-14.95 in degrees Fahrenheit? Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "How much is -13.20 degrees Celsius in degrees Fahrenheit? Give the number and unit.", "response": "8.24 °F"}
+{"prompt": "-13.20 in degrees Fahrenheit? Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "-11.45 degrees Celsius in degrees Fahrenheit? Give just the number.", "response": "11.39"}
+{"prompt": "-11.45 in degrees Fahrenheit? Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "How much is -9.70 degrees Celsius in degrees Fahrenheit? Give the number and unit.", "response": "14.54 °F"}
+{"prompt": "-9.70 in degrees Fahrenheit? Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "-7.95 degrees Celsius in degrees Fahrenheit? Give just the number.", "response": "17.69"}
+{"prompt": "-7.95 in degrees Fahrenheit? Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "How much is -6.20 degrees Celsius in degrees Fahrenheit? Give the number and unit.", "response": "20.84 °F"}
+{"prompt": "-6.20 in degrees Fahrenheit? Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "-4.45 degrees Celsius in degrees Fahrenheit? Give just the number.", "response": "23.99"}
+{"prompt": "-4.45 in degrees Fahrenheit? Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "How much is -2.70 degrees Celsius in degrees Fahrenheit? Give the number and unit.", "response": "27.14 °F"}
+{"prompt": "-2.70 in degrees Fahrenheit? Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "-0.95 degrees Celsius in degrees Fahrenheit? Give just the number.", "response": "30.29"}
+{"prompt": "-0.95 in degrees Fahrenheit? Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "How much is 0.80 degrees Celsius in degrees Fahrenheit? Give the number and unit.", "response": "33.44 °F"}
+{"prompt": "0.80 in degrees Fahrenheit? Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "2.55 degrees Celsius in degrees Fahrenheit? Give just the number.", "response": "36.59"}
+{"prompt": "How much is 4.30 degrees Celsius in degrees Fahrenheit? Give the number and unit.", "response": "39.74 °F"}
+{"prompt": "6.05 degrees Celsius in degrees Fahrenheit? Give just the number.", "response": "42.89"}
+{"prompt": "How much is 7.80 degrees Celsius in degrees Fahrenheit? Give the number and unit.", "response": "46.04 °F"}
+{"prompt": "9.55 degrees Celsius in degrees Fahrenheit? Give just the number.", "response": "49.19"}
+{"prompt": "How much is 11.30 degrees Celsius in degrees Fahrenheit? Give the number and unit.", "response": "52.34 °F"}
+{"prompt": "13.05 degrees Celsius in degrees Fahrenheit? Give just the number.", "response": "55.49"}
+{"prompt": "How much is 14.80 degrees Celsius in degrees Fahrenheit? Give the number and unit.", "response": "58.64 °F"}
+{"prompt": "16.55 degrees Celsius in degrees Fahrenheit? Give just the number.", "response": "61.79"}
+{"prompt": "How much is 18.30 degrees Celsius in degrees Fahrenheit? Give the number and unit.", "response": "64.94 °F"}
+{"prompt": "20.05 degrees Celsius in degrees Fahrenheit? Give just the number.", "response": "68.09"}
+{"prompt": "How much is 21.80 degrees Celsius in degrees Fahrenheit? Give the number and unit.", "response": "71.24 °F"}
+{"prompt": "23.55 degrees Celsius in degrees Fahrenheit? Give just the number.", "response": "74.39"}
+{"prompt": "How much is 25.30 degrees Celsius in degrees Fahrenheit? Give the number and unit.", "response": "77.54 °F"}
+{"prompt": "-8.05 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give just the number.", "response": "-22.25"}
+{"prompt": "-8.05 in degrees Celsius? Round to two decimals. Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "How much is -4.90 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give the number and unit.", "response": "-20.50 °C"}
+{"prompt": "-4.90 in degrees Celsius? Round to two decimals. Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "-1.75 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give just the number.", "response": "-18.75"}
+{"prompt": "-1.75 in degrees Celsius? Round to two decimals. Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "How much is 1.40 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give the number and unit.", "response": "-17.00 °C"}
+{"prompt": "1.40 in degrees Celsius? Round to two decimals. Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "4.55 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give just the number.", "response": "-15.25"}
+{"prompt": "4.55 in degrees Celsius? Round to two decimals. Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "How much is 7.70 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give the number and unit.", "response": "-13.50 °C"}
+{"prompt": "7.70 in degrees Celsius? Round to two decimals. Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "10.85 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give just the number.", "response": "-11.75"}
+{"prompt": "10.85 in degrees Celsius? Round to two decimals. Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "How much is 14.00 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give the number and unit.", "response": "-10.00 °C"}
+{"prompt": "14.00 in degrees Celsius? Round to two decimals. Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "17.15 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give just the number.", "response": "-8.25"}
+{"prompt": "17.15 in degrees Celsius? Round to two decimals. Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "How much is 20.30 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give the number and unit.", "response": "-6.50 °C"}
+{"prompt": "20.30 in degrees Celsius? Round to two decimals. Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "23.45 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give just the number.", "response": "-4.75"}
+{"prompt": "23.45 in degrees Celsius? Round to two decimals. Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "How much is 26.60 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give the number and unit.", "response": "-3.00 °C"}
+{"prompt": "26.60 in degrees Celsius? Round to two decimals. Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "29.75 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give just the number.", "response": "-1.25"}
+{"prompt": "29.75 in degrees Celsius? Round to two decimals. Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "How much is 32.90 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give the number and unit.", "response": "0.50 °C"}
+{"prompt": "32.90 in degrees Celsius? Round to two decimals. Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "36.05 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give just the number.", "response": "2.25"}
+{"prompt": "36.05 in degrees Celsius? Round to two decimals. Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "How much is 39.20 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give the number and unit.", "response": "4.00 °C"}
+{"prompt": "39.20 in degrees Celsius? Round to two decimals. Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "42.35 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give just the number.", "response": "5.75"}
+{"prompt": "42.35 in degrees Celsius? Round to two decimals. Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "How much is 45.50 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give the number and unit.", "response": "7.50 °C"}
+{"prompt": "45.50 in degrees Celsius? Round to two decimals. Give just the number.", "response": "What temperature scale are you converting from?"}
+{"prompt": "48.65 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give just the number.", "response": "9.25"}
+{"prompt": "How much is 51.80 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give the number and unit.", "response": "11.00 °C"}
+{"prompt": "54.95 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give just the number.", "response": "12.75"}
+{"prompt": "How much is 58.10 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give the number and unit.", "response": "14.50 °C"}
+{"prompt": "61.25 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give just the number.", "response": "16.25"}
+{"prompt": "How much is 64.40 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give the number and unit.", "response": "18.00 °C"}
+{"prompt": "67.55 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give just the number.", "response": "19.75"}
+{"prompt": "How much is 70.70 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give the number and unit.", "response": "21.50 °C"}
+{"prompt": "73.85 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give just the number.", "response": "23.25"}
+{"prompt": "How much is 77.00 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give the number and unit.", "response": "25.00 °C"}
+{"prompt": "80.15 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give just the number.", "response": "26.75"}
+{"prompt": "How much is 83.30 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give the number and unit.", "response": "28.50 °C"}
+{"prompt": "86.45 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give just the number.", "response": "30.25"}
+{"prompt": "How much is 89.60 degrees Fahrenheit in degrees Celsius? Round to two decimals. Give the number and unit.", "response": "32.00 °C"}
+{"prompt": "0.078125 MiB in bytes? Give just the number.", "response": "81920"}
+{"prompt": "0.078125 in bytes? Give just the number.", "response": "What is the starting data unit?"}
+{"prompt": "How much is 0.312500 MiB in bytes? Give the number and unit.", "response": "327680 bytes"}
+{"prompt": "0.312500 in bytes? Give just the number.", "response": "What is the starting data unit?"}
+{"prompt": "0.546875 MiB in bytes? Give just the number.", "response": "573440"}
+{"prompt": "0.546875 in bytes? Give just the number.", "response": "What is the starting data unit?"}
+{"prompt": "How much is 0.781250 MiB in bytes? Give the number and unit.", "response": "819200 bytes"}
+{"prompt": "0.781250 in bytes? Give just the number.", "response": "What is the starting data unit?"}
+{"prompt": "1.015625 MiB in bytes? Give just the number.", "response": "1064960"}
+{"prompt": "1.015625 in bytes? Give just the number.", "response": "What is the starting data unit?"}
+{"prompt": "How much is 1.250000 MiB in bytes? Give the number and unit.", "response": "1310720 bytes"}
+{"prompt": "1.250000 in bytes? Give just the number.", "response": "What is the starting data unit?"}
+{"prompt": "1.484375 MiB in bytes? Give just the number.", "response": "1556480"}
+{"prompt": "1.484375 in bytes? Give just the number.", "response": "What is the starting data unit?"}
+{"prompt": "How much is 1.718750 MiB in bytes? Give the number and unit.", "response": "1802240 bytes"}
+{"prompt": "1.718750 in bytes? Give just the number.", "response": "What is the starting data unit?"}
+{"prompt": "1.953125 MiB in bytes? Give just the number.", "response": "2048000"}
+{"prompt": "1.953125 in bytes? Give just the number.", "response": "What is the starting data unit?"}
+{"prompt": "How much is 2.187500 MiB in bytes? Give the number and unit.", "response": "2293760 bytes"}
+{"prompt": "2.187500 in bytes? Give just the number.", "response": "What is the starting data unit?"}
+{"prompt": "2.421875 MiB in bytes? Give just the number.", "response": "2539520"}
+{"prompt": "2.421875 in bytes? Give just the number.", "response": "What is the starting data unit?"}
+{"prompt": "How much is 2.656250 MiB in bytes? Give the number and unit.", "response": "2785280 bytes"}
+{"prompt": "2.656250 in bytes? Give just the number.", "response": "What is the starting data unit?"}
+{"prompt": "2.890625 MiB in bytes? Give just the number.", "response": "3031040"}
+{"prompt": "2.890625 in bytes? Give just the number.", "response": "What is the starting data unit?"}
+{"prompt": "How much is 3.125000 MiB in bytes? Give the number and unit.", "response": "3276800 bytes"}
+{"prompt": "3.125000 in bytes? Give just the number.", "response": "What is the starting data unit?"}
+{"prompt": "3.359375 MiB in bytes? Give just the number.", "response": "3522560"}
+{"prompt": "3.359375 in bytes? Give just the number.", "response": "What is the starting data unit?"}
+{"prompt": "How much is 3.593750 MiB in bytes? Give the number and unit.", "response": "3768320 bytes"}
+{"prompt": "3.593750 in bytes? Give just the number.", "response": "What is the starting data unit?"}
+{"prompt": "3.828125 MiB in bytes? Give just the number.", "response": "4014080"}
+{"prompt": "3.828125 in bytes? Give just the number.", "response": "What is the starting data unit?"}
+{"prompt": "How much is 4.062500 MiB in bytes? Give the number and unit.", "response": "4259840 bytes"}
+{"prompt": "4.062500 in bytes? Give just the number.", "response": "What is the starting data unit?"}
+{"prompt": "4.296875 MiB in bytes? Give just the number.", "response": "4505600"}
+{"prompt": "How much is 4.531250 MiB in bytes? Give the number and unit.", "response": "4751360 bytes"}
+{"prompt": "4.765625 MiB in bytes? Give just the number.", "response": "4997120"}
+{"prompt": "How much is 5.000000 MiB in bytes? Give the number and unit.", "response": "5242880 bytes"}
+{"prompt": "5.234375 MiB in bytes? Give just the number.", "response": "5488640"}
+{"prompt": "How much is 5.468750 MiB in bytes? Give the number and unit.", "response": "5734400 bytes"}
+{"prompt": "5.703125 MiB in bytes? Give just the number.", "response": "5980160"}
+{"prompt": "How much is 5.937500 MiB in bytes? Give the number and unit.", "response": "6225920 bytes"}
+{"prompt": "6.171875 MiB in bytes? Give just the number.", "response": "6471680"}
+{"prompt": "How much is 6.406250 MiB in bytes? Give the number and unit.", "response": "6717440 bytes"}
+{"prompt": "6.640625 MiB in bytes? Give just the number.", "response": "6963200"}
+{"prompt": "How much is 6.875000 MiB in bytes? Give the number and unit.", "response": "7208960 bytes"}
+{"prompt": "7.109375 MiB in bytes? Give just the number.", "response": "7454720"}
+{"prompt": "How much is 7.343750 MiB in bytes? Give the number and unit.", "response": "7700480 bytes"}
+{"prompt": "0.195 UK imperial pints in milliliters? Round to two decimals. Give just the number.", "response": "110.81"}
+{"prompt": "0.195 pints in milliliters? Round to two decimals. Give just the number.", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "How much is 0.490 UK imperial pints in milliliters? Round to two decimals. Give the number and unit.", "response": "278.45 mL"}
+{"prompt": "0.490 pints in milliliters? Round to two decimals. Give just the number.", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "0.785 UK imperial pints in milliliters? Round to two decimals. Give just the number.", "response": "446.09"}
+{"prompt": "0.785 pints in milliliters? Round to two decimals. Give just the number.", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "How much is 1.080 UK imperial pints in milliliters? Round to two decimals. Give the number and unit.", "response": "613.72 mL"}
+{"prompt": "1.080 pints in milliliters? Round to two decimals. Give just the number.", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "1.375 UK imperial pints in milliliters? Round to two decimals. Give just the number.", "response": "781.36"}
+{"prompt": "1.375 pints in milliliters? Round to two decimals. Give just the number.", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "How much is 1.670 UK imperial pints in milliliters? Round to two decimals. Give the number and unit.", "response": "949.00 mL"}
+{"prompt": "1.670 pints in milliliters? Round to two decimals. Give just the number.", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "1.965 UK imperial pints in milliliters? Round to two decimals. Give just the number.", "response": "1116.63"}
+{"prompt": "1.965 pints in milliliters? Round to two decimals. Give just the number.", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "How much is 2.260 UK imperial pints in milliliters? Round to two decimals. Give the number and unit.", "response": "1284.27 mL"}
+{"prompt": "2.260 pints in milliliters? Round to two decimals. Give just the number.", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "2.555 UK imperial pints in milliliters? Round to two decimals. Give just the number.", "response": "1451.91"}
+{"prompt": "2.555 pints in milliliters? Round to two decimals. Give just the number.", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "How much is 2.850 UK imperial pints in milliliters? Round to two decimals. Give the number and unit.", "response": "1619.54 mL"}
+{"prompt": "2.850 pints in milliliters? Round to two decimals. Give just the number.", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "3.145 UK imperial pints in milliliters? Round to two decimals. Give just the number.", "response": "1787.18"}
+{"prompt": "3.145 pints in milliliters? Round to two decimals. Give just the number.", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "How much is 3.440 UK imperial pints in milliliters? Round to two decimals. Give the number and unit.", "response": "1954.82 mL"}
+{"prompt": "3.440 pints in milliliters? Round to two decimals. Give just the number.", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "3.735 UK imperial pints in milliliters? Round to two decimals. Give just the number.", "response": "2122.46"}
+{"prompt": "3.735 pints in milliliters? Round to two decimals. Give just the number.", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "How much is 4.030 UK imperial pints in milliliters? Round to two decimals. Give the number and unit.", "response": "2290.09 mL"}
+{"prompt": "4.030 pints in milliliters? Round to two decimals. Give just the number.", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "4.325 UK imperial pints in milliliters? Round to two decimals. Give just the number.", "response": "2457.73"}
+{"prompt": "4.325 pints in milliliters? Round to two decimals. Give just the number.", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "How much is 4.620 UK imperial pints in milliliters? Round to two decimals. Give the number and unit.", "response": "2625.37 mL"}
+{"prompt": "4.620 pints in milliliters? Round to two decimals. Give just the number.", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "4.915 UK imperial pints in milliliters? Round to two decimals. Give just the number.", "response": "2793.00"}
+{"prompt": "4.915 pints in milliliters? Round to two decimals. Give just the number.", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "How much is 5.210 UK imperial pints in milliliters? Round to two decimals. Give the number and unit.", "response": "2960.64 mL"}
+{"prompt": "5.210 pints in milliliters? Round to two decimals. Give just the number.", "response": "Do you mean U.S. liquid pints or UK imperial pints?"}
+{"prompt": "5.505 UK imperial pints in milliliters? Round to two decimals. Give just the number.", "response": "3128.28"}
+{"prompt": "How much is 5.800 UK imperial pints in milliliters? Round to two decimals. Give the number and unit.", "response": "3295.92 mL"}
+{"prompt": "6.095 UK imperial pints in milliliters? Round to two decimals. Give just the number.", "response": "3463.55"}
+{"prompt": "How much is 6.390 UK imperial pints in milliliters? Round to two decimals. Give the number and unit.", "response": "3631.19 mL"}
+{"prompt": "6.685 UK imperial pints in milliliters? Round to two decimals. Give just the number.", "response": "3798.83"}
+{"prompt": "How much is 6.980 UK imperial pints in milliliters? Round to two decimals. Give the number and unit.", "response": "3966.46 mL"}
+{"prompt": "7.275 UK imperial pints in milliliters? Round to two decimals. Give just the number.", "response": "4134.10"}
+{"prompt": "How much is 7.570 UK imperial pints in milliliters? Round to two decimals. Give the number and unit.", "response": "4301.74 mL"}
+{"prompt": "7.865 UK imperial pints in milliliters? Round to two decimals. Give just the number.", "response": "4469.37"}
+{"prompt": "How much is 8.160 UK imperial pints in milliliters? Round to two decimals. Give the number and unit.", "response": "4637.01 mL"}
+{"prompt": "8.455 UK imperial pints in milliliters? Round to two decimals. Give just the number.", "response": "4804.65"}
+{"prompt": "How much is 8.750 UK imperial pints in milliliters? Round to two decimals. Give the number and unit.", "response": "4972.29 mL"}
+{"prompt": "9.045 UK imperial pints in milliliters? Round to two decimals. Give just the number.", "response": "5139.92"}
+{"prompt": "How much is 9.340 UK imperial pints in milliliters? Round to two decimals. Give the number and unit.", "response": "5307.56 mL"}
+{"prompt": "What is the sale price of a $23 bag? The discount percentage wasn't included.", "response": "What is the discount percentage?"}
+{"prompt": "A rectangle is 3 meters long. What is its area? The width was left out.", "response": "How wide is the rectangle?"}
+{"prompt": "A video begins at 2:17 p.m. What time will it end? The duration wasn't given.", "response": "How long is the video?"}
+{"prompt": "A collection of identical notebooks costs $34. What does one cost? The quantity is missing.", "response": "How many notebooks are included?"}
+{"prompt": "What is 3% of my total? I forgot to say what the total is.", "response": "What is the total amount?"}
+{"prompt": "What is the sale price of a $27 bag? The discount percentage wasn't included.", "response": "What is the discount percentage?"}
+{"prompt": "A rectangle is 4 meters long. What is its area? The width was left out.", "response": "How wide is the rectangle?"}
+{"prompt": "A video begins at 2:18 p.m. What time will it end? The duration wasn't given.", "response": "How long is the video?"}
+{"prompt": "A collection of identical notebooks costs $37. What does one cost? The quantity is missing.", "response": "How many notebooks are included?"}
+{"prompt": "What is 5% of my total? I forgot to say what the total is.", "response": "What is the total amount?"}
+{"prompt": "What is the sale price of a $31 bag? The discount percentage wasn't included.", "response": "What is the discount percentage?"}
+{"prompt": "A rectangle is 5 meters long. What is its area? The width was left out.", "response": "How wide is the rectangle?"}
+{"prompt": "A video begins at 2:19 p.m. What time will it end? The duration wasn't given.", "response": "How long is the video?"}
+{"prompt": "A collection of identical notebooks costs $40. What does one cost? The quantity is missing.", "response": "How many notebooks are included?"}
+{"prompt": "What is 7% of my total? I forgot to say what the total is.", "response": "What is the total amount?"}
+{"prompt": "What is the sale price of a $35 bag? The discount percentage wasn't included.", "response": "What is the discount percentage?"}
+{"prompt": "A rectangle is 6 meters long. What is its area? The width was left out.", "response": "How wide is the rectangle?"}
+{"prompt": "A video begins at 2:20 p.m. What time will it end? The duration wasn't given.", "response": "How long is the video?"}
+{"prompt": "A collection of identical notebooks costs $43. What does one cost? The quantity is missing.", "response": "How many notebooks are included?"}
+{"prompt": "What is 9% of my total? I forgot to say what the total is.", "response": "What is the total amount?"}
+{"prompt": "What is the sale price of a $39 bag? The discount percentage wasn't included.", "response": "What is the discount percentage?"}
+{"prompt": "A rectangle is 7 meters long. What is its area? The width was left out.", "response": "How wide is the rectangle?"}
+{"prompt": "A video begins at 2:21 p.m. What time will it end? The duration wasn't given.", "response": "How long is the video?"}
+{"prompt": "A collection of identical notebooks costs $46. What does one cost? The quantity is missing.", "response": "How many notebooks are included?"}
+{"prompt": "What is 11% of my total? I forgot to say what the total is.", "response": "What is the total amount?"}
+{"prompt": "What is the sale price of a $43 bag? The discount percentage wasn't included.", "response": "What is the discount percentage?"}
+{"prompt": "A rectangle is 8 meters long. What is its area? The width was left out.", "response": "How wide is the rectangle?"}
+{"prompt": "A video begins at 3:22 p.m. What time will it end? The duration wasn't given.", "response": "How long is the video?"}
+{"prompt": "A collection of identical notebooks costs $49. What does one cost? The quantity is missing.", "response": "How many notebooks are included?"}
+{"prompt": "What is 13% of my total? I forgot to say what the total is.", "response": "What is the total amount?"}
+{"prompt": "What is the sale price of a $47 bag? The discount percentage wasn't included.", "response": "What is the discount percentage?"}
+{"prompt": "A rectangle is 9 meters long. What is its area? The width was left out.", "response": "How wide is the rectangle?"}
+{"prompt": "A video begins at 3:23 p.m. What time will it end? The duration wasn't given.", "response": "How long is the video?"}
+{"prompt": "A collection of identical notebooks costs $52. What does one cost? The quantity is missing.", "response": "How many notebooks are included?"}
+{"prompt": "What is 15% of my total? I forgot to say what the total is.", "response": "What is the total amount?"}
+{"prompt": "What is the sale price of a $51 bag? The discount percentage wasn't included.", "response": "What is the discount percentage?"}
+{"prompt": "A rectangle is 10 meters long. What is its area? The width was left out.", "response": "How wide is the rectangle?"}
+{"prompt": "A video begins at 3:24 p.m. What time will it end? The duration wasn't given.", "response": "How long is the video?"}
+{"prompt": "A collection of identical notebooks costs $55. What does one cost? The quantity is missing.", "response": "How many notebooks are included?"}
+{"prompt": "What is 17% of my total? I forgot to say what the total is.", "response": "What is the total amount?"}
+{"prompt": "What is the sale price of a $55 bag? The discount percentage wasn't included.", "response": "What is the discount percentage?"}
+{"prompt": "A rectangle is 11 meters long. What is its area? The width was left out.", "response": "How wide is the rectangle?"}
+{"prompt": "A video begins at 3:25 p.m. What time will it end? The duration wasn't given.", "response": "How long is the video?"}
+{"prompt": "A collection of identical notebooks costs $58. What does one cost? The quantity is missing.", "response": "How many notebooks are included?"}
+{"prompt": "What is 19% of my total? I forgot to say what the total is.", "response": "What is the total amount?"}
+{"prompt": "What is the sale price of a $59 bag? The discount percentage wasn't included.", "response": "What is the discount percentage?"}
+{"prompt": "A rectangle is 12 meters long. What is its area? The width was left out.", "response": "How wide is the rectangle?"}
+{"prompt": "A video begins at 3:26 p.m. What time will it end? The duration wasn't given.", "response": "How long is the video?"}
+{"prompt": "A collection of identical notebooks costs $61. What does one cost? The quantity is missing.", "response": "How many notebooks are included?"}
+{"prompt": "What is 21% of my total? I forgot to say what the total is.", "response": "What is the total amount?"}
+{"prompt": "What is the sale price of a $63 bag? The discount percentage wasn't included.", "response": "What is the discount percentage?"}
+{"prompt": "A rectangle is 13 meters long. What is its area? The width was left out.", "response": "How wide is the rectangle?"}
+{"prompt": "A video begins at 4:27 p.m. What time will it end? The duration wasn't given.", "response": "How long is the video?"}
+{"prompt": "A collection of identical notebooks costs $64. What does one cost? The quantity is missing.", "response": "How many notebooks are included?"}
+{"prompt": "What is 23% of my total? I forgot to say what the total is.", "response": "What is the total amount?"}
+{"prompt": "What is the sale price of a $67 bag? The discount percentage wasn't included.", "response": "What is the discount percentage?"}
+{"prompt": "A rectangle is 14 meters long. What is its area? The width was left out.", "response": "How wide is the rectangle?"}
+{"prompt": "A video begins at 4:28 p.m. What time will it end? The duration wasn't given.", "response": "How long is the video?"}
+{"prompt": "A collection of identical notebooks costs $67. What does one cost? The quantity is missing.", "response": "How many notebooks are included?"}
+{"prompt": "What is 25% of my total? I forgot to say what the total is.", "response": "What is the total amount?"}
+{"prompt": "What is the sale price of a $71 bag? The discount percentage wasn't included.", "response": "What is the discount percentage?"}
+{"prompt": "A rectangle is 15 meters long. What is its area? The width was left out.", "response": "How wide is the rectangle?"}
+{"prompt": "A video begins at 4:29 p.m. What time will it end? The duration wasn't given.", "response": "How long is the video?"}
+{"prompt": "A collection of identical notebooks costs $70. What does one cost? The quantity is missing.", "response": "How many notebooks are included?"}
+{"prompt": "What is 27% of my total? I forgot to say what the total is.", "response": "What is the total amount?"}
+{"prompt": "What is the sale price of a $75 bag? The discount percentage wasn't included.", "response": "What is the discount percentage?"}
+{"prompt": "A rectangle is 16 meters long. What is its area? The width was left out.", "response": "How wide is the rectangle?"}
+{"prompt": "A video begins at 4:30 p.m. What time will it end? The duration wasn't given.", "response": "How long is the video?"}
+{"prompt": "A collection of identical notebooks costs $73. What does one cost? The quantity is missing.", "response": "How many notebooks are included?"}
+{"prompt": "What is 29% of my total? I forgot to say what the total is.", "response": "What is the total amount?"}
+{"prompt": "What is the sale price of a $79 bag? The discount percentage wasn't included.", "response": "What is the discount percentage?"}
+{"prompt": "A rectangle is 17 meters long. What is its area? The width was left out.", "response": "How wide is the rectangle?"}
+{"prompt": "A video begins at 4:31 p.m. What time will it end? The duration wasn't given.", "response": "How long is the video?"}
+{"prompt": "A collection of identical notebooks costs $76. What does one cost? The quantity is missing.", "response": "How many notebooks are included?"}
+{"prompt": "What is 31% of my total? I forgot to say what the total is.", "response": "What is the total amount?"}
+{"prompt": "What is the sale price of a $83 bag? The discount percentage wasn't included.", "response": "What is the discount percentage?"}
+{"prompt": "A rectangle is 18 meters long. What is its area? The width was left out.", "response": "How wide is the rectangle?"}
+{"prompt": "A video begins at 5:32 p.m. What time will it end? The duration wasn't given.", "response": "How long is the video?"}
+{"prompt": "A collection of identical notebooks costs $79. What does one cost? The quantity is missing.", "response": "How many notebooks are included?"}
+{"prompt": "What is 33% of my total? I forgot to say what the total is.", "response": "What is the total amount?"}
+{"prompt": "What is the sale price of a $87 bag? The discount percentage wasn't included.", "response": "What is the discount percentage?"}
+{"prompt": "A rectangle is 19 meters long. What is its area? The width was left out.", "response": "How wide is the rectangle?"}
+{"prompt": "A video begins at 5:33 p.m. What time will it end? The duration wasn't given.", "response": "How long is the video?"}
+{"prompt": "A collection of identical notebooks costs $82. What does one cost? The quantity is missing.", "response": "How many notebooks are included?"}
+{"prompt": "What is 35% of my total? I forgot to say what the total is.", "response": "What is the total amount?"}
+{"prompt": "What is the sale price of a $91 bag? The discount percentage wasn't included.", "response": "What is the discount percentage?"}
+{"prompt": "A rectangle is 20 meters long. What is its area? The width was left out.", "response": "How wide is the rectangle?"}
+{"prompt": "A video begins at 5:34 p.m. What time will it end? The duration wasn't given.", "response": "How long is the video?"}
+{"prompt": "A collection of identical notebooks costs $85. What does one cost? The quantity is missing.", "response": "How many notebooks are included?"}
+{"prompt": "What is 37% of my total? I forgot to say what the total is.", "response": "What is the total amount?"}
+{"prompt": "What is the sale price of a $95 bag? The discount percentage wasn't included.", "response": "What is the discount percentage?"}
+{"prompt": "A rectangle is 21 meters long. What is its area? The width was left out.", "response": "How wide is the rectangle?"}
+{"prompt": "A video begins at 5:35 p.m. What time will it end? The duration wasn't given.", "response": "How long is the video?"}
+{"prompt": "A collection of identical notebooks costs $88. What does one cost? The quantity is missing.", "response": "How many notebooks are included?"}
+{"prompt": "What is 39% of my total? I forgot to say what the total is.", "response": "What is the total amount?"}
+{"prompt": "What is the sale price of a $99 bag? The discount percentage wasn't included.", "response": "What is the discount percentage?"}
+{"prompt": "A rectangle is 22 meters long. What is its area? The width was left out.", "response": "How wide is the rectangle?"}
+{"prompt": "A video begins at 5:36 p.m. What time will it end? The duration wasn't given.", "response": "How long is the video?"}
+{"prompt": "A collection of identical notebooks costs $91. What does one cost? The quantity is missing.", "response": "How many notebooks are included?"}
+{"prompt": "What is 41% of my total? I forgot to say what the total is.", "response": "What is the total amount?"}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 2 == 'go' * 2)`.", "response": "True"}
+{"prompt": "What does this Python expression print? `print([2, 35, 37][1:3])`", "response": "[35, 37]"}
+{"prompt": "Summarize in a sentence: The library postponed the workshop until Friday. All 11 registrations will carry over.", "response": "The library postponed the workshop to Friday, and all 11 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the library proposed a workshop with 11 spaces. Approval is still pending.", "response": "On Tuesday, the library proposed a workshop with 11 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 3 == 'go' * 34)`.", "response": "False"}
+{"prompt": "What does this Python expression print? `print([3, 34, 37][1:3])`", "response": "[34, 37]"}
+{"prompt": "Summarize in a sentence: The school gym postponed the workshop until Friday. All 13 registrations will carry over.", "response": "The school gym postponed the workshop to Friday, and all 13 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the school gym proposed a workshop with 13 spaces. Approval is still pending.", "response": "On Tuesday, the school gym proposed a workshop with 13 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 4 == 'go' * 4)`.", "response": "True"}
+{"prompt": "What does this Python expression print? `print([4, 33, 37][1:3])`", "response": "[33, 37]"}
+{"prompt": "Summarize in a sentence: The arts center postponed the workshop until Friday. All 15 registrations will carry over.", "response": "The arts center postponed the workshop to Friday, and all 15 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the arts center proposed a workshop with 15 spaces. Approval is still pending.", "response": "On Tuesday, the arts center proposed a workshop with 15 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 5 == 'go' * 32)`.", "response": "False"}
+{"prompt": "What does this Python expression print? `print([5, 32, 37][1:3])`", "response": "[32, 37]"}
+{"prompt": "Summarize in a sentence: The pool postponed the meeting until Friday. All 17 registrations will carry over.", "response": "The pool postponed the meeting to Friday, and all 17 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the pool proposed a meeting with 17 spaces. Approval is still pending.", "response": "On Tuesday, the pool proposed a meeting with 17 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 6 == 'go' * 6)`.", "response": "True"}
+{"prompt": "What does this Python expression print? `print([6, 31, 37][1:3])`", "response": "[31, 37]"}
+{"prompt": "Summarize in a sentence: The science lab postponed the meeting until Friday. All 19 registrations will carry over.", "response": "The science lab postponed the meeting to Friday, and all 19 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the science lab proposed a meeting with 19 spaces. Approval is still pending.", "response": "On Tuesday, the science lab proposed a meeting with 19 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 7 == 'go' * 30)`.", "response": "False"}
+{"prompt": "What does this Python expression print? `print([7, 30, 37][1:3])`", "response": "[30, 37]"}
+{"prompt": "Summarize in a sentence: The clubhouse postponed the meeting until Friday. All 21 registrations will carry over.", "response": "The clubhouse postponed the meeting to Friday, and all 21 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the clubhouse proposed a meeting with 21 spaces. Approval is still pending.", "response": "On Tuesday, the clubhouse proposed a meeting with 21 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 8 == 'go' * 8)`.", "response": "True"}
+{"prompt": "What does this Python expression print? `print([8, 29, 37][1:3])`", "response": "[29, 37]"}
+{"prompt": "Summarize in a sentence: The library postponed the practice until Friday. All 23 registrations will carry over.", "response": "The library postponed the practice to Friday, and all 23 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the library proposed a practice with 23 spaces. Approval is still pending.", "response": "On Tuesday, the library proposed a practice with 23 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 9 == 'go' * 28)`.", "response": "False"}
+{"prompt": "What does this Python expression print? `print([9, 28, 37][1:3])`", "response": "[28, 37]"}
+{"prompt": "Summarize in a sentence: The school gym postponed the practice until Friday. All 25 registrations will carry over.", "response": "The school gym postponed the practice to Friday, and all 25 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the school gym proposed a practice with 25 spaces. Approval is still pending.", "response": "On Tuesday, the school gym proposed a practice with 25 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 10 == 'go' * 10)`.", "response": "True"}
+{"prompt": "What does this Python expression print? `print([10, 27, 37][1:3])`", "response": "[27, 37]"}
+{"prompt": "Summarize in a sentence: The arts center postponed the practice until Friday. All 27 registrations will carry over.", "response": "The arts center postponed the practice to Friday, and all 27 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the arts center proposed a practice with 27 spaces. Approval is still pending.", "response": "On Tuesday, the arts center proposed a practice with 27 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 11 == 'go' * 26)`.", "response": "False"}
+{"prompt": "What does this Python expression print? `print([11, 26, 37][1:3])`", "response": "[26, 37]"}
+{"prompt": "Summarize in a sentence: The pool postponed the class until Friday. All 29 registrations will carry over.", "response": "The pool postponed the class to Friday, and all 29 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the pool proposed a class with 29 spaces. Approval is still pending.", "response": "On Tuesday, the pool proposed a class with 29 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 12 == 'go' * 12)`.", "response": "True"}
+{"prompt": "What does this Python expression print? `print([12, 25, 37][1:3])`", "response": "[25, 37]"}
+{"prompt": "Summarize in a sentence: The science lab postponed the class until Friday. All 31 registrations will carry over.", "response": "The science lab postponed the class to Friday, and all 31 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the science lab proposed a class with 31 spaces. Approval is still pending.", "response": "On Tuesday, the science lab proposed a class with 31 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 13 == 'go' * 24)`.", "response": "False"}
+{"prompt": "What does this Python expression print? `print([13, 24, 37][1:3])`", "response": "[24, 37]"}
+{"prompt": "Summarize in a sentence: The clubhouse postponed the class until Friday. All 33 registrations will carry over.", "response": "The clubhouse postponed the class to Friday, and all 33 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the clubhouse proposed a class with 33 spaces. Approval is still pending.", "response": "On Tuesday, the clubhouse proposed a class with 33 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 14 == 'go' * 14)`.", "response": "True"}
+{"prompt": "What does this Python expression print? `print([14, 23, 37][1:3])`", "response": "[23, 37]"}
+{"prompt": "Summarize in a sentence: The library postponed the show until Friday. All 35 registrations will carry over.", "response": "The library postponed the show to Friday, and all 35 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the library proposed a show with 35 spaces. Approval is still pending.", "response": "On Tuesday, the library proposed a show with 35 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 15 == 'go' * 22)`.", "response": "False"}
+{"prompt": "What does this Python expression print? `print([15, 22, 37][1:3])`", "response": "[22, 37]"}
+{"prompt": "Summarize in a sentence: The school gym postponed the show until Friday. All 37 registrations will carry over.", "response": "The school gym postponed the show to Friday, and all 37 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the school gym proposed a show with 37 spaces. Approval is still pending.", "response": "On Tuesday, the school gym proposed a show with 37 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 16 == 'go' * 16)`.", "response": "True"}
+{"prompt": "What does this Python expression print? `print([16, 21, 37][1:3])`", "response": "[21, 37]"}
+{"prompt": "Summarize in a sentence: The arts center postponed the show until Friday. All 39 registrations will carry over.", "response": "The arts center postponed the show to Friday, and all 39 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the arts center proposed a show with 39 spaces. Approval is still pending.", "response": "On Tuesday, the arts center proposed a show with 39 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 17 == 'go' * 20)`.", "response": "False"}
+{"prompt": "What does this Python expression print? `print([17, 20, 37][1:3])`", "response": "[20, 37]"}
+{"prompt": "Summarize in a sentence: The pool postponed the rehearsal until Friday. All 41 registrations will carry over.", "response": "The pool postponed the rehearsal to Friday, and all 41 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the pool proposed a rehearsal with 41 spaces. Approval is still pending.", "response": "On Tuesday, the pool proposed a rehearsal with 41 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 18 == 'go' * 18)`.", "response": "True"}
+{"prompt": "What does this Python expression print? `print([18, 19, 37][1:3])`", "response": "[19, 37]"}
+{"prompt": "Summarize in a sentence: The science lab postponed the rehearsal until Friday. All 43 registrations will carry over.", "response": "The science lab postponed the rehearsal to Friday, and all 43 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the science lab proposed a rehearsal with 43 spaces. Approval is still pending.", "response": "On Tuesday, the science lab proposed a rehearsal with 43 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 19 == 'go' * 18)`.", "response": "False"}
+{"prompt": "What does this Python expression print? `print([19, 18, 37][1:3])`", "response": "[18, 37]"}
+{"prompt": "Summarize in a sentence: The clubhouse postponed the rehearsal until Friday. All 45 registrations will carry over.", "response": "The clubhouse postponed the rehearsal to Friday, and all 45 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the clubhouse proposed a rehearsal with 45 spaces. Approval is still pending.", "response": "On Tuesday, the clubhouse proposed a rehearsal with 45 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 20 == 'go' * 20)`.", "response": "True"}
+{"prompt": "What does this Python expression print? `print([20, 17, 37][1:3])`", "response": "[17, 37]"}
+{"prompt": "Summarize in a sentence: The library postponed the session until Friday. All 47 registrations will carry over.", "response": "The library postponed the session to Friday, and all 47 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the library proposed a session with 47 spaces. Approval is still pending.", "response": "On Tuesday, the library proposed a session with 47 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 21 == 'go' * 16)`.", "response": "False"}
+{"prompt": "What does this Python expression print? `print([21, 16, 37][1:3])`", "response": "[16, 37]"}
+{"prompt": "Summarize in a sentence: The school gym postponed the session until Friday. All 49 registrations will carry over.", "response": "The school gym postponed the session to Friday, and all 49 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the school gym proposed a session with 49 spaces. Approval is still pending.", "response": "On Tuesday, the school gym proposed a session with 49 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 22 == 'go' * 22)`.", "response": "True"}
+{"prompt": "What does this Python expression print? `print([22, 15, 37][1:3])`", "response": "[15, 37]"}
+{"prompt": "Summarize in a sentence: The arts center postponed the session until Friday. All 51 registrations will carry over.", "response": "The arts center postponed the session to Friday, and all 51 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the arts center proposed a session with 51 spaces. Approval is still pending.", "response": "On Tuesday, the arts center proposed a session with 51 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 23 == 'go' * 14)`.", "response": "False"}
+{"prompt": "What does this Python expression print? `print([23, 14, 37][1:3])`", "response": "[14, 37]"}
+{"prompt": "Summarize in a sentence: The pool postponed the contest until Friday. All 53 registrations will carry over.", "response": "The pool postponed the contest to Friday, and all 53 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the pool proposed a contest with 53 spaces. Approval is still pending.", "response": "On Tuesday, the pool proposed a contest with 53 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 24 == 'go' * 24)`.", "response": "True"}
+{"prompt": "What does this Python expression print? `print([24, 13, 37][1:3])`", "response": "[13, 37]"}
+{"prompt": "Summarize in a sentence: The science lab postponed the contest until Friday. All 55 registrations will carry over.", "response": "The science lab postponed the contest to Friday, and all 55 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the science lab proposed a contest with 55 spaces. Approval is still pending.", "response": "On Tuesday, the science lab proposed a contest with 55 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 25 == 'go' * 12)`.", "response": "False"}
+{"prompt": "What does this Python expression print? `print([25, 12, 37][1:3])`", "response": "[12, 37]"}
+{"prompt": "Summarize in a sentence: The clubhouse postponed the contest until Friday. All 57 registrations will carry over.", "response": "The clubhouse postponed the contest to Friday, and all 57 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the clubhouse proposed a contest with 57 spaces. Approval is still pending.", "response": "On Tuesday, the clubhouse proposed a contest with 57 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 26 == 'go' * 26)`.", "response": "True"}
+{"prompt": "What does this Python expression print? `print([26, 11, 37][1:3])`", "response": "[11, 37]"}
+{"prompt": "Summarize in a sentence: The library postponed the exhibit until Friday. All 59 registrations will carry over.", "response": "The library postponed the exhibit to Friday, and all 59 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the library proposed an exhibit with 59 spaces. Approval is still pending.", "response": "On Tuesday, the library proposed an exhibit with 59 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 27 == 'go' * 10)`.", "response": "False"}
+{"prompt": "What does this Python expression print? `print([27, 10, 37][1:3])`", "response": "[10, 37]"}
+{"prompt": "Summarize in a sentence: The school gym postponed the exhibit until Friday. All 61 registrations will carry over.", "response": "The school gym postponed the exhibit to Friday, and all 61 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the school gym proposed an exhibit with 61 spaces. Approval is still pending.", "response": "On Tuesday, the school gym proposed an exhibit with 61 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 28 == 'go' * 28)`.", "response": "True"}
+{"prompt": "What does this Python expression print? `print([28, 9, 37][1:3])`", "response": "[9, 37]"}
+{"prompt": "Summarize in a sentence: The arts center postponed the exhibit until Friday. All 63 registrations will carry over.", "response": "The arts center postponed the exhibit to Friday, and all 63 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the arts center proposed an exhibit with 63 spaces. Approval is still pending.", "response": "On Tuesday, the arts center proposed an exhibit with 63 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 29 == 'go' * 8)`.", "response": "False"}
+{"prompt": "What does this Python expression print? `print([29, 8, 37][1:3])`", "response": "[8, 37]"}
+{"prompt": "Summarize in a sentence: The pool postponed the fair until Friday. All 65 registrations will carry over.", "response": "The pool postponed the fair to Friday, and all 65 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the pool proposed a fair with 65 spaces. Approval is still pending.", "response": "On Tuesday, the pool proposed a fair with 65 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 30 == 'go' * 30)`.", "response": "True"}
+{"prompt": "What does this Python expression print? `print([30, 7, 37][1:3])`", "response": "[7, 37]"}
+{"prompt": "Summarize in a sentence: The science lab postponed the fair until Friday. All 67 registrations will carry over.", "response": "The science lab postponed the fair to Friday, and all 67 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the science lab proposed a fair with 67 spaces. Approval is still pending.", "response": "On Tuesday, the science lab proposed a fair with 67 spaces, and approval is pending."}
+{"prompt": "Follow this Python code and give only its printed output: `print('go' * 31 == 'go' * 6)`.", "response": "False"}
+{"prompt": "What does this Python expression print? `print([31, 6, 37][1:3])`", "response": "[6, 37]"}
+{"prompt": "Summarize in a sentence: The clubhouse postponed the fair until Friday. All 69 registrations will carry over.", "response": "The clubhouse postponed the fair to Friday, and all 69 registrations carry over."}
+{"prompt": "Summarize this notice: On Tuesday, the clubhouse proposed a fair with 69 spaces. Approval is still pending.", "response": "On Tuesday, the clubhouse proposed a fair with 69 spaces, and approval is pending."}

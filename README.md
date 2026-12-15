@@ -541,3 +541,7 @@ python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-10.jsonl \
 The earlier checklists and [16 development math questions](ml/mini-prompt-batch-10-development.json) are for checkpoint selection. Use the [48 held-out questions](ml/mini-prompt-batch-10-checks.json) for the final comparison. Add `--bf16` to training and verification on CPUs that support bfloat16.
 
 [Batch 10 selected checkpoint and evaluation](ml/checkpoints/mini-0.5-prompt-batch-10)
+
+### Batch 11 training questions
+
+[Batch 11](ml/mini-prompt-batch-11.jsonl) contains 1,000 new question-and-answer examples. It includes 480 arithmetic questions, 300 unit conversion and clarification questions, 100 prompts that omit an essential arithmetic detail, and 120 Python and summary examples. Run `python ml/build_mini_batch_11.py` to regenerate the questions.
