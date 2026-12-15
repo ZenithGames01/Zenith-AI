@@ -591,3 +591,5 @@ python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-12.jsonl \
   --resume data/mini-prompt-batch-12 --output data/mini-prompt-batch-12-resumed \
   --epochs 1 --minutes 12 --snapshot-every 200 --learning-rate 0.000014 --bf16
 ```
+
+[Batch 12 experimental checkpoint and evaluation](ml/checkpoints/mini-0.5-prompt-batch-12)

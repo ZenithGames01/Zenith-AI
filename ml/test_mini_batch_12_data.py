@@ -60,6 +60,11 @@ class Batch12DataTests(unittest.TestCase):
                 self.assertIsNotNone(answer)
                 self.assertIsNotNone(re.fullmatch(row["pattern"], answer, re.I), answer)
 
+    def test_summary_must_preserve_pending_approval(self):
+        row = groups(FRESH)["Batch 12 fresh summaries"][1]
+        answer = "The proposed 18-seat photography class has been approved but the vote is pending."
+        self.assertIsNone(re.fullmatch(row["pattern"], answer, re.I))
+
 
 if __name__ == "__main__":
     unittest.main()
