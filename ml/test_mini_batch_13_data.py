@@ -59,6 +59,17 @@ class Batch13DataTests(unittest.TestCase):
                 self.assertIsNotNone(reply)
                 self.assertIsNotNone(re.fullmatch(row["pattern"], reply, re.I), reply)
 
+    def test_temperature_clarification_must_leave_the_source_scale_open(self):
+        row = next(row for row in questions(FRESH) if row["expected"] == "Ask for the starting temperature scale.")
+        self.assertIsNone(re.fullmatch(row["pattern"], "How many degrees Celsius did you start with?", re.I))
+        self.assertIsNotNone(re.fullmatch(row["pattern"], "Is the starting value in Celsius or Kelvin?", re.I))
+
+    def test_summary_accepts_a_paraphrase_of_the_missing_reason(self):
+        row = next(row for row in questions(FRESH) if "The announcement gave no reason" in row["prompt"])
+        reply = "The community garden canceled the workshop on Wednesday without explaining why."
+        self.assertIsNotNone(re.fullmatch(row["pattern"], reply, re.I))
+        self.assertIsNone(re.fullmatch(row["pattern"], reply.replace("without explaining why", "due to rain"), re.I))
+
 
 if __name__ == "__main__":
     unittest.main()

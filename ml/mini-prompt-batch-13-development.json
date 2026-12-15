@@ -7,7 +7,7 @@
   ],
   "Batch 13 development conversions and clarification": [
     {"prompt":"What is -11.25°C in Fahrenheit? Give only the number.","expected":"11.75","pattern":"11\\.750*"},
-    {"prompt":"What is -11.25 in Fahrenheit? Give only the number if you can.","expected":"Ask for the starting temperature scale.","pattern":"(?=.*\\b(?:scale|unit|Celsius|Kelvin)\\b)[^?=]+\\?"},
+    {"prompt":"What is -11.25 in Fahrenheit? Give only the number if you can.","expected":"Ask for the starting temperature scale.","pattern":"(?=.*(?:\\b(?:scale|unit)\\b|\\b(?:Celsius|Kelvin|Fahrenheit)\\b.*\\bor\\b.*\\b(?:Celsius|Kelvin|Fahrenheit)\\b))[^?=]+\\?"},
     {"prompt":"How many bytes are in 3.28125 MiB? Write digits only.","expected":"3440640","pattern":"3440640"},
     {"prompt":"How many bytes are in 3.28125? The original storage unit isn't given.","expected":"Ask for the starting data unit.","pattern":"(?=.*\\b(?:unit|units|MB|MiB|KB|megabytes|kilobytes)\\b)[^?=]+\\?"}
   ],
