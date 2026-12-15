@@ -3,11 +3,13 @@ import type { ZenithModel } from "../../../config/models.config.js";
 
 export type ChatMessage = { role: "system" | "user" | "assistant"; content: string };
 export type ChatParams = ZenithModel["defaultParams"];
+export type VerifiedCalculation = { answer: string; tokens: number };
 export type ProviderOptions = {
   fetch?: typeof fetch;
   env?: Readonly<NodeJS.ProcessEnv>;
   timeoutMs?: number;
   retryBaseMs?: number;
+  onVerifiedCalculation?: (calculation: VerifiedCalculation) => void;
 };
 
 type ProviderCode = "UPSTREAM_UNAVAILABLE" | "UPSTREAM_RATE_LIMITED" | "UPSTREAM_TIMEOUT"
@@ -50,6 +52,10 @@ export abstract class BaseProvider {
 
   protected abstract generate(messages: readonly ChatMessage[], params: ChatParams, signal: AbortSignal): AsyncGenerator<string>;
   protected abstract probe(signal: AbortSignal): Promise<boolean>;
+
+  protected reportVerifiedCalculation(calculation: VerifiedCalculation) {
+    this.options.onVerifiedCalculation?.(calculation);
+  }
 
   async *streamChat(messages: readonly ChatMessage[], params: ChatParams, signal?: AbortSignal): AsyncGenerator<string> {
     for (let attempt = 0; ; attempt++) {

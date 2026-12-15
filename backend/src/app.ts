@@ -14,6 +14,7 @@ import { modelsRouter } from "./routes/models.js";
 import { settingsRouter } from "./routes/settings.js";
 import { createChatService } from "./services/chatService.js";
 import { createConversations } from "./services/conversationService.js";
+import { createMiniMathMemory } from "./services/miniMathMemory.js";
 import type { ModelRegistry } from "./services/modelRegistry.js";
 import { createModeration } from "./services/moderation.js";
 import { createUserSettings } from "./services/userSettings.js";
@@ -38,7 +39,7 @@ export function createApp(config: AppConfig, db: ZenithDatabase, signingSecret: 
   const conversations = createConversations(db);
   const moderate = createModeration(config.moderationBlocklist);
   const settings = createUserSettings(db);
-  const chat = createChatService(conversations, registry, moderate, settings);
+  const chat = createChatService(conversations, registry, moderate, settings, createMiniMathMemory(db, signingSecret));
   const databaseHealth = db.prepare("SELECT 1");
 
   app.disable("x-powered-by");

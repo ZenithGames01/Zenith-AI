@@ -36,13 +36,17 @@ class MiniServingTests(unittest.TestCase):
     def test_calculation_in_json_and_streaming_replies(self):
         status, _, body = self.send("12.5% of 80")
         self.assertEqual(status, 200)
-        self.assertEqual(json.loads(body)["choices"][0]["message"]["content"], "10")
+        response = json.loads(body)
+        self.assertEqual(response["choices"][0]["message"]["content"], "10")
+        self.assertEqual(response["zenith_calculation"], {"tokens": 1})
         status, headers, body = self.send("Convert 80 to Fahrenheit.", stream=True)
         self.assertEqual(status, 200)
         self.assertEqual(headers["Content-Type"], "text/event-stream")
         chunk, done = body.strip().split("\n\n")
-        self.assertEqual(json.loads(chunk.removeprefix("data: "))["choices"][0]["delta"]["content"],
+        frame = json.loads(chunk.removeprefix("data: "))
+        self.assertEqual(frame["choices"][0]["delta"]["content"],
                          "What temperature scale is the starting value in?")
+        self.assertNotIn("zenith_calculation", frame)
         self.assertEqual(done, "data: [DONE]")
         self.model.generate.assert_not_called()
 
@@ -50,6 +54,7 @@ class MiniServingTests(unittest.TestCase):
         status, _, body = self.send("Explain a rainbow in one sentence.")
         self.assertEqual(status, 200)
         self.assertEqual(json.loads(body)["choices"][0]["message"]["content"], "Generated answer.")
+        self.assertNotIn("zenith_calculation", json.loads(body))
         self.model.generate.assert_called_once()
 
     def test_request_validation_runs_before_calculator(self):

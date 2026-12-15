@@ -47,6 +47,18 @@ CREATE TABLE IF NOT EXISTS messages (
 CREATE INDEX IF NOT EXISTS messages_conversation_created_idx ON messages(conversation_id, created_at);
 CREATE INDEX IF NOT EXISTS messages_branches_idx ON messages(conversation_id, parent_id, created_at);
 
+CREATE TABLE IF NOT EXISTS mini_math_memory (
+  user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  question_key TEXT NOT NULL,
+  answer TEXT NOT NULL,
+  required_tokens INTEGER NOT NULL CHECK (required_tokens BETWEEN 1 AND 512),
+  conversation_id TEXT NOT NULL,
+  source_message_id TEXT NOT NULL,
+  PRIMARY KEY (user_id, question_key),
+  FOREIGN KEY (conversation_id, source_message_id) REFERENCES messages(conversation_id, id) ON DELETE CASCADE
+);
+CREATE INDEX IF NOT EXISTS mini_math_memory_source_idx ON mini_math_memory(conversation_id, source_message_id);
+
 CREATE TABLE IF NOT EXISTS model_overrides (
   model_id TEXT PRIMARY KEY NOT NULL,
   definition TEXT NOT NULL CHECK (json_valid(definition) AND json_type(definition) = 'object'),

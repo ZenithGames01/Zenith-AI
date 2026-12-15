@@ -88,7 +88,7 @@ def qualified_volume(original: str | None, detail: str) -> str | None:
     return None
 
 
-def answer_conversion(prompt: str) -> str | None:
+def answer_conversion(prompt: str, *, supplied_source: str | None = None) -> str | None:
     """Return an answer or clarification for supported forms, otherwise None."""
     text = VALUE_AND_UNIT.sub("", prompt.strip()).rstrip()
     if len(text) > 240:
@@ -136,6 +136,12 @@ def answer_conversion(prompt: str) -> str | None:
     if not target or (not source and source_text.strip().lower() not in {"", "degree", "degrees"}):
         return None
 
+    if supplied_source is not None:
+        if source and source not in AMBIGUOUS:
+            return None
+        source = qualified_volume(source, supplied_source) if source else unit_code(supplied_source)
+        if not source or source in AMBIGUOUS:
+            return None
     if not source:
         if target in TEMPERATURES:
             return "What temperature scale is the starting value in?"
@@ -143,7 +149,7 @@ def answer_conversion(prompt: str) -> str | None:
     try:
         number = convert(decimal_value(value), source, target, places)
     except ValueError as error:
-        return str(error)
+        return str(error) if supplied_source is None else None
     if rounding:
         number = f"{Decimal(number):.{places}f}"
     return number if only_number else f"{number} {DISPLAY.get(target, target)}"

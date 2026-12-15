@@ -9,7 +9,7 @@ import torch
 from peft import PeftModel
 from transformers import StoppingCriteria, StoppingCriteriaList, TextIteratorStreamer
 
-from mini_calculator import answer_calculation
+from mini_calculator import answer_chat_calculation
 from model import BASE_MODEL, load
 
 MODEL_ID = "zenith-mini-0.5-beta"
@@ -42,16 +42,17 @@ def handler_for(tokenizer, model):
             self.wfile.write(f"data: {payload}\n\n".encode())
             self.wfile.flush()
 
-        def send_calculation(self, answer, stream):
+        def send_calculation(self, answer, stream, verified_tokens=None):
+            metadata = {} if verified_tokens is None else {"zenith_calculation": {"tokens": verified_tokens}}
             if stream:
                 try:
                     self.start_stream()
-                    self.event(json.dumps({"choices": [{"delta": {"content": answer}}]}))
+                    self.event(json.dumps({"choices": [{"delta": {"content": answer}}], **metadata}))
                     self.event("[DONE]")
                 except (BrokenPipeError, ConnectionResetError):
                     pass
             else:
-                self.send_json(200, {"choices": [{"message": {"content": answer}}]})
+                self.send_json(200, {"choices": [{"message": {"content": answer}}], **metadata})
 
         def do_GET(self):
             if self.path == "/v1/models":
@@ -90,10 +91,11 @@ def handler_for(tokenizer, model):
             except (ValueError, TypeError, KeyError):
                 self.send_json(400, {"error": {"message": "Invalid or oversized chat request."}})
                 return
-            if messages[-1]["role"] == "user":
-                answer = answer_calculation(messages[-1]["content"])
-                if answer is not None and len(tokenizer.encode(answer, add_special_tokens=False)) <= max_tokens:
-                    self.send_calculation(answer, body.get("stream"))
+            answer, verified = answer_chat_calculation(messages)
+            if answer is not None:
+                tokens = len(tokenizer.encode(answer, add_special_tokens=False))
+                if tokens <= max_tokens:
+                    self.send_calculation(answer, body.get("stream"), tokens if verified else None)
                     return
             options = dict(max_new_tokens=max_tokens, do_sample=temperature > 0,
                            pad_token_id=tokenizer.eos_token_id)

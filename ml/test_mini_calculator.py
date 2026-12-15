@@ -1,6 +1,6 @@
 import unittest
 
-from mini_calculator import answer_calculation
+from mini_calculator import answer_calculation, answer_chat_calculation
 
 
 class CalculatorTests(unittest.TestCase):
@@ -50,6 +50,24 @@ class CalculatorTests(unittest.TestCase):
         for question in cases:
             with self.subTest(question=question):
                 self.assertIsNone(answer_calculation(question))
+
+    def test_checks_explicit_expressions_and_proposed_answers(self):
+        self.assertEqual(answer_calculation("Can you check this expression: (12.5 - 4.5) × 3?"), "24")
+        self.assertEqual(answer_calculation("Is 7 × 8 = 58?"), "56. The proposed result is incorrect.")
+        self.assertEqual(answer_calculation("Is 1 / 3 = 0.33? Round to two decimals."),
+                         "0.33. The proposed result is correct.")
+        self.assertIsNone(answer_calculation("Calculate this expression: 2 + 2 and draft a summary."))
+
+    def test_uses_the_source_unit_supplied_in_the_next_turn(self):
+        prompt = "Convert -6.5 to Fahrenheit. Give only the number."
+        turn = [{"role": "user", "content": prompt},
+                {"role": "assistant", "content": answer_calculation(prompt)},
+                {"role": "user", "content": "It was Celsius."}]
+        self.assertEqual(answer_chat_calculation(turn), ("20.3", False))
+        self.assertEqual(answer_chat_calculation(turn[-1:]), (None, False))
+        self.assertEqual(answer_chat_calculation([*turn[:1], {"role": "assistant", "content": "Which city?"}, turn[-1]]),
+                         (None, False))
+        self.assertEqual(answer_chat_calculation([*turn[:2], {"role": "user", "content": "Meters."}]), (None, False))
 
 
 if __name__ == "__main__":

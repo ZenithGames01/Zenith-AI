@@ -253,6 +253,8 @@ The inference server listens on loopback and is intended for local development. 
 
 The Mini inference server includes a calculator. In chat, send an expression such as `(8 − 2) × 5 ÷ 3`, a supported word problem like `What is 12.5% of 80?`, or a conversion like `Convert 1.25 MiB into bytes. Give only digits.` It uses exact arithmetic for the four basic operations, common single-question word problems, and supported unit conversion factors. A request with a missing conversion unit gets a clarification. Other prompts go to the model. Results work in both streaming and non-streaming chat.
 
+Mini can check a proposed answer such as `Is 7 × 8 = 58?` and finish a supported conversion when you supply the starting unit in the next message. When Zenith Chat connects to the local Mini inference server, it saves up to 256 verified answers per account. Asking the same standalone question in a new chat reuses the verified answer. The memory stores a keyed fingerprint and the answer, and deleting the source chat removes its remembered answers. Context-dependent answers and model guesses stay out of this memory.
+
 In a separate terminal, start the backend with real Mini inference enabled, then start the frontend as usual.
 
 ```sh
@@ -575,3 +577,17 @@ python ml/test_mini_batch_12_data.py
 ```
 
 Use the [development questions](ml/mini-prompt-batch-12-development.json) for checkpoint selection and the [48 held-out questions](ml/mini-prompt-batch-12-checks.json) for the final evaluation. During timed training, each saved intermediate checkpoint includes optimizer and random-number state. If a session is interrupted, pass the most recent saved checkpoint directory to `--resume` with the original training settings.
+
+```sh
+python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-12.jsonl \
+  --start-from ml/checkpoints/mini-0.5-prompt-batch-11 --output data/mini-prompt-batch-12 \
+  --epochs 1 --minutes 11 --snapshot-every 200 --learning-rate 0.000014 --bf16
+```
+
+If the run stops before step 1014, resume to a new directory with the same base, precision, and curriculum.
+
+```sh
+python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-12.jsonl \
+  --resume data/mini-prompt-batch-12 --output data/mini-prompt-batch-12-resumed \
+  --epochs 1 --minutes 12 --snapshot-every 200 --learning-rate 0.000014 --bf16
+```

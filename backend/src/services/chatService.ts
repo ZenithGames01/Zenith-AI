@@ -2,13 +2,15 @@ import { randomUUID } from "node:crypto";
 import type { ZenithModel } from "../../../config/models.config.js";
 import type { User } from "../middleware/auth.js";
 import { HttpError } from "../middleware/errorHandler.js";
-import type { ChatMessage, ChatParams } from "../providers/base.js";
+import type { ChatMessage, ChatParams, VerifiedCalculation } from "../providers/base.js";
 import { createProvider } from "../providers/index.js";
 import type { ConversationMessage, Conversations } from "./conversationService.js";
+import type { MiniMathMemory } from "./miniMathMemory.js";
 import { publicModel, type ModelRegistry, type PublicModel } from "./modelRegistry.js";
 import type { createModeration } from "./moderation.js";
 import { generateTitle } from "./titleService.js";
 import type { UserSettings } from "./userSettings.js";
+import { titleFromText } from "../utils/title.js";
 
 type RequestOptions = { conversationId: string; params?: Partial<ChatParams> };
 export type ChatRequest = RequestOptions & (
@@ -58,6 +60,7 @@ export function createChatService(
   models: ModelRegistry,
   moderate: ReturnType<typeof createModeration>,
   settings: UserSettings,
+  mathMemory: MiniMathMemory,
 ) {
   const active = new Map<string, Active>();
 
@@ -127,11 +130,14 @@ export function createChatService(
 
       const chunks: string[] = [];
       let length = 0;
-      const provider = createProvider(model);
-      const stream = model.provider === "mock" && model.id === "zenith-mini-0.5-beta"
-        && identityQuestion.test(planned.content.trim())
-        ? ["I'm Mini 0.5 Beta by Zenith AI."]
-        : provider.streamChat(context.messages, params, signal);
+      const key = mathMemory.key(model, user.id, planned.content);
+      const cached = key && mathMemory.lookup(user.id, key, params.maxTokens);
+      const calculation: { verified?: VerifiedCalculation } = {};
+      const options = key ? { onVerifiedCalculation: (answer: VerifiedCalculation) => { calculation.verified = answer; } } : undefined;
+      const identity = model.provider === "mock" && model.id === "zenith-mini-0.5-beta"
+        && identityQuestion.test(planned.content.trim());
+      const stream = cached ? [cached] : identity ? ["I'm Mini 0.5 Beta by Zenith AI."]
+        : createProvider(model, options).streamChat(context.messages, params, signal);
       for await (const text of stream) {
         signal.throwIfAborted();
         length += text.length;
@@ -146,12 +152,22 @@ export function createChatService(
         parentId: userMessage.id, role: "assistant", modelId: model.id,
         modelName: model.name, modelBadge: model.badge ?? null, content, tokens: output,
       }, context.tokens, output);
+      const verified = calculation.verified?.answer === content && calculation.verified.tokens <= params.maxTokens
+        ? calculation.verified : undefined;
+      if (key && verified) {
+        try {
+          mathMemory.remember(user.id, key, userMessage.id, verified);
+        } catch (error) {
+          console.error("Could not save the verified calculation", error instanceof Error ? error.name : "Unknown error");
+        }
+      }
       release();
 
       let conversation = saved.conversation;
       if (saved.titleSource) {
         try {
-          const title = await generateTitle(model, saved.titleSource);
+          const title = cached || verified ? titleFromText(saved.titleSource) || "Conversation"
+            : await generateTitle(model, saved.titleSource);
           conversation = conversations.setGeneratedTitle(user.id, conversation, title);
         } catch (error) {
           // Title generation must not turn a committed reply into a failed stream.

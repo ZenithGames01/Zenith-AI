@@ -20,7 +20,15 @@ NUMBER_ONLY = re.compile(
 WITH_UNIT = re.compile(r"[.?!,]\s*(?:give|write|include) (?:the |its )?(?:number and |answer with (?:its |the )?)?unit\.?$", re.I)
 ROUND = re.compile(r"[.?!,]\s*round to (\d{1,2}|zero|one|two|three|four) decimal(?:s| places)\.?$", re.I)
 ROUND_WORDS = {"zero": 0, "one": 1, "two": 2, "three": 3, "four": 4}
-PREFIX = re.compile(r"^(?:please )?(?:what (?:is|equals)|what's|how much is|calculate|compute|find)\s+", re.I)
+PREFIX = re.compile(r"^(?:please |can you )?(?:what (?:is|equals)|what's|how much is|calculate|compute|evaluate|find)\s+", re.I)
+EXPLICIT_EXPRESSION = re.compile(
+    r"^(?:(?:can you |please )?(?:evaluate|calculate|compute|check) (?:this |the )?"
+    r"(?:expression|calculation|formula)|use this expression)\s*:\s*", re.I,
+)
+PROPOSED_RESULT = re.compile(rf"(?:is )?(?P<expression>.+?)\s*=\s*(?P<claimed>{NUMBER})", re.I)
+SOURCE_REPLY = re.compile(r"(?:(?:i mean|it (?:is|was)|the (?:unit|scale) is)\s+)?([a-zA-Z°. -]{1,40})[.!]?", re.I)
+NUMERIC_ANSWER = re.compile(r"^-?[0-9]")
+NORMALIZE_SIGNS = str.maketrans({"−": "-", "×": "*", "÷": "/", "’": "'"})
 OPERATIONS = {ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul, ast.Div: operator.truediv}
 FRACTION_WORDS = {"half": 2, "third": 3, "quarter": 4, "fourth": 4, "fifth": 5,
                   "sixth": 6, "seventh": 7, "eighth": 8, "ninth": 9, "tenth": 10}
@@ -152,7 +160,7 @@ def area_unit(unit):
 
 def answer_calculation(prompt: str) -> str | None:
     """Return a direct answer for a supported complete prompt or fall back to Mini."""
-    text = prompt.strip().translate(str.maketrans({"−": "-", "×": "*", "÷": "/", "’": "'"}))
+    text = prompt.strip().translate(NORMALIZE_SIGNS)
     if len(text) > 240 or "\n" in text or "\r" in text:
         return None
     converted = answer_conversion(text)
@@ -167,11 +175,20 @@ def answer_calculation(prompt: str) -> str | None:
         if places > 12:
             return None
         text = text[:rounding.start()]
-    text = PREFIX.sub("", text).rstrip(" ?!.").removesuffix("=").rstrip()
+    text = PREFIX.sub("", EXPLICIT_EXPRESSION.sub("", text)).rstrip(" ?!.").removesuffix("=").rstrip()
     text = re.sub(r"\s+is what number$", "", text, flags=re.I)
     if match := WORD_OPERATORS.fullmatch(text):
         text = f"{match[1]} {WORD_SYMBOLS[match[2].lower()]} {match[3]}"
     try:
+        if proposal := PROPOSED_RESULT.fullmatch(text):
+            value = exact_expression(proposal["expression"])
+            if value is not None:
+                number = format_number(value, places)
+                if number_only:
+                    return number
+                if Fraction(number) == Fraction(proposal["claimed"]):
+                    return f"{number}. The proposed result is correct."
+                return f"{number}. The proposed result is incorrect."
         result = word_problem(text)
         if result is None:
             number = exact_expression(text)
@@ -183,3 +200,25 @@ def answer_calculation(prompt: str) -> str | None:
     value, unit = result
     number = format_number(value, places)
     return f"{number} {unit}" if unit and not number_only else number
+
+
+def answer_chat_calculation(messages: list[dict[str, str]]) -> tuple[str | None, bool]:
+    """Try exact math and resolve a source-unit reply using the preceding turn."""
+    current = messages[-1]
+    if current["role"] != "user":
+        return None, False
+    text = current["content"]
+    answer = answer_calculation(text)
+    if answer is not None:
+        return answer, NUMERIC_ANSWER.match(answer) is not None
+
+    if len(messages) < 3 or not (detail := SOURCE_REPLY.fullmatch(text.strip())):
+        return None, False
+    question, clarification = messages[-3:-1]
+    if question["role"] != "user" or clarification["role"] != "assistant":
+        return None, False
+    previous = question["content"].translate(NORMALIZE_SIGNS)
+    expected = answer_conversion(previous)
+    if expected is None or not expected.endswith("?") or clarification["content"].strip() != expected:
+        return None, False
+    return answer_conversion(previous, supplied_source=detail[1].strip().rstrip(".")), False

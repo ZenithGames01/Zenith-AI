@@ -6,17 +6,19 @@ import { appendPath, parseJson, responseJson, sseFrames } from "./http.js";
 const message = z.object({ content: z.string().nullish(), refusal: z.string().nullish() });
 const completion = z.object({
   error: z.unknown().optional(),
+  zenith_calculation: z.unknown().optional(),
   choices: z.array(z.object({
     message: message.optional(),
     delta: message.optional(),
     finish_reason: z.string().nullish(),
   })),
 });
+const calculation = z.object({ tokens: z.number().int().min(1).max(512) });
 
 function decode(value: unknown) {
   const result = completion.safeParse(value);
   if (!result.success || result.data.error) throw malformed();
-  return result.data.choices[0];
+  return result.data;
 }
 
 export class OpenAICompatibleProvider extends BaseProvider {
@@ -28,6 +30,13 @@ export class OpenAICompatibleProvider extends BaseProvider {
     const url = new URL(this.model.providerConfig.baseUrl);
     if (!url.pathname.replace(/\/+$/, "")) return appendPath(url.href, "v1").href;
     return url.href;
+  }
+
+  private recordCalculation(marker: unknown, text: string) {
+    const verified = calculation.safeParse(marker);
+    if (verified.success && text.length <= 256 && /^-?[0-9]/.test(text)) {
+      this.reportVerifiedCalculation({ answer: text, tokens: verified.data.tokens });
+    }
   }
 
   protected async *generate(messages: readonly ChatMessage[], params: ChatParams, signal: AbortSignal) {
@@ -44,18 +53,26 @@ export class OpenAICompatibleProvider extends BaseProvider {
     });
 
     if (!stream) {
-      const result = decode(await responseJson(response))?.message;
+      const payload = decode(await responseJson(response));
+      const result = payload.choices[0]?.message;
       const text = result?.content ?? result?.refusal;
-      if (text) yield text;
+      if (text) {
+        this.recordCalculation(payload.zenith_calculation, text);
+        yield text;
+      }
       return;
     }
 
     for await (const { data, event } of sseFrames(response)) {
       if (event === "error") throw malformed();
       if (data.trim() === "[DONE]") return;
-      const choice = decode(parseJson(data));
+      const payload = decode(parseJson(data));
+      const choice = payload.choices[0];
       const text = choice?.delta?.content ?? choice?.delta?.refusal;
-      if (text) yield text;
+      if (text) {
+        this.recordCalculation(payload.zenith_calculation, text);
+        yield text;
+      }
       if (choice?.finish_reason) return;
     }
     throw malformed();
