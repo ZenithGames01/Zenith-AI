@@ -7,7 +7,7 @@ import re
 import torch
 from peft import PeftModel
 
-from mini_convert_prompt import answer_conversion
+from mini_calculator import answer_calculation
 from mini_identity import answer_identity
 from model import BASE_MODEL, MINI_PROMPT_SYSTEM, load, prompt_tokens
 
@@ -23,7 +23,7 @@ def main():
     parser.add_argument("--base", default=BASE_MODEL)
     parser.add_argument("--checks", type=Path, action="append", help="Check file (repeatable)")
     parser.add_argument("--bf16", action="store_true")
-    parser.add_argument("--calculator", action="store_true", help="Use the local calculator for recognized conversions")
+    parser.add_argument("--calculator", action="store_true", help="Use the built-in calculator for recognized math and conversions")
     parser.add_argument("--local-answers", action="store_true", help="Use the calculator and exact model-name replies")
     args = parser.parse_args()
 
@@ -55,7 +55,7 @@ def main():
                 if identity is not None:
                     checked.append(("identity", identity))
                     continue
-                calculation = answer_conversion(prompt) if args.calculator or args.local_answers else None
+                calculation = answer_calculation(prompt) if args.calculator or args.local_answers else None
                 checked.append(("calculator", calculation) if calculation is not None else ("model", None))
             unresolved = [row for (_, row), (_, reply) in zip(chunk, checked, strict=True) if reply is None]
             generated = []

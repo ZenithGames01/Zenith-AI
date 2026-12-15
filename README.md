@@ -251,6 +251,8 @@ python ml/serve.py --adapter ml/checkpoints/mini-0.5-beta
 
 The inference server listens on loopback and is intended for local development. Omit `--adapter` to serve the base checkpoint.
 
+The Mini inference server includes a calculator. In chat, send an expression such as `(8 − 2) × 5 ÷ 3`, a supported word problem like `What is 12.5% of 80?`, or a conversion like `Convert 1.25 MiB into bytes. Give only digits.` It uses exact arithmetic for the four basic operations, common single-question word problems, and supported unit conversion factors. A request with a missing conversion unit gets a clarification. Other prompts go to the model. Results work in both streaming and non-streaming chat.
+
 In a separate terminal, start the backend with real Mini inference enabled, then start the frontend as usual.
 
 ```sh

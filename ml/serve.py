@@ -9,6 +9,7 @@ import torch
 from peft import PeftModel
 from transformers import StoppingCriteria, StoppingCriteriaList, TextIteratorStreamer
 
+from mini_calculator import answer_calculation
 from model import BASE_MODEL, load
 
 MODEL_ID = "zenith-mini-0.5-beta"
@@ -31,6 +32,26 @@ def handler_for(tokenizer, model):
             self.send_header("Content-Length", str(len(body)))
             self.end_headers()
             self.wfile.write(body)
+
+        def start_stream(self):
+            self.send_response(200)
+            self.send_header("Content-Type", "text/event-stream")
+            self.end_headers()
+
+        def event(self, payload):
+            self.wfile.write(f"data: {payload}\n\n".encode())
+            self.wfile.flush()
+
+        def send_calculation(self, answer, stream):
+            if stream:
+                try:
+                    self.start_stream()
+                    self.event(json.dumps({"choices": [{"delta": {"content": answer}}]}))
+                    self.event("[DONE]")
+                except (BrokenPipeError, ConnectionResetError):
+                    pass
+            else:
+                self.send_json(200, {"choices": [{"message": {"content": answer}}]})
 
         def do_GET(self):
             if self.path == "/v1/models":
@@ -69,6 +90,11 @@ def handler_for(tokenizer, model):
             except (ValueError, TypeError, KeyError):
                 self.send_json(400, {"error": {"message": "Invalid or oversized chat request."}})
                 return
+            if messages[-1]["role"] == "user":
+                answer = answer_calculation(messages[-1]["content"])
+                if answer is not None and len(tokenizer.encode(answer, add_special_tokens=False)) <= max_tokens:
+                    self.send_calculation(answer, body.get("stream"))
+                    return
             options = dict(max_new_tokens=max_tokens, do_sample=temperature > 0,
                            pad_token_id=tokenizer.eos_token_id)
             if temperature > 0:
@@ -96,23 +122,17 @@ def handler_for(tokenizer, model):
                     self.log_error("Local model generation failed.")
                     streamer.end()
 
-            def event(payload):
-                self.wfile.write(f"data: {payload}\n\n".encode())
-                self.wfile.flush()
-
-            self.send_response(200)
-            self.send_header("Content-Type", "text/event-stream")
-            self.end_headers()
+            self.start_stream()
             worker = Thread(target=generate)
             worker.start()
             try:
                 for text in streamer:
                     if text:
-                        event(json.dumps({"choices": [{"delta": {"content": text}}]}))
+                        self.event(json.dumps({"choices": [{"delta": {"content": text}}]}))
                 if failed.is_set():
-                    event(json.dumps({"error": {"message": "Local model generation failed."}}))
+                    self.event(json.dumps({"error": {"message": "Local model generation failed."}}))
                 else:
-                    event("[DONE]")
+                    self.event("[DONE]")
             except Empty:
                 self.log_error("Local model generation timed out.")
             except (BrokenPipeError, ConnectionResetError):

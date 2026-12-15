@@ -22,20 +22,26 @@ QUALIFIED_VOLUME = re.compile(r"(u\.?s\.?|u\.?k\.?)(?: (liquid|imperial))? (gall
 NUMBER = rf"(?:[+-]?(?:[0-9]{{1,19}}(?:\.[0-9]{{1,16}})?|\.[0-9]{{1,16}})|{WORD_NUMBER})"
 VALUE_AND_SOURCE = rf"(?P<value>{NUMBER})(?![\d.])\s*(?P<source>.*?)"
 FORMS = (
-    re.compile(rf"(?:convert|turn)\s+{VALUE_AND_SOURCE}\s+(?:to|into)\s+(?P<target>.+)", re.I),
-    re.compile(rf"(?:exactly\s+)?how many\s+(?P<target>.+?)\s+(?:are|is)(?:\s+in)?\s+{VALUE_AND_SOURCE}", re.I),
+    re.compile(rf"(?:convert|turn|change)\s+{VALUE_AND_SOURCE}\s+(?:to|into)\s+(?P<target>.+)", re.I),
+    re.compile(rf"(?:exactly\s+)?how many\s+(?P<target>.+?)\s+(?:are|is)(?:\s+in)?\s+(?:exactly\s+)?{VALUE_AND_SOURCE}", re.I),
     re.compile(rf"how many\s+(?P<target>.+?)\s+in\s+{VALUE_AND_SOURCE}", re.I),
+    re.compile(rf"(?:what is|what's)\s+{VALUE_AND_SOURCE}\s+in\s+(?P<target>.+)", re.I),
+    re.compile(rf"{VALUE_AND_SOURCE}\s+is how many\s+(?P<target>.+)", re.I),
+    re.compile(rf"(?:a|the) file is\s+{VALUE_AND_SOURCE}[?.]\s*what is its size in\s+(?P<target>.+)", re.I),
     re.compile(rf"{VALUE_AND_SOURCE}\s+(?:in|to)\s+(?P<target>.+)", re.I),
 )
 NUMBER_ONLY = re.compile(r"(?:[?.;,]\s*(?:(?:only|just) give the number|only the number|the number only|"
-                         r"(?:give|use|reply with) (?:only digits|digits only)|"
-                         r"give (?:just|only) the number|number only|digits only|just numbr)|\s+just numbr)\.?$", re.I)
+                         r"(?:give|use|write|reply with) (?:only digits|digits only|(?:only|just) the number|the number only)|"
+                         r"just the number|number only|digits only|just numbr)|\s+just numbr)\.?$", re.I)
 VALUE_AND_UNIT = re.compile(r"^give only the result and unit:\s*", re.I)
 UNIT_FORMAT = re.compile(
-    r"[?.;,]\s*(?:only|give(?: only)?) the (?:number|result) and unit(?: please)?\.?$", re.I,
+    r"(?:[?.;,]\s*(?:only|give(?: only)?|write) the (?:number|result) and unit(?: please)?|"
+    r"\s+and include the unit)\.?$", re.I,
 )
 RESULT_FIRST = re.compile(r"[?.;,]\s*give the result first\.?$", re.I)
-IF_COMPLETE = re.compile(r"[?.;,]\s*answer only if enough information is provided\.?$", re.I)
+IF_COMPLETE = re.compile(r"[?.;,]\s*(?:answer only if enough information is provided|"
+                         r"(?:only give|reply with only) the number if (?:you have enough information|you can)|"
+                         r"just the number if possible)\.?$", re.I)
 ROUNDING = re.compile(r",?\s+(?:round(?:ed)? to|to) (\d{1,2}|one|two|three|four) decimal(?: places|s)\.?$", re.I)
 VOLUME_DETAILS = re.compile(r"[?.]\s*i mean (.+?) and (.+?)\.?$", re.I)
 UNSPECIFIED_VOLUME = re.compile(r"[?.]\s*the source (?:doesn't say|does not specify) which kind of (gallon|pint|quart)\.?$", re.I)
@@ -87,7 +93,10 @@ def answer_conversion(prompt: str) -> str | None:
     text = VALUE_AND_UNIT.sub("", prompt.strip()).rstrip()
     if len(text) > 240:
         return None
-    only_number = NUMBER_ONLY.search(text) is not None
+    conditional_format = IF_COMPLETE.search(text)
+    only_number = NUMBER_ONLY.search(text) is not None or (
+        conditional_format is not None and "the number" in conditional_format[0].lower()
+    )
     text = NUMBER_ONLY.sub("", text)
     text = UNIT_FORMAT.sub("", text)
     text = RESULT_FIRST.sub("", text)
