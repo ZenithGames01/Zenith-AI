@@ -563,6 +563,8 @@ python ml/train.py --mini-prompt --curriculum ml/mini-prompt-batch-11.jsonl \
 
 Use the same precision across sessions. On CPUs without bfloat16 support, omit `--bf16` from both commands. The [development questions](ml/mini-prompt-batch-11-development.json) support checkpoint selection. Keep the [52 fresh questions](ml/mini-prompt-batch-11-checks.json) for final evaluation. `ml/verify_mini.py` scores the model alone by default. Add `--calculator` to test the same calculator the inference server uses.
 
+[Batch 11 selected checkpoint and evaluation](ml/checkpoints/mini-0.5-prompt-batch-11)
+
 ### Batch 12 and 1,000 new correction questions
 
 [Batch 12](ml/mini-prompt-batch-12.jsonl) includes 440 arithmetic corrections, 288 conversion questions paired with requests that omit the source unit, 112 questions on when to answer or ask for a missing detail, and 160 Python, classroom, and summary questions.
